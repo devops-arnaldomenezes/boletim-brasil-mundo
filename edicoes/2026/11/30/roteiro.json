@@ -1,0 +1,1383 @@
+[
+ {
+  "id": "destaques",
+  "titulo": "Manchetes do dia",
+  "cor": "#0B1F3A",
+  "cor2": "#1F4E8C",
+  "itens": [
+   {
+    "titulo": "Morre Eunício Oliveira, ex-presidente do Senado, aos 74 anos",
+    "texto": "O deputado federal Eunício Oliveira morreu em Brasília, aos 74 anos, em decorrência de um tratamento contra leucemia e mielodisplasia, segundo a Agência Senado.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Senado",
+     "Agência Câmara"
+    ],
+    "links": [
+     "https://www12.senado.leg.br/noticias/materias/2026/11/29/morre-eunicio-oliveira-ex-presidente-do-senado-aos-74-anos",
+     "https://www.camara.leg.br/noticias/1323916-morre-aos-74-anos-o-deputado-eunicio-oliveira-ex-senador-e-ex-presidente-do-congresso-nacional"
+    ],
+    "citacao": {
+     "veiculo": "Agência Senado",
+     "quando": "29/11 22h08",
+     "link": "https://www12.senado.leg.br/noticias/materias/2026/11/29/morre-eunicio-oliveira-ex-presidente-do-senado-aos-74-anos",
+     "idioma": "pt",
+     "trecho": "O deputado federal Eunício Oliveira (MDB-CE), que foi presidente do Senado e do Congresso Nacional de 2017 a 2019, morreu neste domingo (29), em Brasília, aos 74 anos."
+    }
+   },
+   {
+    "titulo": "Direita espanhola vence eleições e pode governar com extrema-direita",
+    "texto": "O Partido Popular venceu as eleições parlamentares na Espanha, enquanto o partido do primeiro-ministro Pedro Sánchez ficou na segunda posição, de acordo com a Agência Brasil.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Brasil"
+    ],
+    "links": [
+     "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/direita-espanhola-vence-eleicoes-e-pode-governar-com-extrema-direita"
+    ],
+    "citacao": {
+     "veiculo": "Agência Brasil",
+     "quando": "29/11 19h58",
+     "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/direita-espanhola-vence-eleicoes-e-pode-governar-com-extrema-direita",
+     "idioma": "pt",
+     "trecho": "Com 94% dos votos apurados, a direita espanhola comemora a vitória nas eleições parlamentares."
+    }
+   },
+   {
+    "titulo": "Israel aprova força internacional de estabilização para entrar em Gaza",
+    "texto": "O governo interino de Israel aprovou o envio inicial de uma força multinacional para Gaza, conforme informou o South China Morning Post.",
+    "regiao": "asia",
+    "fontes": [
+     "South China Morning Post"
+    ],
+    "links": [
+     "https://www.scmp.com/news/world/middle-east/article/3376235/israel-approves-international-stabilisation-force-enter-gaza"
+    ],
+    "citacao": {
+     "veiculo": "South China Morning Post",
+     "quando": "30/11 00h52",
+     "link": "https://www.scmp.com/news/world/middle-east/article/3376235/israel-approves-international-stabilisation-force-enter-gaza",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Foguete sul-coreano é lançado com sucesso de Alcântara, no Maranhão",
+    "texto": "A Força Aérea Brasileira concluiu com sucesso o lançamento comercial do foguete suborbital da empresa sul-coreana Innospace a partir do Centro de Lançamento de Alcântara, segundo a Agência Brasil.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Brasil"
+    ],
+    "links": [
+     "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/foguete-sul-coreano-e-lancado-com-sucesso-de-alcantara-no-maranhao"
+    ],
+    "citacao": {
+     "veiculo": "Agência Brasil",
+     "quando": "29/11 19h07",
+     "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/foguete-sul-coreano-e-lancado-com-sucesso-de-alcantara-no-maranhao",
+     "idioma": "pt",
+     "trecho": "A Força Aérea Brasileira (FAB) concluiu neste domingo (29) o lançamento comercial do foguete suborbital SEBIT#2, desenvolvido pela empresa sul-coreana Innospace, no…"
+    }
+   },
+   {
+    "titulo": "The Beach Boys co-founder Mike Love dies aged 85",
+    "texto": "Mike Love, cofundador da banda norte-americana The Beach Boys, faleceu aos oitenta e cinco anos, de acordo com a BBC World.",
+    "regiao": "europa",
+    "fontes": [
+     "BBC World"
+    ],
+    "links": [
+     "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss"
+    ],
+    "citacao": {
+     "veiculo": "BBC World",
+     "quando": "29/11 07h50",
+     "link": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Pluxee cancela cartões virtuais após incidente de segurança",
+    "texto": "A empresa Pluxee cancelou preventivamente parte dos cartões virtuais de seus usuários após detectar um acesso não autorizado em seu ambiente tecnológico, segundo a Agência Brasil.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Brasil"
+    ],
+    "links": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/pluxee-cancela-cartoes-virtuais-apos-incidente-de-seguranca"
+    ],
+    "citacao": {
+     "veiculo": "Agência Brasil",
+     "quando": "29/11 17h24",
+     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/pluxee-cancela-cartoes-virtuais-apos-incidente-de-seguranca",
+     "idioma": "pt",
+     "trecho": "A Pluxee, empresa responsável pela administração de benefícios como vale-refeição e vale-alimentação, anunciou neste domingo (29) ter cancelado preventivamente parte dos…"
+    }
+   }
+  ],
+  "roteiro": "Bom dia. Hoje é segunda-feira, trinta de novembro de dois mil e vinte e seis. Sejam bem-vindos ao Brasil e Mundo Hoje, o seu boletim diário de notícias.\n\nNesta edição, vamos destacar a morte do deputado federal e ex-presidente do Senado Eunício Oliveira, aos setenta e cinco anos, em Brasília.\n\nNa política internacional, a direita vence as eleições parlamentares na Espanha e pode formar governo com o apoio da extrema-direita.\n\nNo Oriente Médio, o governo de Israel aprova a entrada de uma força internacional de estabilização na Faixa de Gaza.\n\nE no Maranhão, a Força Aérea Brasileira confirma o sucesso no lançamento de um foguete suborbital sul-coreano a partir de Alcântara.\n\nFique com a gente para saber os detalhes desses e de outros fatos que movimentam o Brasil e o mundo nesta segunda-feira."
+ },
+ {
+  "id": "numeros",
+  "titulo": "Números e agenda do dia",
+  "cor": "#0B1F3A",
+  "cor2": "#7A5A12",
+  "itens": [
+   {
+    "titulo": "Dólar comercial: R$ 5,5430",
+    "texto": "Dólar comercial a R$ 5,5430 na cotação de venda de 27/11, queda de 3,51% sobre o dia anterior.",
+    "regiao": "brasil",
+    "fontes": [
+     "Banco Central"
+    ],
+    "links": [
+     "https://www3.bcb.gov.br/sgspub/localizarseries/localizarSeries.do?method=prepararTelaLocalizarSeries"
+    ],
+    "imagem": "_midia/_trabalho/grafico_dolar.png"
+   },
+   {
+    "titulo": "Euro: R$ 6,0646",
+    "texto": "Euro a R$ 6,0646 na cotação de venda de 27/11, queda de 3,80% sobre o dia anterior.",
+    "regiao": "brasil",
+    "fontes": [
+     "Banco Central"
+    ],
+    "links": [
+     "https://www3.bcb.gov.br/sgspub/localizarseries/localizarSeries.do?method=prepararTelaLocalizarSeries"
+    ],
+    "imagem": "_midia/_trabalho/grafico_euro.png"
+   },
+   {
+    "titulo": "Meta da Selic: 13,75%",
+    "texto": "Meta da Selic em 13,75% (dado de 30/11).",
+    "regiao": "brasil",
+    "fontes": [
+     "Banco Central"
+    ],
+    "links": [
+     "https://www3.bcb.gov.br/sgspub/localizarseries/localizarSeries.do?method=prepararTelaLocalizarSeries"
+    ]
+   },
+   {
+    "titulo": "Inflação (IPCA) em 12 meses: 4,63%",
+    "texto": "Inflação (IPCA) em 12 meses em 4,63% (referente a 10/2026).",
+    "regiao": "brasil",
+    "fontes": [
+     "IBGE, via Banco Central"
+    ],
+    "links": [
+     "https://www3.bcb.gov.br/sgspub/localizarseries/localizarSeries.do?method=prepararTelaLocalizarSeries"
+    ]
+   },
+   {
+    "titulo": "Senado: sessão especial às 10h00",
+    "texto": "Senado: sessão especial às 10h00.",
+    "regiao": "brasil",
+    "fontes": [
+     "Senado Federal"
+    ],
+    "links": [
+     "https://www25.senado.leg.br/web/atividade/agenda"
+    ]
+   },
+   {
+    "titulo": "Senado: sessão não deliberativa às 14h00",
+    "texto": "Senado: sessão não deliberativa às 14h00.",
+    "regiao": "brasil",
+    "fontes": [
+     "Senado Federal"
+    ],
+    "links": [
+     "https://www25.senado.leg.br/web/atividade/agenda"
+    ]
+   }
+  ],
+  "roteiro": "Agora, os números do dia. O dólar comercial fechou a 5,54 reais, queda de 3,51% sobre o dia anterior, segundo o Banco Central. O euro fechou a 6,06 reais, queda de 3,80% sobre o dia anterior, segundo o Banco Central. A meta da taxa Selic está em 13,75 por cento ao ano, segundo o Banco Central. A inflação oficial, medida pelo IPCA, acumula 4,63 por cento em doze meses, segundo o IBGE. Na agenda de hoje em Brasília: sessão especial às 10h00 no Senado; sessão não deliberativa às 14h00 no Senado."
+ },
+ {
+  "id": "politica",
+  "titulo": "Política",
+  "cor": "#4A1D2B",
+  "cor2": "#A23B4F",
+  "itens": [
+   {
+    "titulo": "Fachin questiona indicação do STF",
+    "texto": "O ministro Edson Fachin afirmou considerar inadequado que o presidente do Supremo Tribunal Federal indique nomes para a Corte diretamente ao presidente da República. A declaração repercute nos bastidores do poder judiciário brasileiro e levanta debates sobre as prerrogativas institucionais. Segundo o jornal Estadão, o tema ganha relevância na dinâmica entre os poderes da República.",
+    "regiao": "brasil",
+    "fontes": [
+     "Estadão"
+    ],
+    "links": [
+     "https://www.estadao.com.br/politica/fachin-diz-ser-inadequado-que-presidente-do-stf-indique-nomes-para-a-corte-a-lula/"
+    ],
+    "citacao": {
+     "veiculo": "Estadão",
+     "quando": "29/11 16h50",
+     "link": "https://www.estadao.com.br/politica/fachin-diz-ser-inadequado-que-presidente-do-stf-indique-nomes-para-a-corte-a-lula/",
+     "idioma": "pt",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Luto oficial pela morte de Eunício Oliveira",
+    "texto": "O cenário político brasileiro amanheceu de luto com o falecimento do deputado federal Eunício Oliveira, ocorrido em Brasília aos setenta e quatro anos. Ele presidiu o Senado e o Congresso Nacional entre os anos de dois mil e dezessete e dois mil e dezenanaove. De acordo com a Agência Senado e a Agência Câmara, o presidente do Senado Davi Alcolumbre e o presidente da Câmara Hugo Motta decretaram três dias de luto oficial.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Senado",
+     "Agência Câmara"
+    ],
+    "links": [
+     "https://www12.senado.leg.br/noticias/materias/2026/11/29/davi-lamenta-morte-de-eunicio-e-anuncia-tres-dias-de-luto-no-senado",
+     "https://www.camara.leg.br/noticias/1323916-morre-aos-74-anos-o-deputado-eunicio-oliveira-ex-senador-e-ex-presidente-do-congresso-nacional"
+    ],
+    "citacao": {
+     "veiculo": "Agência Senado",
+     "quando": "29/11 22h08",
+     "link": "https://www12.senado.leg.br/noticias/materias/2026/11/29/davi-lamenta-morte-de-eunicio-e-anuncia-tres-dias-de-luto-no-senado",
+     "idioma": "pt",
+     "trecho": "O presidente do Senado, Davi Alcolumbre, divulgou neste domingo (29) nota oficial de pesar pela morte do deputado federal Eunício Oliveira (MDB-CE), que presidiu o…"
+    }
+   },
+   {
+    "titulo": "Prisão em operação da Polícia Federal",
+    "texto": "A Polícia Federal cumpriu um mandado de prisão preventiva durante a décima primeira fase da Operação Compliance Zero, que investiga fraudes ligadas ao Banco Master. A medida foi autorizada pelo presidente do Supremo Tribunal Federal, ministro Edson Fachin, após o descumprimento de ordens judiciais pelo investigado. Segundo a Agência Brasil, a ação demonstra o rigor contínuo das investigações financeiras no país.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Brasil"
+    ],
+    "links": [
+     "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/pf-prende-investigado-em-11a-fase-da-operacao-compliance-zero"
+    ],
+    "citacao": {
+     "veiculo": "Agência Brasil",
+     "quando": "29/11 15h20",
+     "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/pf-prende-investigado-em-11a-fase-da-operacao-compliance-zero",
+     "idioma": "pt",
+     "trecho": "A Polícia Federal cumpriu nesse sábado (28) um mandado de prisão preventiva durante a 11ª fase da Operação Compliance Zero, que investiga suspeitas de fraudes envolvendo…"
+    }
+   },
+   {
+    "titulo": "Derrota de Pedro Sánchez na Espanha",
+    "texto": "Partidos conservadores e de extrema direita venceram as eleições gerais na Espanha, derrotando o premiê Pedro Sánchez. Alberto Núñez Feijóo deve assumir como o próximo primeiro-ministro caso consiga firmar uma coalizão com o Vox. Segundo a imprensa internacional e a rede PBS NewsHour, o resultado encerra um ciclo político importante na Europa.",
+    "regiao": "europa",
+    "fontes": [
+     "PBS NewsHour",
+     "El País América"
+    ],
+    "links": [
+     "https://www.pbs.org/newshour/world/spain-votes-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains",
+     "https://elpais.com/us/2026-11-29/trump-sobre-la-derrota-electoral-de-pedro-sanchez-ha-hecho-muy-mal-trabajo-merece-perder.html"
+    ],
+    "citacao": {
+     "veiculo": "PBS NewsHour",
+     "quando": "29/11 15h00",
+     "link": "https://www.pbs.org/newshour/world/spain-votes-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Repercussão internacional sobre a Espanha",
+    "texto": "A derrota eleitoral do governo espanhol gerou fortes reações de líderes globais, incluindo o presidente dos Estados Unidos, Donald Trump. Trump celebrou a queda do socialista, classificando o resultado como uma excelente notícia e elogiando o opositor conservador. De acordo com o jornal El País América, a guinada política na Espanha reverbera fortemente nas relações transatlânticas.",
+    "regiao": "eua",
+    "fontes": [
+     "El País América"
+    ],
+    "links": [
+     "https://elpais.com/us/2026-11-29/trump-sobre-la-derrota-electoral-de-pedro-sanchez-ha-hecho-muy-mal-trabajo-merece-perder.html"
+    ],
+    "citacao": {
+     "veiculo": "El País América",
+     "quando": "30/11 01h08",
+     "link": "https://elpais.com/us/2026-11-29/trump-sobre-la-derrota-electoral-de-pedro-sanchez-ha-hecho-muy-mal-trabajo-merece-perder.html",
+     "idioma": "es",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Crise política e conversas em Israel",
+    "texto": "O primeiro-ministro de Israel tentou negociar a formação de um governo de unidade nacional, mas as conversas com Gadi Eisenkot terminaram sem acordo. A ausência de novos encontros agrava a instabilidade para a permanência do atual premiê no poder. Segundo a rede PBS NewsHour, o cenário político israelense permanece altamente fragmentado.",
+    "regiao": "asia",
+    "fontes": [
+     "PBS NewsHour",
+     "France 24"
+    ],
+    "links": [
+     "https://www.pbs.org/newshour/world/israels-netanyahu-and-eisenkot-met-to-discuss-forming-national-unity-government"
+    ],
+    "citacao": {
+     "veiculo": "PBS NewsHour",
+     "quando": "29/11 14h12",
+     "link": "https://www.pbs.org/newshour/world/israels-netanyahu-and-eisenkot-met-to-discuss-forming-national-unity-government",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Acusação de conspiração na Indonésia",
+    "texto": "O presidente da Indonésia, Prabowo Subianto, acusou publicamente um ex-chefe da polícia nacional de liderar uma conspiração e ameaçar matá-lo em um plano golpista. A declaração foi feita durante um discurso partidário marcando o aniversário do partido Golkar. Segundo o jornal South China Morning Post, o caso marca o primeiro pronunciamento extenso do mandatário sobre o suposto plano contra seu governo.",
+    "regiao": "asia",
+    "fontes": [
+     "South China Morning Post"
+    ],
+    "links": [
+     "https://www.scmp.com/news/asia/southeast-asia/article/3376229/indonesias-prabowo-says-ex-police-chief-listyo-wanted-kill-him-treason-plot"
+    ],
+    "citacao": {
+     "veiculo": "South China Morning Post",
+     "quando": "30/11 00h28",
+     "link": "https://www.scmp.com/news/asia/southeast-asia/article/3376229/indonesias-prabowo-says-ex-police-chief-listyo-wanted-kill-him-treason-plot",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Força internacional aprovada para Gaza",
+    "texto": "O governo interino de Israel aprovou a implantação inicial de uma força multinacional na Faixa de Gaza, sob um mandato mais restrito que o estipulado pela Organização das Nações Unidas. A medida ocorre sob forte pressão internacional e dos Estados Unidos. Segundo o South China Morning Post, o avanço busca viabilizar passos para o fim do conflito na região.",
+    "regiao": "global",
+    "fontes": [
+     "South China Morning Post"
+    ],
+    "links": [
+     "https://www.scmp.com/news/world/middle-east/article/3376235/israel-approves-international-stabilisation-force-enter-gaza"
+    ],
+    "citacao": {
+     "veiculo": "South China Morning Post",
+     "quando": "30/11 00h52",
+     "link": "https://www.scmp.com/news/world/middle-east/article/3376235/israel-approves-international-stabilisation-force-enter-gaza",
+     "idioma": "en",
+     "trecho": ""
+    }
+   }
+  ],
+  "roteiro": "Seguimos agora com os principais acontecimentos da política nacional e internacional no boletim Brasil e Mundo Hoje.\n\nComeçamos pelo cenário institucional brasileiro, onde o ministro Edson Fachin afirmou ser inadequado que o presidente do Supremo Tribunal Federal indique nomes para a Corte diretamente ao presidente da República. A declaração repercute fortemente nos bastidores do poder judiciário brasileiro e levanta debates cruciais sobre as prerrogativas institucionais. Segundo o jornal Estadão, o tema ganha relevância na dinâmica delicada entre os poderes da República, movimentando juristas e analistas políticos em Brasília.\n\nA política nacional também amanheceu de luto com a confirmação da morte do deputado federal Eunício Oliveira, que faleceu em Brasília aos setenta e quatro anos de idade. Vale lembrar que ele teve uma trajetória de destaque, presidindo o Senado Federal e o Congresso Nacional entre os anos de dois mil e dezessete e dois mil e dezenanaove. De acordo com a Agência Senado e a Agência Câmara, o presidente do Senado Davi Alcolumbre e o presidente da Câmara Hugo Motta decretaram três dias de luto oficial em sinal de respeito à sua memória.\n\nAinda no âmbito da justiça e da política no país, a Polícia Federal cumpriu um mandado de prisão preventiva durante a décima primeira fase da Operação Compliance Zero, que investiga suspeitas de fraudes bilionárias envolvendo o Banco Master. A medida de exceção foi autorizada pelo presidente do Supremo Tribunal Federal, ministro Edson Fachin, após o descumprimento de ordens judiciais impostas ao investigado. Segundo a Agência Brasil, a operação demonstra o rigor contínuo e a determinação das autoridades brasileiras no combate aos crimes financeiros.\n\nCruzando o Atlântico rumo à Europa, a grande surpresa política veio da Espanha, onde os partidos conservadores e de extrema direita venceram as eleições gerais, derrotando o atual primeiro-ministro Pedro Sánchez. O líder Alberto Núñez Feijóo deverá assumir o comando do governo espanhol assim que conseguir firmar a esperada coalizão parlamentar com a legenda Vox. Segundo a imprensa internacional e a rede PBS NewsHour, o resultado encerra um importante ciclo político e altera o mapa de poder na União Europeia.\n\nA queda do governo espanhol repercutiu imediatamente em outras potências globais, gerando comemoração explícita do presidente dos Estados Unidos, Donald Trump. O líder norte-americano celebrou a derrota de Pedro Sánchez, classificando a gestão do socialista como um desastre e elogiando o opositor conservador recém-vitorioso. De acordo com o jornal El País América, a guinada eleitoral na Espanha reverbera com força nas relações diplomáticas e econômicas do Ocidente.\n\nNo Oriente Médio, a instabilidade política continua marcando o cenário de Israel, onde o primeiro-ministro tentou articular a formação de um governo de unidade nacional, mas as negociações com Gadi Eisenkot fracassaram sem acordo. A ausência de novos encontros agrava a crise institucional para a permanência do veterano premiê no poder. Segundo a rede PBS NewsHour, a falta de consenso político aprofunda a fragilidade do governo israelense em um momento extremamente crítico.\n\nAinda sobre a região, o governo interino de Israel aprovou a implantação inicial de uma força multinacional de estabilização na Faixa de Gaza, operando sob um mandato mais restrito que o originalmente planejado pela Organização das Nações Unidas. A aprovação ocorre em meio a crescentes pressões internacionais e norte-americanas para viabilizar algum progresso nos planos de cessar-fogo. De acordo com o South China Morning Post, a medida busca abrir caminhos diplomáticos para encerrar o longo conflito armado.\n\nFechando o giro político na Ásia, o presidente da Indonésia, Prabowo Subianto, fez duras acusações públicas ao afirmar que um ex-chefe da polícia nacional tentou matá-lo e liderou uma conspiração para derrubar seu governo. O mandatário revelou os detalhes em um discurso televisivo marcando a data comemorativa do partido Golkar, embora não tenha apresentado provas materiais na ocasião. Segundo o South China Morning Post, esta foi a primeira manifestação extensa do chefe de Estado sobre a suposta trama golpista."
+ },
+ {
+  "id": "economia",
+  "titulo": "Economia e Mercados",
+  "cor": "#0E3B2E",
+  "cor2": "#1E7A5A",
+  "itens": [
+   {
+    "titulo": "Governo federal injeta 240 bilhões de reais em crédito e pressiona política de juros",
+    "texto": "O governo brasileiro direcionou cerca de 240 bilhões de reais em financiamentos e garantias a diversos setores econômicos neste ano eleitoral. Os recursos turbinaram programas habitacionais como o Minha Casa Minha Vida e linhas para motoristas e entregadores por aplicativo. A expansão do crédito estimula o consumo, mas impõe desafios ao Banco Central no controle da inflação e dificulta o alívio nas taxas de juros, segundo a Folha de S.Paulo.",
+    "regiao": "brasil",
+    "fontes": [
+     "Folha de S.Paulo"
+    ],
+    "links": [
+     "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/lula-despeja-r-240-bi-em-creditos-por-reeleicao-limita-bc-contra-inflacao-e-dificulta-queda-de-juros.shtml"
+    ],
+    "citacao": {
+     "veiculo": "Folha de S.Paulo",
+     "quando": "29/11 23h00",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/lula-despeja-r-240-bi-em-creditos-por-reeleicao-limita-bc-contra-inflacao-e-dificulta-queda-de-juros.shtml",
+     "idioma": "pt",
+     "trecho": "Neste ano eleitoral, o governo federal direcionou cerca de R$ 240 bilhões em financiamentos e garantias a vários setores da economia em busca de aprovação e…"
+    }
+   },
+   {
+    "titulo": "Gestor da SPX avalia que mercado financeiro concede benefício da dúvida a Lula",
+    "texto": "O fundador da gestora SPX, Rogério Xavier, afirmou que os investidores podem dar ao presidente Luiz Inácio Lula da Silva o chamado direito da dúvida. De acordo com o gestor, a escolha de Luiz Carlos Trabuco e a articulação política do governo no Congresso Nacional têm potencial para acalmar o dólar e conter as expectativas de juros e inflação antes mesmo da aprovação de medidas de ajuste fiscal, segundo o InfoMoney.",
+    "regiao": "brasil",
+    "fontes": [
+     "InfoMoney"
+    ],
+    "links": [
+     "https://www.infomoney.com.br/onde-investir/mercado-pode-dar-a-lula-o-direito-da-duvida-diz-rogerio-xavier-da-spx/"
+    ],
+    "citacao": {
+     "veiculo": "InfoMoney",
+     "quando": "29/11 18h30",
+     "link": "https://www.infomoney.com.br/onde-investir/mercado-pode-dar-a-lula-o-direito-da-duvida-diz-rogerio-xavier-da-spx/",
+     "idioma": "pt",
+     "trecho": "Para o gestor, a escolha de Trabuco e a força do governo no Congresso podem trazer alívio ao câmbio, aos juros e à inflação antes de um ajuste fiscal The post Mercado…"
+    }
+   },
+   {
+    "titulo": "Cadeia da soja e do biodiesel deve crescer mais de 7% e movimentar 670 bilhões de reais",
+    "texto": "O Produto Interno Bruto ligado ao agronegócio da soja e do biodiesel deve alcançar 670 bilhões e 900 milhões de reais em 2026, com uma expansão estimada em 7,21%. O levantamento foi realizado pelo Cepea da Esalq e USP em conjunto com a Abiove. Para o próximo ano, projeções do Ministério da Agricultura indicam que apenas a produção da oleaginosa no campo pode render quase 398 bilhões de reais, impulsionada por avanços genéticos e inovação, segundo o Globo Rural.",
+    "regiao": "brasil",
+    "fontes": [
+     "Globo Rural"
+    ],
+    "links": [
+     "https://globorural.globo.com/agricultura/soja/noticia/2026/11/genetica-sustentabilidade-e-inovacao-digital-sao-prioridades-para-pesquisa-da-soja-no-brasil.ghtml"
+    ],
+    "citacao": {
+     "veiculo": "Globo Rural",
+     "quando": "29/11 07h45",
+     "link": "https://globorural.globo.com/agricultura/soja/noticia/2026/11/genetica-sustentabilidade-e-inovacao-digital-sao-prioridades-para-pesquisa-da-soja-no-brasil.ghtml",
+     "idioma": "pt",
+     "trecho": "O PIB da cadeia da soja e do biodiesel é o maior do agronegócio e deve avançar 7,21% em 2026, movimentando R$ 670,9 bilhões, de acordo com dados do Centro de Estudos…"
+    }
+   },
+   {
+    "titulo": "Semana de Música de São Paulo impulsiona economia criativa e debates do setor",
+    "texto": "Começa na capital paulista mais uma edição da SIM São Paulo, conferência voltada ao desenvolvimento da economia criativa e do mercado musical. O evento reúne painéis profissionais, discussões de negócios e estudos de caso durante o dia, além de apresentações musicais em diversos espaços da cidade. A programação celebra tendências de mercado e novas oportunidades de investimento cultural, segundo a Folha de S.Paulo.",
+    "regiao": "brasil",
+    "fontes": [
+     "Folha de S.Paulo"
+    ],
+    "links": [
+     "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://guia.folha.uol.com.br/shows/2026/11/karol-conka-e-rincon-sapiencia-fazem-shows-gratuitos-na-sim-sao-paulo.shtml"
+    ],
+    "citacao": {
+     "veiculo": "Folha de S.Paulo",
+     "quando": "29/11 23h00",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://guia.folha.uol.com.br/shows/2026/11/karol-conka-e-rincon-sapiencia-fazem-shows-gratuitos-na-sim-sao-paulo.shtml",
+     "idioma": "pt",
+     "trecho": "A Semana Internacional de Música de São Paulo, a SIM São Paulo, evento dedicado à indústria musical e à economia criativa, realiza nova edição na capital paulista."
+    }
+   },
+   {
+    "titulo": "Bolsas de valores sobem impulsionadas por recuperação do setor de tecnologia",
+    "texto": "As ações asiáticas e os futuros europeus abriram a semana em alta, sustentados pelo retorno do apetite de investidores por papéis de inteligência artificial após a volatilidade recente. O setor de semicondutores e software liderou a recuperação global. Os agentes financeiros também acompanham os preparativos para o depoimento de Jensen Huang, presidente da Nvidia, aos parlamentares dos Estados Unidos nos próximos dias, de acordo com a Euronews.",
+    "regiao": "global",
+    "fontes": [
+     "Euronews"
+    ],
+    "links": [
+     "https://www.euronews.com/2026/11/30/markets-extend-gains-as-technology-firms-build-on-recovery"
+    ],
+    "citacao": {
+     "veiculo": "Euronews",
+     "quando": "30/11 02h15",
+     "link": "https://www.euronews.com/2026/11/30/markets-extend-gains-as-technology-firms-build-on-recovery",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Torre de alta frequência para o mercado financeiro gera protestos no Canadá",
+    "texto": "Uma empresa de negociação financeira de Chicago planeja construir uma torre de transmissão de 183 metros na ilha de Pelee, no Canadá, para acelerar em frações de segundo o tráfego de dados do mercado de capitais. O projeto provocou fortes críticas de moradores e ambientalistas, incluindo a escritora Margaret Atwood, já que a estrutura fica no meio da rota migratória de milhares de aves selvagens, segundo o The Guardian.",
+    "regiao": "europa",
+    "fontes": [
+     "The Guardian World"
+    ],
+    "links": [
+     "https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds"
+    ],
+    "citacao": {
+     "veiculo": "The Guardian World",
+     "quando": "29/11 12h00",
+     "link": "https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Geração Z enfrenta dificuldades no mercado de trabalho e recorre a filas presenciais",
+    "texto": "Jovens recém-formados em Nova York estão voltando a disputar vagas de emprego de forma presencial para fugir de filtros digitais e entrevistas automatizadas conduzidas por inteligência artificial. Com a escassez de respostas dos recrutadores por meios eletrônicos, longas filas voltaram a se formar em eventos de contratação, expondo a acirrada concorrência e a transformação tecnológica do mercado de trabalho norte-americano, segundo o New York Times.",
+    "regiao": "eua",
+    "fontes": [
+     "New York Times"
+    ],
+    "links": [
+     "https://www.nytimes.com/2026/11/29/nyregion/gen-z-job-hunt-waiting-in-line.html"
+    ],
+    "citacao": {
+     "veiculo": "New York Times",
+     "quando": "29/11 19h46",
+     "link": "https://www.nytimes.com/2026/11/29/nyregion/gen-z-job-hunt-waiting-in-line.html",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Fundo de Cingapura investe 361 milhões de dólares na hotelaria de Seul",
+    "texto": "A gestora CapitaLand Investment, com sede em Cingapura, anunciou um plano para destinar cerca de 480 bilhões de wons, equivalentes a 361 milhões de dólares, ao setor hoteleiro da Coreia do Sul. O aporte será realizado por meio de um fundo privado de hospitalidade em parceria com a agência Invest Seoul, com o objetivo de ampliar a infraestrutura para turistas corporativos internacionais na capital sul-coreana, de acordo com o Korea Herald.",
+    "regiao": "asia",
+    "fontes": [
+     "Korea Herald"
+    ],
+    "links": [
+     "https://www.koreaherald.com/article/10953997"
+    ],
+    "citacao": {
+     "veiculo": "Korea Herald",
+     "quando": "30/11 01h59",
+     "link": "https://www.koreaherald.com/article/10953997",
+     "idioma": "en",
+     "trecho": ""
+    }
+   }
+  ],
+  "roteiro": "Entramos agora no giro de Economia e Mercados, trazendo os números e as movimentações que mexem com o seu bolso nesta segunda-feira.\n\nComeçamos pelo cenário doméstico, onde as contas públicas e o custo do crédito voltam ao centro do debate. O governo federal colocou em circulação cerca de duzentos e quarenta bilhões de reais em financiamentos e garantias ao longo deste ano eleitoral. Esse volume expressivo de dinheiro foi canalizado para diversas frentes, turbinando contratos do programa habitacional Minha Casa Minha Vida e facilitando empréstimos para motoristas de aplicativo e entregadores autônomos. Por um lado, esse reforço monetário aquece as vendas no varejo e sustenta a criação de vagas operacionais. Por outro lado, analistas apontam que a expansão forte de liquidez eleva a demanda agregada, limita os instrumentos de combate à inflação do Banco Central do Brasil e cria barreiras para o corte nas taxas básicas de juros, segundo a apuração da Folha de S.Paulo.\n\nAinda sob a ótica dos investidores na praça paulista, o sentimento da Faria Lima começa a mostrar sinais de moderação política. O renomado gestor Rogério Xavier, um dos fundadores da SPX Capital, declarou publicamente que os agentes financeiros podem conceder ao presidente Luiz Inácio Lula da Silva o benefício da dúvida. Na visão do executivo, a indicação de Luiz Carlos Trabuco para a equipe econômica e a forte capacidade de diálogo do governo junto ao Congresso Nacional formam um colchão de segurança. Essa estabilidade na articulação política tem condições de arrefecer a volatilidade da moeda estrangeira e estabilizar a curva de juros antes mesmo da formalização de medidas fiscais de corte de gastos, conforme reportou o portal InfoMoney.\n\nNo setor produtivo do campo, as projeções confirmam o peso expressivo do agronegócio para o Produto Interno Bruto do país. A cadeia produtiva da soja e do biodiesel deve alcançar uma movimentação financeira de seiscentos e setenta bilhões e novecentos milhões de reais neste ano de dois mil e vinte e seis. Trata-se de uma expansão calculada em sete vírgula vinte e um por cento, segundo o levantamento do Centro de Estudos Avançados em Economia Aplicada, o Cepea da Esalq e Universidade de São Paulo, feito em parceria com a Associação Brasileira das Indústrias de Óleos Vegetais. O Ministério da Agricultura e Pecuária prevê ainda que, já em dois mil e vinte e sete, o valor bruto da safra diretamente na lavoura cresça mais dez por cento e bata quase quatrocentos bilhões de reais, impulsionado por pesquisas em genética e inovação digital, de acordo com o Globo Rural.\n\nTambém em território nacional, a economia criativa mostra sua força geradora de negócios na maior metrópole do país. Tem início hoje a Semana Internacional de Música de São Paulo, a tradicional conferência do setor artístico. Ao longo de três dias, empreendedores culturais, produtores fonográficos e executivos de tecnologia se reúnem em múltiplos painéis para discutir modelos de remuneração, direitos autorais e captação de recursos privados. Paralelamente às rodadas de negócios diurnas, o festival oferece apresentações gratuitas com artistas como Karol Conká e Rincon Sapiência, promovendo um circuito que movimenta hotéis, bares e o setor de serviços na capital, segundo a Folha de S.Paulo.\n\nOlhando para as bolsas internacionais, a semana começa com viés positivo nos principais pregões da Ásia e nas negociações preliminares da Europa. Os investidores retomaram as compras em ações do segmento de inteligência artificial e de semicondutores, recuperando o terreno perdido durante as fortes oscilações da última semana. O bom humor reflete a aposta na sustentabilidade dos investimentos globais em computação avançada e capacidade de processamento. A atenção dos operadores agora se volta para os Estados Unidos, onde o presidente-executivo da Nvidia, Jensen Huang, deve prestar depoimento a parlamentares de Washington nos próximos dias para esclarecer questões regulatórias da indústria, de acordo com a Euronews.\n\nNa América do Norte, a velocidade implacável das operações financeiras colidiu com a preservação ambiental em uma ilha canadense. Uma empresa de negociação de alta frequência baseada em Chicago quer erguer uma torre de comunicações de cento e oitenta e três metros na Ilha Pelee. O objetivo do equipamento é acelerar a transmissão de dados financeiros entre as bolsas norte-americanas em frações minúsculas de segundo. O projeto gerou comoção popular e a oposição enfática da aclamada escritora canadense Margaret Atwood. Cientistas alertam que a gigantesca estrutura fica bem no meio de um corredor migratório vital para milhares de pássaros que cruzam os Grandes Lagos, segundo detalhou o jornal britânico The Guardian.\n\nNos Estados Unidos, a transformação tecnológica do mercado corporativo tem gerado dores de cabeça para os jovens recém-formados da Geração Z. Em busca de recolocação, candidatos em Nova York estão trocando as telas de computador pelas calçadas para entregar currículos pessoalmente. O fenômeno acontece como reação a um mercado de trabalho concorrido, no qual recrutadores quase não respondem a mensagens digitais e softwares com avatares de inteligência artificial assumiram as entrevistas de triagem. Para tentar furar esse bloqueio automatizado e conseguir contato humano direto, centenas de jovens passaram a encarar longas filas de quarteirões em feiras de empregos presenciais, segundo apurou o jornal The New York Times.\n\nFechamos este bloco no continente asiático, onde o turismo executivo recebe uma injeção expressiva de capital privado. A gestora imobiliária CapitaLand Investment, com sede em Cingapura, planeja aplicar quatrocentos e oitenta bilhões de wons, o equivalente a trezentos e sessenta e um milhões de dólares, na rede hoteleira de Seul. A estratégia visa capturar a demanda crescente de executivos multinacionais e investidores que visitam a capital da Coreia do Sul para fechar parcerias de tecnologia e infraestrutura. O plano de expansão conta com o respaldo da agência governamental Invest Seoul para destravar os aportes nos próximos trimestres, de acordo com o jornal Korea Herald."
+ },
+ {
+  "id": "seguros",
+  "titulo": "Seguros e Corretoras",
+  "cor": "#3A3010",
+  "cor2": "#8C7426",
+  "itens": [
+   {
+    "titulo": "Alerta de incêndios em árvores de Natal na Alemanha",
+    "texto": "Seguradoras e bombeiros alemães emitiram um alerta sobre os riscos de incêndios causados por árvores de Natal e velas após o aumento de incidentes festivos. O contexto envolve preocupações com a segurança doméstica durante as comemorações de fim de ano, e o assunto é relevante por destacar a atuação do setor de seguros na prevenção de sinistros sazonais, segundo a rede DW.",
+    "regiao": "europa",
+    "fontes": [
+     "DW"
+    ],
+    "links": [
+     "https://www.dw.com/en/germany-news-christmas-tree-fires-prompt-safety-warning/live-80084280?maca=en-rss-en-all-1573-xml-mrss"
+    ],
+    "citacao": {
+     "veiculo": "DW (EN)",
+     "quando": "29/11 05h34",
+     "link": "https://www.dw.com/en/germany-news-christmas-tree-fires-prompt-safety-warning/live-80084280?maca=en-rss-en-all-1573-xml-mrss",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Novo plano para seguro estatal de incêndios florestais na Califórnia",
+    "fonte": "PBS NewsHour",
+    "regiao": "eua",
+    "fontes": [
+     "PBS NewsHour"
+    ],
+    "links": [
+     "https://www.pbs.org/newshour/nation/new-california-insurance-commissioner-has-a-bold-plan-for-state-run-wildfire-insurance"
+    ],
+    "texto": "O novo comissário de seguros da Califórnia apresentou um plano ousado para reformular o seguro estatal voltado para incêndios florestais. A medida surge em meio a debates políticos sobre como ajudar proprietários a reconstruírem suas casas e protegerem os imóveis após anos de incêndios severos, sendo crucial para o mercado de seguros diante de desastres climáticos, de acordo com a PBS NewsHour.",
+    "citacao": {
+     "veiculo": "PBS NewsHour",
+     "quando": "29/11 15h43",
+     "link": "https://www.pbs.org/newshour/nation/new-california-insurance-commissioner-has-a-bold-plan-for-state-run-wildfire-insurance",
+     "idioma": "en",
+     "trecho": ""
+    }
+   }
+  ],
+  "roteiro": "Seguimos com o destaque para o mercado de seguros e corretoras, trazendo duas importantes atualizações internacionais sobre proteção patrimonial e gestão de riscos.\n\nNa Alemanha, seguradoras e corporações de bombeiros emitiram um alerta urgente sobre os riscos de incêndios em árvores de Natal e velas. A advertência ocorre após o registro de um aumento nos incidentes durante a temporada festiva. O contexto envolve a necessidade de reforçar a segurança nas residências para evitar tragédias e prejuízos materiais expressivos. Para o mercado, o aviso evidencia o papel preventivo das apólices e a importância de orientar os segurados sobre medidas básicas de cautela nesta época do ano, segundo a rede DW.\n\nJá nos Estados Unidos, o novo comissário de seguros da Califórnia apresentou um plano ousado para o sistema de seguro estadual contra incêndios florestais. O tema tornou-se central na política local, impulsionado pela necessidade de auxiliar proprietários na reconstrução de moradias e na proteção preventiva de imóveis. A iniciativa ganha relevância diante da série de incêndios altamente destrutivos que atingiram a região nos últimos anos, desafiando a sustentabilidade das coberturas disponíveis para a população, de acordo com a PBS NewsHour."
+ },
+ {
+  "id": "clima",
+  "titulo": "Clima e Meio Ambiente",
+  "cor": "#12361F",
+  "cor2": "#3E8E4F",
+  "itens": [
+   {
+    "titulo": "Chuva forte no Brasil",
+    "texto": "O Norte, o Centro-Oeste e o Sudeste do Brasil devem registrar chuvas intensas nos próximos dias devido a uma Zona de Convergência do Atlântico Sul. Segundo a Climatempo, esta é a primeira ocorrência do fenômeno na estação chuvosa atual. Em algumas regiões, o volume acumulado pode passar de duzentos milímetros até o dia cinco de dezembro.",
+    "regiao": "brasil",
+    "fontes": [
+     "Globo Rural"
+    ],
+    "links": [
+     "https://globorural.globo.com/previsao-do-tempo/noticia/2026/11/norte-centro-oeste-e-sudeste-do-brasil-devem-ter-chuva-forte-nos-proximos-dias.ghtml"
+    ],
+    "citacao": {
+     "veiculo": "Globo Rural",
+     "quando": "29/11 17h21",
+     "link": "https://globorural.globo.com/previsao-do-tempo/noticia/2026/11/norte-centro-oeste-e-sudeste-do-brasil-devem-ter-chuva-forte-nos-proximos-dias.ghtml",
+     "idioma": "pt",
+     "trecho": "Uma Zona de Convergência do Atlântico Sul (ZCAS) deve influenciar o clima no Brasil ao longo da semana."
+    }
+   },
+   {
+    "titulo": "Incêndios na Amazônia",
+    "texto": "Especialistas alertam que os incêndios florestais no sul do Amapá estão dizimando espécies animais e vegetais. De acordo com o portal G1, o fogo atinge municípios como Laranjal do Jari e Vitória do Jari, destruindo ninhos e habitats em áreas de floresta de igapó. A fumaça gerada pelas queimadas também afetou celebrações religiosas tradicionais na região norte.",
+    "regiao": "brasil",
+    "fontes": [
+     "G1",
+     "Folha de S.Paulo"
+    ],
+    "links": [
+     "https://g1.globo.com/ap/amapa/noticia/2026/11/30/especies-estao-sendo-dizimadas-diz-especialista-sobre-incendios-que-atingem-a-amazonia.ghtml",
+     "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/11/fumaca-de-queimadas-leva-santarem-a-reforcar-cuidados-no-cirio.shtml"
+    ],
+    "citacao": {
+     "veiculo": "G1",
+     "quando": "30/11 02h00",
+     "link": "https://g1.globo.com/ap/amapa/noticia/2026/11/30/especies-estao-sendo-dizimadas-diz-especialista-sobre-incendios-que-atingem-a-amazonia.ghtml",
+     "idioma": "pt",
+     "trecho": "Especialistas alertam que incêndio em floresta no Amapá está causando morte de animais Os incêndios registrados no sul do Amapá têm provocado impactos sobre a fauna e a…"
+    }
+   },
+   {
+    "titulo": "Adubo de esgoto no Rio Grande do Sul",
+    "texto": "Um projeto desenvolvido no Rio Grande do Sul transforma resíduos de esgoto em adubo orgânico para a produção de mudas nativas. Segundo o Canal Rural, a iniciativa conta com cinco viveiros e capacidade para produzir cinquenta mil mudas. O material é utilizado na recuperação de áreas degradadas e de regiões afetadas por enchentes no estado.",
+    "regiao": "brasil",
+    "fontes": [
+     "Canal Rural"
+    ],
+    "links": [
+     "https://www.canalrural.com.br/sustentabilidade/projeto-no-rs-transforma-residuos-de-esgoto-em-adubo-para-mudas-nativas/"
+    ],
+    "citacao": {
+     "veiculo": "Canal Rural",
+     "quando": "29/11 13h04",
+     "link": "https://www.canalrural.com.br/sustentabilidade/projeto-no-rs-transforma-residuos-de-esgoto-em-adubo-para-mudas-nativas/",
+     "idioma": "pt",
+     "trecho": "Iniciativa Elo Verde tem cinco viveiros no estado e capacidade para produzir 50 mil mudas destinadas à recuperação de áreas degradadas e de regiões atingidas por…"
+    }
+   },
+   {
+    "titulo": "Crise de água em Baltimore",
+    "texto": "Voluntários e inovadores buscam soluções para a crise de água potável em áreas urbanas dos Estados Unidos. Conforme relatado pela Organização das Nações Unidas News Clima, comunidades inteiras em cidades como Baltimore ainda enfrentam a falta de acesso a água limpa. O problema evidencia desafios de infraestrutura e desigualdade em países de alta renda.",
+    "regiao": "eua",
+    "fontes": [
+     "ONU News Clima"
+    ],
+    "links": [
+     "https://news.un.org/feed/view/en/story/2026/11/1168892"
+    ],
+    "citacao": {
+     "veiculo": "ONU News Clima",
+     "quando": "29/11 09h00",
+     "link": "https://news.un.org/feed/view/en/story/2026/11/1168892",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Ninhos de tartarugas marinhas ao norte",
+    "texto": "Pesquisadores registraram o aparecimento incomum de ninhos de tartarugas marinhas de clima tropical em praias mais ao norte da costa atlântica da Flórida. De acordo com a Inside Climate News, o fenômeno surpreendeu equipes de monitoramento ambiental. A mudança nos hábitos de reprodução dos animais está sob investigação por especialistas em ecologia marinha.",
+    "regiao": "eua",
+    "fontes": [
+     "Inside Climate News"
+    ],
+    "links": [
+     "https://insideclimatenews.org/news/29112026/olive-ridley-sea-turtles-nesting-north/"
+    ],
+    "citacao": {
+     "veiculo": "Inside Climate News",
+     "quando": "29/11 07h00",
+     "link": "https://insideclimatenews.org/news/29112026/olive-ridley-sea-turtles-nesting-north/",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Nova norma automotiva na Europa",
+    "texto": "A União Europeia implementou a nova norma Euro 7 para o setor automotivo, focando na regulação do desgaste de freios, pneus e baterias de carros novos. Segundo a Euronews, a legislação deixa de lado o aperto nos limites de emissões de escapamento para combater a poluição particulada gerada por componentes periféricos dos veículos.",
+    "regiao": "europa",
+    "fontes": [
+     "Euronews"
+    ],
+    "links": [
+     "https://www.euronews.com/2026/11/29/new-cars-to-comply-with-european-law-regulating-brakes-tyres-and-battery-wear"
+    ],
+    "citacao": {
+     "veiculo": "Euronews",
+     "quando": "29/11 11h51",
+     "link": "https://www.euronews.com/2026/11/29/new-cars-to-comply-with-european-law-regulating-brakes-tyres-and-battery-wear",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Inquérito sobre o Snowy Hydro",
+    "texto": "Documentos entregues a uma investigação oficial na Austrália revelam que o governo foi avisado sobre pressões nos custos de um grande projeto de energias renováveis meses antes da divulgação pública. Segundo o jornal The Guardian, os responsáveis pelas finanças sabiam do estouro orçamentário do empreendimento Snowy Hydro em março de dois mil e vinte e cinco.",
+    "regiao": "europa",
+    "fontes": [
+     "The Guardian World"
+    ],
+    "links": [
+     "https://www.theguardian.com/australia-news/2026/nov/30/snowy-hydro-inquiry-expansion-blow-out-cost"
+    ],
+    "citacao": {
+     "veiculo": "The Guardian World",
+     "quando": "29/11 23h26",
+     "link": "https://www.theguardian.com/australia-news/2026/nov/30/snowy-hydro-inquiry-expansion-blow-out-cost",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Roubo de cobre em templos do Japão",
+    "texto": "Templos e santuários no Japão têm sido alvo de furtos de cobre devido à alta global no preço do metal. De acordo com o jornal The Guardian, criminosos roubam painéis de telhado e fiação para atender à demanda impulsionada pelos setores de energia renovável e veículos elétricos, o que levou o país a endurecer as leis de combate a esse tipo de crime.",
+    "regiao": "asia",
+    "fontes": [
+     "The Guardian World"
+    ],
+    "links": [
+     "https://www.theguardian.com/world/2026/nov/30/copper-theft-japan-temples-shrines-metal-prices-surge"
+    ],
+    "citacao": {
+     "veiculo": "The Guardian World",
+     "quando": "30/11 01h11",
+     "link": "https://www.theguardian.com/world/2026/nov/30/copper-theft-japan-temples-shrines-metal-prices-surge",
+     "idioma": "en",
+     "trecho": ""
+    }
+   }
+  ],
+  "roteiro": "Seguimos agora com os principais destaques da editoria de Clima e Meio Ambiente para esta segunda-feira, trinta de novembro de dois mil e vinte e seis.\n\nO Norte, o Centro-Oeste e o Sudeste do Brasil devem registrar chuvas intensas nos próximos dias devido à chegada de uma Zona de Convergência do Atlântico Sul. De acordo com informações divulgadas pelo portal Globo Rural, esta é a primeira ocorrência do fenômeno durante a atual estação chuvosa. Os meteorologistas preveem que o volume acumulado de água poderá ultrapassar duzentos milímetros em algumas localidades até o dia cinco de dezembro, exigindo atenção da população nas áreas afetadas.\n\nEnquanto isso, na região amazônica, a situação dos incêndios florestais preocupa autoridades e especialistas em biodiversidade. Segundo reportagem publicada pelo portal G1, o fogo que consome áreas no sul do Amapá está dizimando espécies animais e vegetais nos municípios de Laranjal do Jari e Vitória do Jari. O impacto das chamas destrói ninhos e habitats em florestas de igapó, enquanto a fumaça densa gerada pelas queimadas também obrigou o poder público a reforçar cuidados de saúde durante celebrações tradicionais no Pará, segundo o jornal Folha de S.Paulo.\n\nEm iniciativas voltadas à sustentabilidade e recuperação ambiental, o estado do Rio Grande do Sul ganha destaque com um projeto que transforma resíduos de esgoto em adubo orgânico. Conforme noticiado pelo Canal Rural, a iniciativa chamada Elo Verde opera cinco viveiros com capacidade para produzir cinquenta mil mudas. Todo o material resultante do tratamento dos dejetos é empregado diretamente na recomposição de áreas degradadas e de regiões que foram duramente atingidas por enchentes recentes.\n\nOlhando para o cenário internacional, questões relacionadas à infraestrutura e ao acesso a recursos básicos continuam mobilizando comunidades e governos. De acordo com a agência Organização das Nações Unidas News Clima, voluntários na cidade norte-americana de Baltimore têm atuado para enfrentar uma crise de abastecimento que muitas vezes passa invisível em economias desenvolvidas. A falta de acesso regular à água limpa em comunidades vulneráveis evidencia o tamanho dos desafios sociais e estruturais ainda presentes em países de alta renda.\n\nAinda nos Estados Unidos, cientistas e equipes de monitoramento ambiental registraram um fato incomum na costa atlântica da Flórida. Segundo a publicação Inside Climate News, tartarugas marinhas de hábitos tipicamente tropicais começaram a construir ninhos em praias situadas mais ao norte do que o habitual. O comportamento atípico surpreendeu os técnicos locais e agora passa por investigações mais profundas para entender as possíveis ligações com as mudanças nos padrões climáticos da região.\n\nMudando para o continente europeu, novas regras ambientais voltadas para a indústria automobilística começam a vigorar com a implementação da norma conhecida como Euro 7. De acordo com o canal Euronews, a legislação da União Europeia deixa de focar apenas nos limites tradicionais de emissões de escapamento e passa a regular também o desgaste gerado por freios, pneus e baterias. A medida busca reduzir a poluição particulada gerada pelo uso cotidiano dos veículos nas estradas e cidades europeias.\n\nAinda na Europa e no setor de infraestrutura energética, documentos entregues a uma comissão de inquérito na Austrália revelam novos desdobramentos sobre estouros orçamentários. Segundo o jornal The Guardian, o governo federal havia sido avisado em março de dois mil e vinte e cinco sobre pressões financeiras significativas na expansão do projeto de energias renováveis Snowy Hydro, meses antes de o aumento dos custos vir a público.\n\nPara encerrar os destaques do meio ambiente, o mercado global de metais tem gerado impactos inusitados no patrimônio cultural asiático. Conforme relatado pelo jornal The Guardian, templos e santuários no Japão tornaram-se alvo frequente de ladrões de cobre. O forte aumento no preço do metal, impulsionado pela demanda dos setores de energia limpa e de veículos elétricos, levou criminosos a furtarem fiações e painéis de telhados em locais sagrados, forçando o endurecimento das leis locais de proteção ao patrimônio."
+ },
+ {
+  "id": "tecnologia",
+  "titulo": "Tecnologia",
+  "cor": "#14254A",
+  "cor2": "#2F5DA8",
+  "itens": [
+   {
+    "titulo": "Avanço de chips na China",
+    "texto": "A empresa chinesa ChangXin Memory Technologies vai apresentar pesquisas sobre a nova geração de chips de memória DRAM ao lado da sul-coreana SK hynix. A apresentação conjunta ocorrerá em fevereiro, na conferência internacional de circuitos de estado sólido em São Francisco. A iniciativa marca o avanço da fabricante chinesa em designs avançados que podem desafiar a liderança tecnológica sul-coreana, segundo o jornal Korea Herald.",
+    "regiao": "asia",
+    "fontes": [
+     "Korea Herald"
+    ],
+    "links": [
+     "https://www.koreaherald.com/article/10954029"
+    ],
+    "citacao": {
+     "veiculo": "Korea Herald",
+     "quando": "30/11 02h20",
+     "link": "https://www.koreaherald.com/article/10954029",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Dependência de semicondutores e IA",
+    "texto": "As exportações de semicondutores da Coreia do Sul estão cada vez mais dependentes dos investimentos em inteligência artificial feitos pelas gigantes de tecnologia dos Estados Unidos. É o que aponta uma análise divulgada pelo Banco da Coreia. No período de doze meses encerrado em junho, a fatia da China nas exportações sul-coreanas ligadas à inteligência artificial caiu para vinte e seis vírgula oito por cento, conforme o Korea Herald.",
+    "regiao": "asia",
+    "fontes": [
+     "Korea Herald"
+    ],
+    "links": [
+     "https://www.koreaherald.com/article/10954062"
+    ],
+    "citacao": {
+     "veiculo": "Korea Herald",
+     "quando": "30/11 02h31",
+     "link": "https://www.koreaherald.com/article/10954062",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Segurança de dados em Hong Kong",
+    "texto": "Hong Kong precisa lidar com vazamentos de dados caso queira se consolidar como um centro internacional de inteligência and tecnologia. A cidade ocupa a décima primeira posição em um ranking global de economia digital e inteligência artificial. O governo local reiterou o compromisso com a inovação, mas enfrenta desafios na proteção de informações, de acordo com o jornal South China Morning Post.",
+    "regiao": "asia",
+    "fontes": [
+     "South China Morning Post"
+    ],
+    "links": [
+     "https://www.scmp.com/opinion/hong-kong-opinion/article/3376099/hong-kong-opinion/article/3376099/hong-kong-must-tackle-data-breaches-if-it-wants-be-ai-centre"
+    ]
+   },
+   {
+    "titulo": "Guerra de baixo custo",
+    "texto": "O uso de tecnologias de baixo custo, como drones e conexões via satélite Starlink, tem transformado a capacidade de disuasão militar dos Estados. A avaliação aponta que armamentos econômicos desafiam equipamentos militares tradicionais de alto valor financeiro. A mudança altera estratégias de defesa em diversos países, segundo o jornal El País América.",
+    "regiao": "latam",
+    "fontes": [
+     "El País América"
+    ],
+    "links": [
+     "https://elpais.com/tecnologia/2026-11-30/la-tecnologia-de-la-guerra-low-cost-trastorna-el-poder-disuasorio-de-los-estados-con-un-dron-de-3600-euros-puedes-cargarte-un-tanque-de-9-millones.html"
+    ],
+    "citacao": {
+     "veiculo": "El País América",
+     "quando": "30/11 01h30",
+     "link": "https://elpais.com/tecnologia/2026-11-30/la-tecnologia-de-la-guerra-low-cost-trastorna-el-poder-disuasorio-de-los-estados-con-un-dron-de-3600-euros-puedes-cargarte-un-tanque-de-9-millones.html",
+     "idioma": "es",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Robôs de IA em ligações",
+    "texto": "Bots de inteligência artificial com vozes extremamente humanas estão realizando chamadas automatizadas para cidadãos na Austrália. Os robôs abordam temas relacionados a fundos de aposentadoria e utilizam recursos como pausas e respirações audíveis para simular atendentes reais. A prática gera alertas sobre o uso de tecnologia avançada em contatos telefônicos, segundo o jornal The Guardian.",
+    "regiao": "europa",
+    "fontes": [
+     "The Guardian World"
+    ],
+    "links": [
+     "https://www.theguardian.com/australia-news/2026/nov/30/hear-the-eerily-human-ai-bots-cold-calling-australians-about-their-super"
+    ],
+    "citacao": {
+     "veiculo": "The Guardian World",
+     "quando": "30/11 03h00",
+     "link": "https://www.theguardian.com/australia-news/2026/nov/30/hear-the-eerily-human-ai-bots-cold-calling-australians-about-their-super",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Ciberataques com inteligência artificial",
+    "texto": "A organização College Board informou que hackers provavelmente utilizaram ferramentas de inteligência artificial para acessar contas de estudantes em sistemas de auxílio financeiro. O ataque comprometeu nomes e endereços de e-mail de alguns usuários cadastrados na plataforma do exame SAT. O caso reforça os riscos de invasões automatizadas em portais educacionais, segundo a rádio pública norte-americana NPR News.",
+    "regiao": "eua",
+    "fontes": [
+     "NPR News"
+    ],
+    "links": [
+     "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts"
+    ],
+    "citacao": {
+     "veiculo": "NPR News",
+     "quando": "29/11 13h32",
+     "link": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Desafios no mercado de eletrônicos",
+    "texto": "O mercado de notebooks voltados para jogos enfrenta um cenário de preços mais elevados e poucas mudanças em unidades de processamento gráfico. Consumidores em busca de promoções durante o período de liquidações encontram aumentos influenciados por custos de memória RAM. As informações são do site especializado The Verge.",
+    "regiao": "eua",
+    "fontes": [
+     "The Verge"
+    ],
+    "links": [
+     "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer"
+    ],
+    "citacao": {
+     "veiculo": "The Verge",
+     "quando": "29/11 14h17",
+     "link": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Balanço da Cyber Monday",
+    "texto": "O comércio eletrônico registra o movimento da Cyber Monday com ofertas voltadas exclusivamente para o ambiente digital. O evento ocorre na primeira segunda-feira após as promoções de sexta-feira e mantém alertas de segurança contra golpes virtuais. As recomendações para evitar fraudes continuam as mesmas adotadas no restante do varejo online, segundo o portal G1.",
+    "regiao": "brasil",
+    "fontes": [
+     "G1"
+    ],
+    "links": [
+     "https://g1.globo.com/guia/guia-de-compras/cyber-monday-o-que-e-a-data-de-ofertas-na-internet.ghtml"
+    ],
+    "citacao": {
+     "veiculo": "G1",
+     "quando": "30/11 02h00",
+     "link": "https://g1.globo.com/guia/guia-de-compras/cyber-monday-o-que-e-a-data-de-ofertas-na-internet.ghtml",
+     "idioma": "pt",
+     "trecho": "A Cyber Monday é vista como uma continuação da Black Friday Divulgação Hoje (30) é a Cyber Monday."
+    }
+   }
+  ],
+  "roteiro": "Seguimos agora para a editoria de Tecnologia do boletim Brasil e Mundo Hoje, trazendo os principais desdobramentos sobre o setor no cenário nacional e internacional.\n\nNo mercado asiático de semicondutores, a fabricante chinesa ChangXin Memory Technologies vai apresentar pesquisas sobre uma nova geração de chips de memória DRAM ao lado da sul-coreana SK hynix. A apresentação conjunta ocorrerá em fevereiro, durante uma importante conferência internacional de circuitos em São Francisco. A iniciativa marca o avanço da empresa chinesa em designs avançados que podem desafiar a liderança tecnológica sul-coreana, segundo o jornal Korea Herald.\n\nAinda sobre o setor de chips, as exportações sul-coreanas ligadas a essa tecnologia estão cada vez mais dependentes dos investimentos em inteligência artificial feitos pelas gigantes dos Estados Unidos. É o que aponta uma análise divulgada pelo Banco da Coreia. No período de doze meses encerrado em junho, a fatia da China nas exportações da Coreia do Sul voltadas para inteligência artificial registrou queda, conforme o Korea Herald.\n\nPassando para a região administrativa de Hong Kong, autoridades locais foram alertadas sobre a necessidade de combater vazamentos de dados para se consolidar como um polo de inteligência artificial. Atualmente, a cidade ocupa a décima primeira posição em um ranking global de economia digital. O governo reiterou o compromisso com o setor tecnológico, mas enfrenta desafios na proteção de informações, de acordo com o jornal South China Morning Post.\n\nNas questões de defesa e segurança global, o avanço da tecnologia militar de baixo custo tem transformado a capacidade de disuasão dos Estados. O uso de drones econômicos e conexões via satélite desafia equipamentos militares tradicionais de alto valor financeiro. A mudança altera estratégias de defesa em diversos países, segundo o jornal El País América.\n\nNo campo da inteligência artificial aplicada, bots com vozes extremamente humanas estão realizando chamadas automatizadas para cidadãos na Austrália. Os robôs abordam temas sobre fundos de aposentadoria e utilizam recursos como pausas e respirações para simular atendentes reais. A prática gera novos alertas sobre o uso de tecnologia em contatos telefônicos, segundo o jornal The Guardian.\n\nEm segurança cibernética nos Estados Unidos, a organização College Board informou que hackers provavelmente utilizaram ferramentas de inteligência artificial para acessar contas de estudantes em sistemas educacionais. O ataque comprometeu dados cadastrais de usuários em plataformas de auxílio financeiro. O caso reforça os riscos de invasões automatizadas, de acordo com a rádio pública norte-americana NPR News.\n\nAinda no mercado norte-americano, o setor de eletrônicos enfrenta um cenário de preços elevados para notebooks voltados para jogos. Consumidores encontram aumentos influenciados por custos de memória RAM durante o período de promoções. As informações sobre o mercado de tecnologia de consumo são do site especializado The Verge.\n\nFechando o panorama de tecnologia e comércio, o Brasil registra o movimento da Cyber Monday com ofertas voltadas para o ambiente digital. O evento movimenta lojas virtuais nesta segunda-feira, exigindo atenção redobrada dos consumidores contra golpes na internet. As recomendações de segurança digital seguem as mesmas adotadas nas tradicionais liquidações do varejo online, segundo o portal G1."
+ },
+ {
+  "id": "ia",
+  "titulo": "Inteligência Artificial",
+  "cor": "#2A1B4A",
+  "cor2": "#6A4FB3",
+  "itens": [
+   {
+    "titulo": "CEO da Nvidia vai depor no Congresso dos Estados Unidos",
+    "texto": "O diretor-executivo da Nvidia, Jensen Huang, deve prestar depoimento em comissões do Congresso americano nesta semana. Legisladores pretendem questionar o executivo sobre segurança nacional, possíveis acessos de芯片 da China e detalhes sobre uma suposta relação pessoal. O caso ganha relevância diante das restrições de exportação de tecnologia avançada.",
+    "regiao": "eua",
+    "fontes": [
+     "The Guardian World",
+     "The Verge",
+     "PBS NewsHour"
+    ],
+    "links": [
+     "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang",
+     "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+     "https://www.pbs.org/newshour/politics/top-trump-economic-adviser-downplays-security-risk-of-huang-affair-as-nvidia-ceo-heads-to-d-c"
+    ],
+    "citacao": {
+     "veiculo": "The Guardian World",
+     "quando": "29/11 14h48",
+     "link": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Música gerada por inteligência artificial vence programa de TV na Coreia do Sul",
+    "texto": "Pela primeira vez na história da televisão sul-coreana, uma música criada com auxílio de inteligência artificial conquistou o primeiro lugar em um programa musical semanal. A canção interpretada por uma artista virtual superou concorrentes humanos no ranking. O episódio levanta debates sobre o espaço da tecnologia na indústria artística do país.",
+    "regiao": "asia",
+    "fontes": [
+     "Korea Herald"
+    ],
+    "links": [
+     "https://www.koreaherald.com/article/10954010"
+    ],
+    "citacao": {
+     "veiculo": "Korea Herald",
+     "quando": "30/11 02h06",
+     "link": "https://www.koreaherald.com/article/10954010",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Banco Central da Coreia aponta alta dependência de gigantes de tecnologia dos Estados Unidos",
+    "texto": "Análise divulgada pelo Banco Central da Coreia do Sul indica que o país está cada vez mais dependente dos investimentos em inteligência artificial feitos por gigantes tecnológicos americanos. Enquanto isso, a participação da China nas exportações sul-coreanas de semicondutores apresentou queda no período de doze meses até junho de dois mil e vinte e seis, segundo a instituição.",
+    "regiao": "asia",
+    "fontes": [
+     "Korea Herald"
+    ],
+    "links": [
+     "https://www.koreaherald.com/article/10954062"
+    ],
+    "citacao": {
+     "veiculo": "Korea Herald",
+     "quando": "30/11 02h31",
+     "link": "https://www.koreaherald.com/article/10954062",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Inteligência artificial é usada para antecipar sintomas de demência",
+    "texto": "Ferramentas de inteligência artificial estão sendo desenvolvidas para detectar o risco de demência antes mesmo do aparecimento dos primeiros sintomas clínicos. A tecnologia promete facilitar o acompanhamento médico e apoiar pacientes e familiares. O avanço busca otimizar intervenções precoces na área da saúde, segundo publicações especializadas.",
+    "regiao": "latam",
+    "fontes": [
+     "El País América"
+    ],
+    "links": [
+     "https://elpais.com/salud-y-bienestar/2026-11-30/una-inteligencia-artificial-para-anticipar-la-demencia-antes-de-que-aparezcan-los-sintomas.html"
+    ],
+    "citacao": {
+     "veiculo": "El País América",
+     "quando": "30/11 01h30",
+     "link": "https://elpais.com/salud-y-bienestar/2026-11-30/una-inteligencia-artificial-para-anticipar-la-demencia-antes-de-que-aparezcan-los-sintomas.html",
+     "idioma": "es",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Bots com inteligência artificial realizam chamadas automatizadas na Austrália",
+    "texto": "Moradores da Austrália têm recebido ligações de robôs humanizados de atendimento telefônico criados com inteligência artificial. Os sistemas utilizam pausas naturais e respirações simuladas para convencer cidadãos a tomarem decisões sobre suas economias de aposentadoria. O caso gerou alertas sobre fraudes e a necessidade de regulamentação dessas práticas.",
+    "regiao": "europa",
+    "fontes": [
+     "The Guardian World"
+    ],
+    "links": [
+     "https://www.theguardian.com/australia-news/2026/nov/30/hear-the-eerily-human-ai-bots-cold-calling-australians-about-their-super"
+    ],
+    "citacao": {
+     "veiculo": "The Guardian World",
+     "quando": "30/11 03h00",
+     "link": "https://www.theguardian.com/australia-news/2026/nov/30/hear-the-eerily-human-ai-bots-cold-calling-australians-about-their-super",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "College Board aponta uso de inteligência artificial em invasão de contas de estudantes",
+    "texto": "A organização administradora do exame SAT informou que hackers provavelmente utilizaram ferramentas de inteligência artificial para burlar sistemas de segurança. A invasão permitiu o acesso a contas estudantis usadas para pedidos de auxílio financeiro e inscrições. Nomes e e-mails de alguns usuários foram expostos, de acordo com a administração.",
+    "regiao": "eua",
+    "fontes": [
+     "NPR News"
+    ],
+    "links": [
+     "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts"
+    ],
+    "citacao": {
+     "veiculo": "NPR News",
+     "quando": "29/11 13h32",
+     "link": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Servidor da Gigabyte com chips restritos da Nvidia é localizado em Xangai",
+    "texto": "Um servidor fabricado pela empresa taiwanesa Gigabyte contendo setenta e dois chips restritos da Nvidia foi encontrado em um centro de dados em Xangai. A companhia declarou que o equipamento não deveria estar na China e que desconhece como a unidade chegou ao local. O incidente ocorre em meio a rigorosos controles de exportação de tecnologia.",
+    "regiao": "asia",
+    "fontes": [
+     "Channel NewsAsia"
+    ],
+    "links": [
+     "https://www.channelnewsasia.com/east-asia/taiwan-gigabyte-nvidia-chips-china-malaysian-customer-6591546"
+    ],
+    "citacao": {
+     "veiculo": "Channel NewsAsia",
+     "quando": "30/11 01h58",
+     "link": "https://www.channelnewsasia.com/east-asia/taiwan-gigabyte-nvidia-chips-china-malaysian-customer-6591546",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Tecnologia vestível aproxima eletrônicos do corpo humano",
+    "texto": "Startups estão desenvolvendo dispositivos que colocam circuitos eletrônicos diretamente sobre a pele e os olhos humanos. Entre as inovações estão lentes de contato inteligentes e curativos tecnológicos. O setor explora novas fronteiras na interação entre hardware e biologia, segundo informações divulgadas pelo ecossistema de inovação.",
+    "regiao": "eua",
+    "fontes": [
+     "TechCrunch AI"
+    ],
+    "links": [
+     "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
+    ],
+    "citacao": {
+     "veiculo": "TechCrunch AI",
+     "quando": "29/11 18h54",
+     "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+     "idioma": "en",
+     "trecho": ""
+    }
+   }
+  ],
+  "roteiro": "Seguimos agora com os principais desdobramentos na área de inteligência artificial ao redor do planeta nesta segunda-feira.\n\nO diretor-executivo da Nvidia, Jensen Huang, vai prestar depoimento em comissões do Congresso americano ao longo desta semana. Legisladores pretendem questionar o executivo sobre segurança nacional, o acesso chinês a semicondutores avançados e detalhes sobre uma suposta relação pessoal. O caso ganha relevância política em Washington diante das rigorosas restrições comerciais impostas pelo governo dos Estados Unidos, segundo veículos como o jornal The Guardian e a rede PBS NewsHour.\n\nNa Coreia do Sul, uma música criada com auxílio de inteligência artificial conquistou pela primeira vez o primeiro lugar em um programa musical televisivo semanal. A canção interpretada por uma artista virtual superou concorrentes humanos no ranking oficial. O episódio levanta debates acalorados sobre o espaço da tecnologia na indústria artística e na cultura pop do país, conforme apontado pelo Korea Herald.\n\nAinda no cenário sul-coreano, uma análise divulgada pelo Banco Central do país indica uma dependência cada vez maior dos investimentos em inteligência artificial feitos por gigantes tecnológicos americanos. Enquanto isso, a participação da China nas exportações de semicondutores sul-coreanas apresentou queda no período de doze meses encerrado em junho de dois mil e vinte e seis, de acordo com o instituto de pesquisa da autoridade monetária.\n\nNa área da saúde, novas ferramentas de inteligência artificial estão sendo desenvolvidas para detectar o risco de demência antes mesmo do surgimento dos primeiros sintomas clínicos. A tecnologia promete facilitar o acompanhamento médico e apoiar pacientes e familiares. O avanço busca otimizar intervenções precoces e melhorar a qualidade de vida, segundo informações publicadas pelo jornal El País.\n\nEnquanto isso, na Austrália, moradores têm recebido ligações de robôs humanizados de atendimento telefônico criados com inteligência artificial. Os sistemas utilizam pausas naturais e respirações simuladas para convencer cidadãos a tomarem decisões sobre suas economias de aposentadoria. O caso gerou fortes alertas sobre fraudes telefônicas e a urgência de regulamentação para essas práticas, conforme reportado pelo The Guardian.\n\nNos Estados Unidos, a organização College Board informou que hackers provavelmente utilizaram ferramentas de inteligência artificial para burlar sistemas de segurança de contas estudantis. A invasão permitiu o acesso a dados usados em pedidos de auxílio financeiro, expondo nomes e e-mails de usuários. A entidade responsável pelo exame SAT já investiga o incidente, segundo a rede NPR News.\n\nNa Ásia, um servidor fabricado pela empresa taiwanesa Gigabyte contendo setenta e dois chips restritos da Nvidia foi localizado em um centro de dados em Xangai. A companhia declarou que o equipamento não deveria estar na China e que desconhece como a unidade chegou ao local. O caso evidencia os desafios na fiscalização do comércio global de semicondutores, de acordo com a emissora Channel NewsAsia.\n\nFechando o panorama de inovação, startups estão desenvolvendo dispositivos que colocam circuitos eletrônicos diretamente sobre a pele e os olhos humanos. Entre as inovações avaliadas estão lentes de contato inteligentes e curativos tecnológicos que monitoram a saúde. O setor explora novas fronteiras na interação entre hardware e biologia, segundo o portal TechCrunch."
+ },
+ {
+  "id": "saude",
+  "titulo": "Saúde",
+  "cor": "#0B3B3F",
+  "cor2": "#1C8C8C",
+  "itens": [
+   {
+    "titulo": "Preços recordes do ouro impulsionam surtos de doenças letais",
+    "texto": "O aumento na demanda pelo metal precioso provocou um boom na mineração ilegal, transformando garimpos em incubadoras de doenças mortais como malária e tuberculose. De acordo com o jornal The New York Times, a expansão dessas atividades sem controle sanitário representa um grave risco global à saúde pública.",
+    "regiao": "eua",
+    "fontes": [
+     "New York Times"
+    ],
+    "links": [
+     "https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html"
+    ],
+    "citacao": {
+     "veiculo": "New York Times",
+     "quando": "29/11 16h23",
+     "link": "https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Dispositivo inteligente de fio dental detecta sinais precoces de doenças graves",
+    "texto": "Pesquisadores em Hong Kong desenvolveram um fio dental tecnológico capaz de realizar exames de saúde em casa através da análise de fluidos da gengiva. Segundo o jornal South China Morning Post, o equipamento rastreia biomarcadores metabólicos e orais para identificar indícios de diabetes e até câncer.",
+    "regiao": "asia",
+    "fontes": [
+     "South China Morning Post"
+    ],
+    "links": [
+     "https://www.scmp.com/news/china/science/article/3375985/daily-health-check-home-smart-floss-device-detects-early-signs-serious-disease"
+    ],
+    "citacao": {
+     "veiculo": "South China Morning Post",
+     "quando": "29/11 23h00",
+     "link": "https://www.scmp.com/news/china/science/article/3375985/daily-health-check-home-smart-floss-device-detects-early-signs-serious-disease",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "A urgência de investir em políticas para doenças raras na Europa",
+    "texto": "O avanço da ciência médica na área de doenças raras está correndo em ritmo muito superior ao das políticas públicas vigentes no continente europeu. Conforme publicado pela Politico Europe, os pacientes acabam arcando com o preço dessa lentidão regulatória e da falta de investimentos adequados.",
+    "regiao": "europa",
+    "fontes": [
+     "Politico Europe"
+    ],
+    "links": [
+     "https://www.politico.eu/sponsored-content/why-investing-in-rare-diseases-makes-a-difference/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    ],
+    "citacao": {
+     "veiculo": "Politico Europe",
+     "quando": "30/11 01h00",
+     "link": "https://www.politico.eu/sponsored-content/why-investing-in-rare-diseases-makes-a-difference/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+     "idioma": "en",
+     "trecho": ""
+    }
+   }
+  ],
+  "roteiro": "Seguimos agora com os principais destaques da editoria de Saúde para esta segunda-feira, trazendo novidades sobre o impacto de atividades econômicas e tecnológicas na qualidade de vida e no bem-estar da população mundial.\n\nO mercado internacional do ouro tem gerado reflexos alarmantes e inesperados para a saúde pública em várias regiões do planeta. A disparada histórica nos preços do metal precioso provocou uma expansão vertiginosa da mineração ilegal para atender a essa alta demanda. De acordo com o jornal New York Times, esses locais de extração clandestina tornaram-se verdadeiros focos e incubadoras de algumas das doenças mais perigosas e letais do mundo. Entre os problemas identificados nos acampamentos de garimpo estão surtos graves de malária e tuberculose, colocando em risco não apenas os trabalhadores envolvidos, mas também as populações locais do entorno. Especialistas apontam que a falta completa de saneamento e controle sanitário nessas áreas desafia os esforços globais de contenção epidemiológica.\n\nNa tecnologia voltada para o cuidado pessoal, uma inovação recente promete transformar a rotina de higiene bucal em um monitoramento médico constante. Pesquisadores baseados em Hong Kong desenvolveram um novo dispositivo inteligente em formato de fio dental de uso único. Segundo o jornal South China Morning Post, o equipamento consegue coletar fluidos da linha gengival durante a limpeza dos dentes para rastrear marcadores metabólicos e orais. Esse exame feito em casa tem capacidade para detectar precocemente sinais de graves enfermidades, como diabetes, problemas periodontais e até mesmo o surgimento de tumores malignos. A novidade aproxima o diagnóstico preventivo do cotidiano das pessoas, facilitando a busca por atendimento médico especializado antes que os sintomas se tornem avançados.\n\nFechando os destaques da saúde, um alerta vem da Europa sobre a urgência de destinar mais recursos financeiros para o combate e tratamento de patologias pouco frequentes. A ciência tem avançado de maneira veloz no desenvolvimento de terapias, mas as leis e as diretrizes políticas do continente continuam estagnadas. Conforme publicado pela Politico Europe, são os pacientes que acabam pagando o preço mais alto por essa lacuna entre a inovação farmacêutica e a lentidão dos governos. Especialistas e associações médicas reforçam que maiores investimentos no setor são fundamentais para garantir acesso igualitário a tratamentos inovadores e salvar vidas em situação de extrema vulnerabilidade."
+ },
+ {
+  "id": "cultura",
+  "titulo": "Cultura",
+  "cor": "#4A2410",
+  "cor2": "#C2612B",
+  "itens": [
+   {
+    "titulo": "Shows gratuitos na SIM São Paulo",
+    "texto": "A Semana Internacional de Música de São Paulo promove apresentações gratuitas de nomes como Karol Conká e Rincon Sapiência. O evento reúne conferências, painéis e debates sobre a indústria criativa na capital paulista. A iniciativa busca fomentar a cena musical e ampliar o acesso do público à cultura urbana.",
+    "regiao": "brasil",
+    "fontes": [
+     "Folha de S.Paulo"
+    ],
+    "links": [
+     "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://guia.folha.uol.com.br/shows/2026/11/karol-conka-e-rincon-sapiencia-fazem-shows-gratuitos-na-sim-sao-paulo.shtml"
+    ],
+    "citacao": {
+     "veiculo": "Folha de S.Paulo",
+     "quando": "29/11 23h00",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://guia.folha.uol.com.br/shows/2026/11/karol-conka-e-rincon-sapiencia-fazem-shows-gratuitos-na-sim-sao-paulo.shtml",
+     "idioma": "pt",
+     "trecho": "A Semana Internacional de Música de São Paulo, a SIM São Paulo, evento dedicado à indústria musical e à economia criativa, realiza nova edição na capital paulista."
+    }
+   },
+   {
+    "titulo": "Arte com escombros em Damasco",
+    "texto": "Artistas na capital da Síria transformam os escombros deixados pelos conflitos armados em obras de arte e símbolos de esperança. A iniciativa demonstra a resiliência da população local por meio da expressão criativa. O trabalho cultural busca resgatar a identidade e projetar um futuro de reconstrução para a comunidade.",
+    "regiao": "europa",
+    "fontes": [
+     "France 24"
+    ],
+    "links": [
+     "https://www.france24.com/en/in-damascus-syria-transforming-war-rubble-into-art-and-symbols-of-hope"
+    ],
+    "citacao": {
+     "veiculo": "France 24",
+     "quando": "29/11 14h43",
+     "link": "https://www.france24.com/en/in-damascus-syria-transforming-war-rubble-into-art-and-symbols-of-hope",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Financiamento de artes e esportes em Hong Kong",
+    "texto": "O governo de Hong Kong determinou que os recursos públicos destinados à cultura e ao esporte devem gerar retorno financeiro ou social mensurável. A declaração foi feita pela secretária de Cultura, Esportes e Turismo, Rosanna Law Shuk-pui. A medida encerra o modelo de subsídios tradicionais sem exigência de resultados práticos.",
+    "regiao": "asia",
+    "fontes": [
+     "South China Morning Post"
+    ],
+    "links": [
+     "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376231/hong-kong-arts-sports-funding-should-yield-return-investment-tourism-chief"
+    ],
+    "citacao": {
+     "veiculo": "South China Morning Post",
+     "quando": "30/11 00h38",
+     "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376231/hong-kong-arts-sports-funding-should-yield-return-investment-tourism-chief",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Atleta sul-coreano premiado no taekwondo",
+    "texto": "O atleta Moon Jin-ho foi eleito o melhor atleta masculino do ano pela World Taekwondo. Ele se tornou o primeiro sul-coreano a receber a honraria em sete anos. A premiação ocorreu durante a cerimônia oficial realizada em Astana, no Casaquistão, destacando o desempenho esportivo internacional.",
+    "regiao": "asia",
+    "fontes": [
+     "Korea Herald"
+    ],
+    "links": [
+     "https://www.koreaherald.com/article/10954145"
+    ],
+    "citacao": {
+     "veiculo": "Korea Herald",
+     "quando": "30/11 02h58",
+     "link": "https://www.koreaherald.com/article/10954145",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Desconto em serviços de streaming de áudio",
+    "texto": "Plataformas de transmissão musical e arquivos de áudio anunciam promoções especiais durante o período de compras virtuais. Especialistas apontam que a iniciativa atrai novos ouvintes e incentiva o consumo legal de mídias digitais. O acesso facilitado fortalece a indústria fonográfica global no ambiente virtual.",
+    "regiao": "eua",
+    "fontes": [
+     "The Verge"
+    ],
+    "links": [
+     "https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale"
+    ],
+    "citacao": {
+     "veiculo": "The Verge",
+     "quando": "29/11 17h00",
+     "link": "https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Promoções de televisores no comércio digital",
+    "texto": "O mercado norte-americano registra reduções expressivas nos preços de aparelhos televisores de grandes marcas durante datas promocionais. Consumidores buscam substituições para equipamentos antigos em meio a ofertas que ultrapassam a metade do valor original. O setor de tecnologia observa alta demanda por entretenimento doméstico.",
+    "regiao": "eua",
+    "fontes": [
+     "The Verge"
+    ],
+    "links": [
+     "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026"
+    ],
+    "citacao": {
+     "veiculo": "The Verge",
+     "quando": "29/11 14h46",
+     "link": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Escolha de eletrônicos para consumo doméstico",
+    "texto": "Consumidores priorizam a aquisição de novos dispositivos de exibição de imagens após falhas técnicas em aparelhos tradicionais. A busca por modelos alternativos reflete mudanças nas preferências do público por design e funcionalidade. O mercado de eletrônicos segue aquecido com foco em entretenimento em casa.",
+    "regiao": "eua",
+    "fontes": [
+     "The Verge"
+    ],
+    "links": [
+     "https://www.scmp.com/news/china/science/article/3375985/daily-health-check-home-smart-floss-device-detects-early-signs-serious-disease"
+    ],
+    "citacao": {
+     "veiculo": "South China Morning Post",
+     "quando": "29/11 23h00",
+     "link": "https://www.scmp.com/news/china/science/article/3375985/daily-health-check-home-smart-floss-device-detects-early-signs-serious-disease",
+     "idioma": "en",
+     "trecho": ""
+    }
+   }
+  ],
+  "roteiro": "Seguimos agora para a editoria de cultura e entretenimento do nosso boletim, trazendo os principais destaques que movimentam o cenário artístico e tecnológico ao redor do Brasil e do mundo.\n\nA Semana Internacional de Música de São Paulo promove apresentações gratuitas de grandes nomes da cena nacional, como Karol Conká e Rincon Sapiência. O evento reúne conferências, painéis e debates sobre a economia criativa na capital paulista. A iniciativa busca fomentar a indústria musical e ampliar o acesso do público à cultura urbana, segundo a Folha de S.Paulo.\n\nIndo para o cenário internacional, artistas na capital da Síria transformam os escombros deixados pelos conflitos armados em obras de arte e símbolos de esperança. A iniciativa demonstra a resiliência da população local por meio da expressão criativa e dos projetos comunitários. O trabalho cultural busca resgatar a identidade e projetar um futuro de reconstrução para a comunidade, de acordo com a France 24.\n\nJá em Hong Kong, o governo determinou que os recursos públicos destinados à cultura e ao esporte devem gerar retorno financeiro ou social mensurável. A declaração foi feita pela secretária de Cultura, Esportes e Turismo, Rosanna Law Shuk-pui, durante um evento oficial. A medida encerra o modelo de subsídios tradicionais sem exigência de resultados práticos para a sociedade, segundo o South China Morning Post.\n\nAinda no continente asiático, o atleta Moon Jin-ho foi eleito o melhor atleta masculino do ano pela federação internacional de taekwondo. Ele se tornou o primeiro sul-coreano a receber a honraria em sete anos, marcando o esporte nacional. A premiação ocorreu durante a cerimônia oficial realizada em Astana, no Casaquistão, destacando o alto desempenho esportivo internacional, conforme informou o Korea Herald.\n\nEnquanto isso, plataformas de transmissão musical e arquivos de áudio anunciam promoções expressivas em cartões presente e downloads durante o período de compras virtuais. Especialistas apontam que a iniciativa atrai novos ouvintes e incentiva o consumo legal de mídias digitais em vários países. O acesso facilitado fortalece a indústria fonográfica global no ambiente virtual, segundo o portal The Verge.\n\nO mercado norte-americano também registra reduções expressivas nos preços de aparelhos televisores de grandes marcas durante as datas promocionais do comércio eletrônico. Consumidores buscam substituições para equipamentos antigos em meio a ofertas que ultrapassam a metade do valor original de fábrica. O setor de tecnologia observa alta demanda por entretenimento doméstico e dispositivos de alta definição, de acordo com a mesma fonte.\n\nPara fechar o nosso giro cultural e tecnológico, consumidores priorizam a aquisição de novos dispositivos de exibição de imagens após falhas técnicas em aparelhos tradicionais durante o feriado prolongado. A busca por modelos alternativos reflete mudanças nas preferências do público por design integrado e funcionalidade avançada. O mercado de eletrônicos segue movimentado com foco em inovação para o entretenimento em casa, segundo o The Verge."
+ },
+ {
+  "id": "checagem",
+  "titulo": "Checagem de fatos",
+  "cor": "#2B2F38",
+  "cor2": "#5E6778",
+  "itens": [
+   {
+    "titulo": "Checagem desmente vídeos fora de contexto sobre descarte de tomate",
+    "texto": "Publicações recentes nas redes sociais retiraram de contexto vídeos que mostram o descarte de tomates no Brasil. A checagem realizada pelo Estadão Verifica apurou que as imagens não refletem a realidade atual do mercado ou práticas fraudulentas generalizadas. A divulgação de material manipulado gera desinformação sobre o setor agrícola nacional, segundo o Estadão Verifica.",
+    "regiao": "brasil",
+    "fontes": [
+     "Estadão Verifica"
+    ],
+    "links": [
+     "https://www.estadao.com.br/estadao-verifica/publicacoes-tiram-contexto-descarte-tomates/"
+    ],
+    "citacao": {
+     "veiculo": "Estadão Verifica",
+     "quando": "27/11 09h51",
+     "link": "https://www.estadao.com.br/estadao-verifica/publicacoes-tiram-contexto-descarte-tomates/",
+     "idioma": "pt",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Verificação nega protestos de partidos de esquerda contra PEC de Nikolas Ferreira",
+    "texto": "Não há qualquer registro oficial de manifestação por parte de partidos de esquerda contra a proposta de emenda constitucional anunciada pelo parlamentar Nikolas Ferreira. De acordo com o Estadão Verifica, boatos espalhados na internet atribuíam falsos protestos à oposição. A checagem reforça a importância de verificar dados antes de associar grupos políticos a medidas legislativas.",
+    "regiao": "brasil",
+    "fontes": [
+     "Estadão Verifica"
+    ],
+    "links": [
+     "https://www.estadao.com.br/estadao-verifica/nao-ha-registro-de-manifestacao-de-partidos-de-esquerda-contra-pec-anunciada-por-nikolas-ferreira/"
+    ],
+    "citacao": {
+     "veiculo": "Estadão Verifica",
+     "quando": "27/11 10h39",
+     "link": "https://www.estadao.com.br/estadao-verifica/nao-ha-registro-de-manifestacao-de-partidos-de-esquerda-contra-pec-anunciada-por-nikolas-ferreira/",
+     "idioma": "pt",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Alerta alimentar na Espanha aponta fragmentos de vidro em frutos secos",
+    "texto": "A Agência Espanhola de Segurança Alimentar e Nutrição emitiu um alerta oficial sobre a presença de fragmentos de vidro em diversos produtos de frutos secos comercializados no país. Segundo a plataforma Maldita.es, marcas conhecidas como Auchan, El Corte Inglés, Lidl, Borges e Carrefour tiveram lotes afetados. A medida visa proteger os consumidores de riscos à saúde pública.",
+    "regiao": "europa",
+    "fontes": [
+     "Maldita.es"
+    ],
+    "links": [
+     "https://maldita.es/desinfo/20261127/la-agencia-espanola-de-seguridad-alimentaria-y-nutricion-aesan-publico-una-alerta-por-la-posible-presencia-de-fragmentos-de-vidrio-en-frutos-secos-procedentes-de-espana/"
+    ],
+    "citacao": {
+     "veiculo": "Maldita.es",
+     "quando": "27/11 09h21",
+     "link": "https://maldita.es/desinfo/20261127/la-agencia-espanola-de-seguridad-alimentaria-y-nutricion-aesan-publico-una-alerta-por-la-posible-presencia-de-fragmentos-de-vidrio-en-frutos-secos-procedentes-de-espana/",
+     "idioma": "es",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Desinformação sobre urnas e colégios eleitorais é esclarecida na Espanha",
+    "texto": "Durante as eleições gerais espanholas, checadores desmentiram boatos sobre supostas fraudes, mudanças de última hora em locais de votação e o papel da empresa Indra na contagem de votos. Conforme publicou o Maldita.es, o horário oficial de divulgação dos resultados provisórios segue o mesmo padrão de pleitos anteriores. O objetivo foi combater o fluxo de notícias falsas que tentavam desacreditar o processo democrático.",
+    "regiao": "europa",
+    "fontes": [
+     "Maldita.es"
+    ],
+    "links": [
+     "https://maldita.es/desinfo/20261129/el-29n-habra-pucherazo-socialista-porque-el-gobierno-retendra-los-resultados-de-las-elecciones-hasta-las-22-30-horas-de-la-noche/"
+    ],
+    "citacao": {
+     "veiculo": "Maldita.es",
+     "quando": "29/11 12h56",
+     "link": "https://maldita.es/desinfo/20261129/el-29n-habra-pucherazo-socialista-porque-el-gobierno-retendra-los-resultados-de-las-elecciones-hasta-las-22-30-horas-de-la-noche/",
+     "idioma": "es",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Resultados parciais apontam maioria do Partido Popular no Senado espanhol",
+    "texto": "As apurações das eleições gerais na Espanha indicam que o Partido Popular obteve a maioria absoluta no Senado com mais de setenta e cinco por cento dos votos apurados. A coligação rival, denominada Senado de Progresso, conquistou dezenas de assentos. As informações foram atualizadas ao longo da apuração e divulgadas pela agência Newtral.",
+    "regiao": "europa",
+    "fontes": [
+     "Newtral"
+    ],
+    "links": [
+     "https://www.newtral.es/directo-resultados-senado-elecciones/20261129/"
+    ],
+    "citacao": {
+     "veiculo": "Newtral",
+     "quando": "29/11 15h05",
+     "link": "https://www.newtral.es/directo-resultados-senado-elecciones/20261129/",
+     "idioma": "es",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Proposta sobre isenção de imposto em pensões na Espanha é requentada",
+    "texto": "Conteúdos que circulam nas redes sociais sobre uma proposta do partido Vox para isentar pensões contributivas do imposto de renda foram apresentados como se fossem novidades atuais. A investigação do Maldita.es esclarece que a medida já constava em programas eleitorais anteriores da legenda, datados de anos passados. A reutilização de propostas antigas costuma confundir o eleitorado durante períodos de votação.",
+    "regiao": "europa",
+    "fontes": [
+     "Maldita.es"
+    ],
+    "links": [
+     "https://maldita.es/desinfo/20261127/punto-del-programa-de-vox-las-pensiones-contributivas-estara-n-exentas-en-el-irpf-no-por-doble-tributacio-n-sino-por-justicia-con-quienes-han-tributado-durante-toda-su-vida-laboral-1915/"
+    ],
+    "citacao": {
+     "veiculo": "Maldita.es",
+     "quando": "27/11 11h39",
+     "link": "https://maldita.es/desinfo/20261127/punto-del-programa-de-vox-las-pensiones-contributivas-estara-n-exentas-en-el-irpf-no-por-doble-tributacio-n-sino-por-justicia-con-quienes-han-tributado-durante-toda-su-vida-laboral-1915/",
+     "idioma": "es",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Poema viralizado nas redes sociais não foi escrito por Federico García Lorca",
+    "texto": "Uma publicação compartilhada no Instagram gerou confusão ao atribuir falsamente o poema intitulado Pase lo que pase ao escritor Federico García Lorca. O portal Maldita.es confirmou que o próprio autor da postagem admitiu ser o criador do texto, concebido apenas como uma homenagem ao legado do poeta histórico. A checagem reforça o cuidado com a autoria de obras artísticas na internet.",
+    "regiao": "europa",
+    "fontes": [
+     "Maldita.es"
+    ],
+    "links": [
+     "https://maldita.es/desinfo/20261129/federico-garcia-lorca-escribio-este-poema-titulado-pase-lo-que-pase/"
+    ],
+    "citacao": {
+     "veiculo": "Maldita.es",
+     "quando": "29/11 13h27",
+     "link": "https://maldita.es/desinfo/20261129/federico-garcia-lorca-escribio-este-poema-titulado-pase-lo-que-pase/",
+     "idioma": "es",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Irã avalia proposta para abertura do Estreito de Ormuz",
+    "texto": "O governo iraniano declarou que mantém sobre a mesa uma proposta de dois dias para a reabertura do Estreito de Ormuz. A manifestação foi feita pelo chanceler iraniano, enquanto a marinha do país relatou que três petroleiros atingiram minas na região, culpando orientações equivocadas vindas dos Estados Unidos. Os dados foram repassados pela emissora Al Jazeera e monitorados internacionalmente.",
+    "regiao": "asia",
+    "fontes": [
+     "Al Jazeera"
+    ],
+    "links": [
+     "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss"
+    ],
+    "citacao": {
+     "veiculo": "Al Jazeera",
+     "quando": "30/11 00h57",
+     "link": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
+     "idioma": "en",
+     "trecho": ""
+    }
+   }
+  ],
+  "roteiro": "Seguimos agora para a nossa editoria de checagem de fatos, onde desvendamos o que é boato e o que é informação real no Brasil e no mundo.\n\nComeçamos pelo cenário nacional, onde publicações recentes nas redes sociais tiraram de contexto vídeos que mostram o descarte de tomates no país. A checagem realizada pelo Estadão Verifica apurou que as imagens não refletem a realidade atual do mercado ou práticas fraudulentas generalizadas. A divulgação desse tipo de material manipulado acaba gerando muita desinformação sobre o setor agrícola nacional, segundo o Estadão Verifica.\n\nAinda no campo político brasileiro, a verificação também negou protestos de partidos de esquerda contra a proposta de emenda constitucional anunciada pelo parlamentar Nikolas Ferreira. De acordo com o Estadão Verifica, boatos espalhados na internet atribuíam falsos protestos à oposição. A checagem reforça a importância de verificar dados antes de associar grupos políticos a medidas legislativas em tramitação, segundo o Estadão Verifica.\n\nPassando agora para a Europa, a Agência Espanhola de Segurança Alimentar e Nutrição emitiu um alerta oficial sobre a presença de fragmentos de vidro em diversos produtos de frutos secos comercializados no país. Segundo a plataforma Maldita.es, marcas conhecidas como Auchan, El Corte Inglés, Lidl, Borges e Carrefour tiveram lotes afetados por essa falha de produção. A medida visa proteger os consumidores de riscos graves à saúde pública, de acordo com o Maldita.es.\n\nAinda sobre o continente europeu, durante as eleições gerais espanholas, checadores desmentiram boatos sobre supostas fraudes, mudanças de última hora em locais de votação e o papel da empresa Indra na contagem de votos. Conforme publicou o Maldita.es, o horário oficial de divulgação dos resultados provisórios segue exatamente o mesmo padrão de pleitos anteriores. O objetivo foi combater o fluxo de notícias falsas que tentavam desacreditar o processo democrático, segundo o Maldita.es.\n\nAproveitando o contexto eleitoral, as apurações das eleições gerais na Espanha indicam que o Partido Popular obteve a maioria absoluta no Senado com mais de setenta e cinco por cento dos votos apurados. A coligação rival, chamada Senado de Progresso, conquistou dezenas de assentos na mesma casa legislativa. As informações foram atualizadas ao longo da apuração e divulgadas pela agência Newtral, de acordo com a Newtral.\n\nOutro ponto verificado na Espanha envolveu conteúdos que circulam nas redes sociais sobre uma proposta do partido Vox para isentar pensões contributivas do imposto de renda como se fossem novidades atuais. A investigação do Maldita.es esclarece que a medida já constava em programas eleitorais anteriores da legenda, datados de anos passados. A reutilização de propostas antigas costuma confundir o eleitorado durante períodos sensíveis de votação, segundo o Maldita.es.\n\nFechando as checagens na Europa, uma publicação compartilhada no Instagram gerou muita confusão ao atribuir falsamente o poema intitulado Pase lo que pase ao escritor Federico García Lorca. O portal Maldita.es confirmou que o próprio autor da postagem admitiu ser o criador do texto, concebido apenas como uma homenagem ao legado do poeta histórico. A checagem reforça o cuidado redobrado com a autoria de obras artísticas na internet, de acordo com o Maldita.es.\n\nPor fim, olhando para a Ásia, o governo iraniano declarou que mantém sobre a mesa uma proposta de dois dias para a reabertura do estratégico Estreito de Ormuz. A manifestação foi feita por autoridades iranianas, enquanto a marinha do país relatou que três petroleiros atingiram minas na região, culpando orientações equivocadas vindas dos Estados Unidos. Os dados foram repassados pela emissora Al Jazeera e são acompanhados de perto pelo mercado internacional, segundo a Al Jazeera."
+ },
+ {
+  "id": "encerramento",
+  "titulo": "Resumo e agenda",
+  "cor": "#0B1F3A",
+  "cor2": "#3A4A63",
+  "itens": [
+   {
+    "titulo": "Recapitulação e Encerramento",
+    "texto": "Nesta segunda-feira, trinta de novembro de dois mil e vinte e seis, o Brasil e o mundo acompanharam fatos marcantes. Em destaque, a morte do ex-presidente do Senado Eunício Oliveira aos setenta e quatro anos, a vitória da direita nas eleições gerais da Espanha, a aprovação de força internacional para Gaza por Israel, o sucesso do lançamento de foguete sul-coreano em Alcântara, no Maranhão, e a falência preventiva de cartões virtuais da Pluxee após acesso não autorizado. Nas próximas horas, acompanhe os desdobramentos da transição política na Espanha e os impactos das fortes chuvas previstas para o Brasil. O boletim Brasil e Mundo Hoje retorna amanhã, às seis horas da manhã. Tenha um excelente dia.",
+    "regiao": "global",
+    "fontes": [
+     "Agência Senado",
+     "Agência Brasil"
+    ],
+    "links": []
+   }
+  ],
+  "roteiro": "Para encerrar o boletim de hoje, segunda-feira, trinta de novembro de dois mil e vinte e seis, vamos relembrar os cinco pontos mais importantes do dia.\n\nO cenário político brasileiro amanheceu de luto com a morte do ex-presidente do Senado Eunício Oliveira, aos setenta e quatro anos, em Brasília, segundo a Agência Senado.\n\nNa Europa, o Partido Popular venceu as eleições parlamentares na Espanha, abrindo caminho para uma possível composição com a extrema-direita, de acordo com a Agência Brasil.\n\nNo Oriente Médio, o governo interino de Israel aprovou o envio inicial de uma força multinacional para a Faixa de Gaza, conforme informou o South China Morning Post.\n\nNo Maranhão, a Força Aérea Brasileira concluiu com sucesso o lançamento comercial de um foguete suborbital sul-coreano a partir do Centro de Lançamento de Alcântara, segundo a Agência Brasil.\n\nE no setor corporativo, a Pluxee cancelou preventivamente parte de seus cartões virtuais após detectar um acesso não autorizado, de acordo com a Agência Brasil.\n\nNas próximas horas, continue acompanhando a repercussão da transição política na Espanha e os alertas de chuvas intensas no Brasil. O boletim Brasil e Mundo Hoje é publicado todos os dias, às seis horas da manhã. Tenha um excelente dia."
+ }
+]
