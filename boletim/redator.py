@@ -16,7 +16,7 @@ import urllib.error
 import urllib.request
 
 from .coletor import Noticia
-from .idioma import limpar_resumo, limpar_titulo, noticia_estrangeira, so_portugues
+from .idioma import limpar_resumo, limpar_titulo, noticia_estrangeira, sem_cjk, so_portugues
 from .util import log
 
 SISTEMA = """Você é editor-chefe e locutor do boletim diário "{titulo}", um jornal em áudio e vídeo em português do Brasil.
@@ -100,7 +100,7 @@ def _normalizar(conteudo) -> dict:
     for i in conteudo.get("itens") or []:
         if not isinstance(i, dict):
             continue
-        titulo, texto = str(i.get("titulo") or "").strip(), str(i.get("texto") or "").strip()
+        titulo, texto = sem_cjk(str(i.get("titulo") or "")).strip(), sem_cjk(str(i.get("texto") or "")).strip()
         if not titulo and not texto:
             continue
         fontes, links = i.get("fontes") or [], i.get("links") or []
@@ -108,7 +108,7 @@ def _normalizar(conteudo) -> dict:
                       "fontes": fontes if isinstance(fontes, list) else [str(fontes)],
                       "links": links if isinstance(links, list) else [str(links)]})
     roteiro = conteudo.get("roteiro")
-    return {**conteudo, "itens": itens, "roteiro": roteiro.strip() if isinstance(roteiro, str) else ""}
+    return {**conteudo, "itens": itens, "roteiro": sem_cjk(roteiro).strip() if isinstance(roteiro, str) else ""}
 
 
 class Redator:

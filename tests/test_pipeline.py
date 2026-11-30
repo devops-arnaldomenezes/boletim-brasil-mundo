@@ -262,3 +262,10 @@ def test_citacao_corrige_link_digitado_errado_pela_ia():
     assert seg["itens"][0]["links"] == [real] and seg["itens"][0]["citacao"]["link"] == real
     assert seg["itens"][1]["links"] == [real]
     assert seg["itens"][2]["links"] == ["https://www.camara.leg.br/agenda"] and "citacao" not in seg["itens"][2]
+
+
+def test_normalizar_remove_caracteres_chineses_da_ia():
+    c = _normalizar({"itens": [{"titulo": "Nvidia", "texto": "possíveis acessos de芯片 da China."}],
+                     "roteiro": "Huang fala de 芯片 hoje."})
+    assert c["itens"][0]["texto"] == "possíveis acessos de da China."
+    assert c["roteiro"] == "Huang fala de hoje."

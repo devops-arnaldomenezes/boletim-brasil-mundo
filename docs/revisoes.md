@@ -65,3 +65,20 @@ Mudança: `coletor.deduplicar` só soma relevância quando a duplicata vem de ou
 A acompanhar: participação do Brasil às segundas (fim de semana com pouca política nacional) e Checagem dominada por
 checadores espanhóis às segundas; se o Brasil ficar abaixo de 30% de novo, reforçar fontes BR de política (Poder360,
 Agência Câmara/Senado) antes de mexer em `PESO_REGIAO`.
+
+## 2026-11-30 (segunda)
+Edição: 73 itens (65 de notícia), 37,0 min, Gemini (0 falhas de IA), publicada às 06:00 com MP3 e MP4.
+
+| Checagem | Nota | Observação |
+|---|---|---|
+| Precisão (6 itens sorteados) | 8 | Fiéis à fonte: foguete sul-coreano em Alcântara (Agência Brasil), Banco da Coreia e chips (Korea Herald), força internacional em Gaza (SCMP), notebooks gamer (The Verge), Jensen Huang no Congresso (Guardian). Hong Kong: "a medida encerra o modelo de subsídios" transforma uma declaração da secretária em medida. No item de Huang o texto escrito saiu com "acessos de芯片 da China" (chinês no meio do português); a locução da seção estava limpa. |
+| Equilíbrio | 6 | Brasil 28% (18 de 65), perto da meta de 30% (20% na segunda passada); Europa 26%, Ásia 22%, EUA 18%, América Latina 5%. Seguros com 2 itens e Saúde com 3: as fontes do setor de seguros (todas) e Fiocruz, OMS e STAT tiveram 0 itens nas 26 h até 03:16 de segunda. |
+| Fontes oficiais/multilaterais | 2 | 7 de 65 itens de notícia (11%). Agência Gov, IBGE, FMI e STF seguem pausadas. |
+| Locução | 9 | Sem URLs nem markdown. |
+| Resumo escrito | 8 | Conclusão primeiro, 2 a 4 frases por item. |
+
+Mudanças: janela de 72 h (com o filtro de links já lidos nas 3 edições anteriores, como na Checagem) para as 8 fontes
+de seguros e para Agência Fiocruz, OMS e STAT News; `idioma.sem_cjk` remove chinês/japonês/coreano do texto e do
+roteiro que a IA devolve (teste `test_normalizar_remove_caracteres_chineses_da_ia`).
+
+A acompanhar: Seguros e Saúde na edição de amanhã; Brasil às segundas (reforçar Poder360 se cair abaixo de 30% de novo).

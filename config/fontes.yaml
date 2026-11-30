@@ -12,7 +12,7 @@ fontes:
   - {nome: "STF Notícias", url: "https://portal.stf.jus.br/noticias/rss.asp", regiao: brasil, idioma: pt, tipo: oficial, categorias: [politica]}
   - {nome: "Agência IBGE", url: "https://agenciadenoticias.ibge.gov.br/agencia-noticias.rss", regiao: brasil, idioma: pt, tipo: oficial, categorias: [economia]}
   # 15/11/2026: portal.fiocruz.br/rss.xml e agencia.fapesp.br/rss quebrados; trocados pelos feeds validados abaixo.
-  - {nome: "Agência Fiocruz", url: "https://agencia.fiocruz.br/rss.xml", regiao: brasil, idioma: pt, tipo: ciencia, categorias: [saude]}
+  - {nome: "Agência Fiocruz", url: "https://agencia.fiocruz.br/rss.xml", regiao: brasil, idioma: pt, tipo: ciencia, categorias: [saude], janela_horas: 72}
   - {nome: "Revista Pesquisa FAPESP", url: "https://revistapesquisa.fapesp.br/feed/", regiao: brasil, idioma: pt, tipo: ciencia, categorias: [tecnologia, saude]}
   - {nome: "BBC News Brasil", url: "https://feeds.bbci.co.uk/portuguese/rss.xml", regiao: brasil, idioma: pt, tipo: imprensa}
   - {nome: "DW Brasil", url: "https://rss.dw.com/xml/rss-br-all", regiao: brasil, idioma: pt, tipo: imprensa}
@@ -25,14 +25,16 @@ fontes:
   # ---------------- SEGUROS E CORRETORAS ----------------
   # SUSEP, CNseg e Fenacor não publicam RSS (testado em 05/11/2026 no Actions); as notas delas chegam pela imprensa do
   # setor abaixo, que as reproduz no mesmo dia. Sem fonte asiática de seguros com feed válido por enquanto.
-  - {nome: "Sonho Seguro", url: "https://www.sonhoseguro.com.br/feed/", regiao: brasil, idioma: pt, tipo: imprensa, categorias: [seguros]}
-  - {nome: "Revista Apólice", url: "https://revistaapolice.com.br/feed/", regiao: brasil, idioma: pt, tipo: imprensa, categorias: [seguros]}
-  - {nome: "Revista Cobertura", url: "https://www.revistacobertura.com.br/feed/", regiao: brasil, idioma: pt, tipo: imprensa, categorias: [seguros]}
-  - {nome: "CQCS", url: "https://cqcs.com.br/feed/", regiao: brasil, idioma: pt, tipo: imprensa, categorias: [seguros]}
-  - {nome: "InfoMoney Seguros", url: "https://www.infomoney.com.br/tudo-sobre/seguros/feed/", regiao: brasil, idioma: pt, tipo: imprensa, categorias: [seguros]}
-  - {nome: "Insurance Journal", url: "https://www.insurancejournal.com/rss/news/", regiao: eua, idioma: en, tipo: imprensa, categorias: [seguros]}
-  - {nome: "Reinsurance News", url: "https://www.reinsurancene.ws/feed/", regiao: europa, idioma: en, tipo: imprensa, categorias: [seguros]}
-  - {nome: "Artemis", url: "https://www.artemis.bm/feed/", regiao: global, idioma: en, tipo: imprensa, categorias: [seguros]}
+  # 30/11/2026: janela de 72 h (como a Checagem): a imprensa de seguros quase não publica no fim de semana e a
+  # edição de segunda saiu com 2 itens; links já lidos nas 3 edições anteriores não se repetem.
+  - {nome: "Sonho Seguro", url: "https://www.sonhoseguro.com.br/feed/", regiao: brasil, idioma: pt, tipo: imprensa, categorias: [seguros], janela_horas: 72}
+  - {nome: "Revista Apólice", url: "https://revistaapolice.com.br/feed/", regiao: brasil, idioma: pt, tipo: imprensa, categorias: [seguros], janela_horas: 72}
+  - {nome: "Revista Cobertura", url: "https://www.revistacobertura.com.br/feed/", regiao: brasil, idioma: pt, tipo: imprensa, categorias: [seguros], janela_horas: 72}
+  - {nome: "CQCS", url: "https://cqcs.com.br/feed/", regiao: brasil, idioma: pt, tipo: imprensa, categorias: [seguros], janela_horas: 72}
+  - {nome: "InfoMoney Seguros", url: "https://www.infomoney.com.br/tudo-sobre/seguros/feed/", regiao: brasil, idioma: pt, tipo: imprensa, categorias: [seguros], janela_horas: 72}
+  - {nome: "Insurance Journal", url: "https://www.insurancejournal.com/rss/news/", regiao: eua, idioma: en, tipo: imprensa, categorias: [seguros], janela_horas: 72}
+  - {nome: "Reinsurance News", url: "https://www.reinsurancene.ws/feed/", regiao: europa, idioma: en, tipo: imprensa, categorias: [seguros], janela_horas: 72}
+  - {nome: "Artemis", url: "https://www.artemis.bm/feed/", regiao: global, idioma: en, tipo: imprensa, categorias: [seguros], janela_horas: 72}
 
   # ---------------- CLIMA, MEIO AMBIENTE E AGRO ----------------
   # Testados no Actions em 05/11/2026. INPE (RSS parado em 2021), UNEP (404), Observatório do Clima (403),
@@ -67,7 +69,7 @@ fontes:
   # ---------------- MULTILATERAIS / GLOBAL ----------------
   - {nome: "ONU News (PT)", url: "https://news.un.org/feed/subscribe/pt/news/all/rss.xml", regiao: global, idioma: pt, tipo: multilateral}
   - {nome: "UN News", url: "https://news.un.org/feed/subscribe/en/news/all/rss.xml", regiao: global, idioma: en, tipo: multilateral}
-  - {nome: "OMS / WHO", url: "https://www.who.int/rss-feeds/news-english.xml", regiao: global, idioma: en, tipo: multilateral, categorias: [saude]}
+  - {nome: "OMS / WHO", url: "https://www.who.int/rss-feeds/news-english.xml", regiao: global, idioma: en, tipo: multilateral, categorias: [saude], janela_horas: 72}
   - {nome: "FMI / IMF", url: "https://www.imf.org/en/News/RSS?language=eng", regiao: global, idioma: en, tipo: multilateral, categorias: [economia]}
   # UNESCO (unesco.org/en/rss.xml) responde 503 desde out/2026; substituída pelo canal de cultura e educação da ONU News.
   - {nome: "ONU News Cultura e Educação", url: "https://news.un.org/feed/subscribe/en/news/topic/culture-and-education/feed/rss.xml", regiao: global, idioma: en, tipo: multilateral, categorias: [cultura]}
@@ -89,7 +91,7 @@ fontes:
   - {nome: "Casa Branca", url: "https://www.whitehouse.gov/news/feed/", regiao: eua, idioma: en, tipo: oficial, categorias: [politica]}
   - {nome: "Federal Reserve", url: "https://www.federalreserve.gov/feeds/press_all.xml", regiao: eua, idioma: en, tipo: oficial, categorias: [economia]}
   # NIH News: URL antiga dá 404 e a nova (nih.gov/news-releases/feed.xml) vem sem datas; substituído por STAT News.
-  - {nome: "STAT News", url: "https://www.statnews.com/feed/", regiao: eua, idioma: en, tipo: imprensa, categorias: [saude]}
+  - {nome: "STAT News", url: "https://www.statnews.com/feed/", regiao: eua, idioma: en, tipo: imprensa, categorias: [saude], janela_horas: 72}
   - {nome: "NPR News", url: "https://feeds.npr.org/1001/rss.xml", regiao: eua, idioma: en, tipo: imprensa}
   - {nome: "PBS NewsHour", url: "https://www.pbs.org/newshour/feeds/rss/headlines", regiao: eua, idioma: en, tipo: imprensa}
   - {nome: "New York Times", url: "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml", regiao: eua, idioma: en, tipo: imprensa}

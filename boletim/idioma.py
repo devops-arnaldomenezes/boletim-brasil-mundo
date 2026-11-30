@@ -82,3 +82,12 @@ def so_portugues(roteiro: str) -> tuple[str, int]:
         if boas:
             pars.append(" ".join(boas))
     return "\n\n".join(pars), removidas
+
+
+# 30/11/2026: o Gemini escreveu "acessos de芯片 da China" (chinês no meio do português) num item da seção IA.
+_CJK = re.compile(r"\s*[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uac00-\ud7af\uf900-\ufaff]+\s*")
+
+
+def sem_cjk(texto: str) -> str:
+    """Remove trechos em chinês, japonês ou coreano que a IA às vezes deixa no meio do texto em português."""
+    return _CJK.sub(" ", texto).replace("  ", " ") if _CJK.search(texto) else texto
