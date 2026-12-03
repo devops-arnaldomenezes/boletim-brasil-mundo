@@ -1,5 +1,5 @@
-# Última edição: quarta-feira, 2 de dezembro de 2026
+# Última edição: quinta-feira, 3 de dezembro de 2026
 
-- [Ler o boletim](2026/12/02/boletim.md)
-- [Podcast MP3](https://github.com/devops-arnaldomenezes/boletim-brasil-mundo/releases/download/edicao-2026-12-02/boletim-2026-12-02.mp3)
-- [Vídeo MP4](https://github.com/devops-arnaldomenezes/boletim-brasil-mundo/releases/download/edicao-2026-12-02/boletim-2026-12-02.mp4)
+- [Ler o boletim](2026/12/03/boletim.md)
+- [Podcast MP3](https://github.com/devops-arnaldomenezes/boletim-brasil-mundo/releases/download/edicao-2026-12-03/boletim-2026-12-03.mp3)
+- [Vídeo MP4](https://github.com/devops-arnaldomenezes/boletim-brasil-mundo/releases/download/edicao-2026-12-03/boletim-2026-12-03.mp4)
