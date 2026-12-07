@@ -82,3 +82,19 @@ de seguros e para Agência Fiocruz, OMS e STAT News; `idioma.sem_cjk` remove chi
 roteiro que a IA devolve (teste `test_normalizar_remove_caracteres_chineses_da_ia`).
 
 A acompanhar: Seguros e Saúde na edição de amanhã; Brasil às segundas (reforçar Poder360 se cair abaixo de 30% de novo).
+
+## 2026-12-07 (segunda)
+Edição: 70 itens de notícia, 36,7 min, Gemini (0 falhas de IA), publicada às 06:00 com MP3 e MP4.
+
+| Checagem | Nota | Observação |
+|---|---|---|
+| Precisão (8 itens sorteados) | 8 | Fiéis à fonte: Lei da Dosimetria no STF (Agência Brasil), YouTube e música feita por IA (The Verge), LG e TVs com IA agente (Korea Herald), lojistas do Etsy (Guardian), pregão "23/5" nos EUA (NPR), psicodélicos e a FDA (STAT), prêmio de jornalismo em seguros (CQCS). CQCS: "uma das principais vitrines" é opinião da IA, não está na fonte. ONU (El País): texto vago ("uma candidatura específica") omite os nomes que a fonte dá (Nusseibeh, apoiada pelos EUA, e Grynspan). |
+| Equilíbrio | 7 | Brasil 32% (23 de 70), acima da meta (28% e 20% nas segundas anteriores); Europa 23%, EUA 19%, Ásia 13%, América Latina 10%, global 3%. Política com só 1 item do Brasil; Checagem com 6 de 8 itens da Espanha (padrão das segundas). |
+| Fontes oficiais/multilaterais | 2 | 7 de 70 itens (10%). Agência Gov, IBGE, FMI e STF seguem pausadas. |
+| Locução | 9 | Sem URLs nem markdown; números por extenso. |
+| Resumo escrito | 8 | Conclusão primeiro, 2 a 3 frases por item. |
+
+Mudanças: nenhuma (sem falha grave de precisão; Brasil dentro da meta).
+
+A acompanhar: Política com pouco Brasil e Checagem espanhola às segundas; fontes oficiais abaixo de 25% (depende de
+substitutos para as 4 fontes pausadas).
