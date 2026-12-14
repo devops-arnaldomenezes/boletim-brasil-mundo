@@ -98,3 +98,18 @@ Mudanças: nenhuma (sem falha grave de precisão; Brasil dentro da meta).
 
 A acompanhar: Política com pouco Brasil e Checagem espanhola às segundas; fontes oficiais abaixo de 25% (depende de
 substitutos para as 4 fontes pausadas).
+
+## 2026-12-14 (segunda)
+Edição: 72 itens de notícia, 40,2 min, Gemini (1 falha de IA), publicada às 06:00 com MP3 e MP4.
+
+| Checagem | Nota | Observação |
+|---|---|---|
+| Precisão (8 itens sorteados) | 8 | Fiéis à fonte: Zeekr na Coreia do Sul (SCMP), Lula e o G20 (InfoMoney), hospital em Zaporíjia (Euronews), desinformação russa na França (Newtral/NewsGuard), Lee Majors e o Pé Grande (NYT). Woolworths (Guardian): "outros órgãos federais" generaliza a fonte, que cita Australia Post e 1Bill. Covid (Fiocruz): "busca conter novas ondas" é acréscimo da IA. Naufrágio no RS saiu em modo extrativo (frase copiada da Agência Brasil). |
+| Equilíbrio | 7 | Brasil 37% (27 de 72), melhor segunda até agora; Ásia 18%, EUA 18%, Europa 15%, América Latina 7%, global 4%. Política com 2 itens do Brasil; Checagem com 8 de 8 itens da Espanha (padrão das segundas: checadores brasileiros sem novidade no fim de semana e Aos Fatos falhando). Saúde com naufrágio e bombardeio, que não são pauta de saúde. |
+| Fontes oficiais/multilaterais | 2 | 7 de 72 itens (10%). Agência Gov, IBGE, FMI e STF seguem pausadas. |
+| Locução | 9 | Sem URLs, markdown nem caracteres asiáticos; números por extenso. |
+| Resumo escrito | 8 | Conclusão primeiro, 2 a 3 frases por item. |
+
+Mudanças: nenhuma (sem falha grave de precisão; Brasil dentro da meta).
+
+A acompanhar: Checagem só espanhola às segundas (3ª semana seguida) e Saúde completada com itens fora do tema.
