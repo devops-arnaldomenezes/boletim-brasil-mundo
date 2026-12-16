@@ -40,6 +40,12 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          # Cron do GitHub chega em horários aleatórios (16/12/2026 disparou às 00:45 BRT e o job estourou
+          # o limite esperando as 06:00). Antes das 00:30 espera aqui, para o job seguinte caber em 6 h.
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            alvo=$(date -d "today 00:30" +%s); agora=$(date +%s)
+            if [ "$agora" -lt "$alvo" ]; then echo "Aguardando $((alvo-agora))s"; sleep $((alvo-agora)); fi
+          fi
           if gh release view "edicao-$(date +%F)" -R "${{ github.repository }}" >/dev/null 2>&1; then
             echo "Edição de hoje já publicada."; echo "existe=true" >> "$GITHUB_OUTPUT"
           else
@@ -51,7 +57,7 @@ jobs:
     # manual: sempre gera (refaz a edição do dia); agendado: só se ainda não publicada
     if: github.event_name == 'workflow_dispatch' || needs.verificar.outputs.ja_publicada != 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 360   # máximo do GitHub; cobre início a partir de 00:30 + espera até 06:00
     environment:
       name: github-pages
     steps:
