@@ -1,0 +1,1520 @@
+[
+ {
+  "id": "destaques",
+  "titulo": "Manchetes do dia",
+  "cor": "#0B1F3A",
+  "cor2": "#1F4E8C",
+  "itens": [
+   {
+    "titulo": "Manchas de óleo na Paraíba",
+    "texto": "Novas manchas de óleo devem atingir o litoral sul da Paraíba nas próximas horas, segundo o Ministério do Meio Ambiente e Mudança do Clima.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Brasil"
+    ],
+    "links": [
+     "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/novas-manchas-de-oleo-devem-chegar-ao-litoral-da-paraiba"
+    ],
+    "citacao": {
+     "veiculo": "Agência Brasil",
+     "quando": "18/12 18h43",
+     "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/novas-manchas-de-oleo-devem-chegar-ao-litoral-da-paraiba",
+     "idioma": "pt",
+     "trecho": "O ministro do Meio Ambiente e Mudança do Clima, João Paulo Capobianco, alertou nesta sexta-feira (18) que novas manchas de óleo devem chegar ao litoral sul da Paraíba…"
+    }
+   },
+   {
+    "titulo": "Críticas ao orçamento",
+    "texto": "O presidente Luiz Inácio Lula da Silva criticou o orçamento de 2027 aprovado pelo Congresso Nacional, que prevê quase sessenta e nove bilhões de reais para emendas parlamentares.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Brasil"
+    ],
+    "links": [
+     "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-orcamento-de-r-68-bilhoes-para-emendas-parlamentares"
+    ],
+    "citacao": {
+     "veiculo": "Agência Brasil",
+     "quando": "18/12 22h59",
+     "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-orcamento-de-r-68-bilhoes-para-emendas-parlamentares",
+     "idioma": "pt",
+     "trecho": "O presidente Luiz Inácio Lula da Silva criticou na noite desta sexta-feira (18) o orçamento para 2027, aprovado ontem (17) pelo Congresso Nacional, que prevê verbas de…"
+    }
+   },
+   {
+    "titulo": "Queda na violência",
+    "texto": "O Ministério da Justiça e da Segurança Pública apontou uma queda de mais de dez por cento nos homicídios dolosos no Brasil entre janeiro e novembro de dois mil e vinte e seis.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Brasil"
+    ],
+    "links": [
+     "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/homicidio-e-feminicidio-registram-queda-em-2026-aponta-ministerio"
+    ],
+    "citacao": {
+     "veiculo": "Agência Brasil",
+     "quando": "18/12 19h12",
+     "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/homicidio-e-feminicidio-registram-queda-em-2026-aponta-ministerio",
+     "idioma": "pt",
+     "trecho": "Entre janeiro e novembro de 2016 o Brasil registrou 25.936 homicídios dolosos, quando há intenção de matar."
+    }
+   },
+   {
+    "titulo": "Alerta de covid-19",
+    "texto": "A Fundação Oswaldo Cruz alertou que os casos de Síndrome Respiratória Aguda Grave por covid-19 estão em alta em todo o país.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Brasil"
+    ],
+    "links": [
+     "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-de-srag-por-covid-19-estao-em-alta-em-todo-o-pais-diz-fiocruz"
+    ],
+    "citacao": {
+     "veiculo": "Agência Brasil",
+     "quando": "18/12 19h04",
+     "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-de-srag-por-covid-19-estao-em-alta-em-todo-o-pais-diz-fiocruz",
+     "idioma": "pt",
+     "trecho": "Os casos de Síndrome Respiratória Aguda Grave (SRAG) por covid-19 estão em alta em todo o país."
+    }
+   },
+   {
+    "titulo": "Ameaça de Trump",
+    "texto": "O presidente dos Estados Unidos, Donald Trump, ameaçou retirar tropas americanas da Coreia do Sul caso o país asiático não chegue a um acordo sobre custos militares e comércio.",
+    "regiao": "eua",
+    "fontes": [
+     "PBS NewsHour"
+    ],
+    "links": [
+     "https://www.pbs.org/newshour/politics/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-deal-on-trade-is-reached"
+    ],
+    "citacao": {
+     "veiculo": "PBS NewsHour",
+     "quando": "18/12 19h33",
+     "link": "https://www.pbs.org/newshour/politics/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-deal-on-trade-is-reached",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Condenação nos EUA",
+    "texto": "Luigi Mangione foi condenado a trinta e cinco anos de prisão nos Estados Unidos pela morte do executivo Brian Thompson.",
+    "regiao": "europa",
+    "fontes": [
+     "DW Brasil"
+    ],
+    "links": [
+     "https://www.dw.com/pt-br/luigi-mangione-é-condenado-a-35-anos-de-prisão-nos-eua/a-80265364?maca=bra-rss-br-all-1030-xml-mrss"
+    ],
+    "citacao": {
+     "veiculo": "DW Brasil",
+     "quando": "18/12 19h43",
+     "link": "https://www.dw.com/pt-br/luigi-mangione-é-condenado-a-35-anos-de-prisão-nos-eua/a-80265364?maca=bra-rss-br-all-1030-xml-mrss",
+     "idioma": "pt",
+     "trecho": "Condenado pela perseguição que resultou na morte de CEO de plano de saúde, jovem foi exaltado por parte dos americanos como símbolo de revolta contra as práticas do…"
+    }
+   }
+  ],
+  "roteiro": "Bom dia! Sou o seu locutor e este é o Brasil e Mundo Hoje, o seu boletim diário com as principais notícias deste sábado, dezenigove de dezembro de dois mil e vinte e seis.\n\nComeçamos destacando que novas manchas de óleo devem atingir o litoral sul da Paraíba nas próximas horas, segundo o Ministério do Meio Ambiente e Mudança do Clima.\n\nNo cenário político nacional, o presidente Luiz Inácio Lula da Silva criticou o orçamento de dois mil e vinte e sete aprovado pelo Congresso Nacional, que prevê quase sessenta e nove bilhões de reais para emendas parlamentares, de acordo com a Agência Brasil.\n\nAinda no Brasil, o Ministério da Justiça e da Segurança Pública apontou uma queda de mais de dez por cento nos homicídios dolosos entre janeiro e novembro, registrando o menor número da série histórica.\n\nNa saúde, a Fundação Oswaldo Cruz informou que os casos de Síndrome Respiratória Aguda Grave por covid-19 estão em alta em todo o país.\n\nJá no noticiário internacional, o presidente dos Estados Unidos, Donald Trump, ameaçou retirar tropas americanas da Coreia do Sul caso não haja um acordo sobre comércio e custos de defesa, segundo a emissora PBS NewsHour.\n\nPara fechar, a justiça americana condenou Luigi Mangione a trinta e cinco anos de prisão pela morte de um executivo de plano de saúde, conforme veículos de imprensa internacionais."
+ },
+ {
+  "id": "politica",
+  "titulo": "Política",
+  "cor": "#4A1D2B",
+  "cor2": "#A23B4F",
+  "itens": [
+   {
+    "titulo": "Lula critica orçamento de emendas",
+    "texto": "O presidente Luiz Inácio Lula da Silva criticou o orçamento para dois mil e vinte e sete aprovado pelo Congresso Nacional. O texto prevê verbas de sessenta e oito bilhões e setecentos milhões de reais destinadas aos parlamentares. A maior parte desse valor corresponde a emendas individuais e recursos negociáveis.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Brasil"
+    ],
+    "links": [
+     "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-orcamento-de-r-68-bilhoes-para-emendas-parlamentares"
+    ],
+    "citacao": {
+     "veiculo": "Agência Brasil",
+     "quando": "18/12 22h59",
+     "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-orcamento-de-r-68-bilhoes-para-emendas-parlamentares",
+     "idioma": "pt",
+     "trecho": "O presidente Luiz Inácio Lula da Silva criticou na noite desta sexta-feira (18) o orçamento para 2027, aprovado ontem (17) pelo Congresso Nacional, que prevê verbas de…"
+    }
+   },
+   {
+    "titulo": "Lula absorve quadros do PSOL",
+    "texto": "O presidente Lula atraiu importantes nomes do Partido Socialismo e Liberdade para reforçar a hegemonia do Partido dos Trabalhadores na esquerda brasileira. A movimentação inclui figuras como o ministro Guilherme Boulos e a deputada Erika Hilton. A estratégia altera o cenário político para as próximas eleições municipais.",
+    "regiao": "latam",
+    "fontes": [
+     "El País América"
+    ],
+    "links": [
+     "https://elpais.com/america/2026-12-19/lula-absorbe-a-importantes-cuadros-del-psol-y-refuerza-la-hegemonia-del-pt-en-la-izquierda-brasilena.html"
+    ],
+    "citacao": {
+     "veiculo": "El País América",
+     "quando": "18/12 21h11",
+     "link": "https://elpais.com/america/2026-12-19/lula-absorbe-a-importantes-cuadros-del-psol-y-refuerza-la-hegemonia-del-pt-en-la-izquierda-brasilena.html",
+     "idioma": "es",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "EUA barram carros chineses",
+    "texto": "O Congresso dos Estados Unidos aprovou uma lei que barra a entrada de veículos chineses no mercado americano até o ano de dois mil e quarenta e dois. A medida foi celebrada por sindicatos e montadoras locais devido à concorrência. Por outro lado, o governo da China criticou a politização das questões comerciais.",
+    "regiao": "brasil",
+    "fontes": [
+     "DW Brasil"
+    ],
+    "links": [
+     "https://www.dw.com/pt-br/congresso-dos-eua-aprova-lei-que-barra-carros-chineses-até-2042/a-80261181?maca=bra-rss-br-all-1030-xml-mrss"
+    ],
+    "citacao": {
+     "veiculo": "DW Brasil",
+     "quando": "18/12 08h04",
+     "link": "https://www.dw.com/pt-br/congresso-dos-eua-aprova-lei-que-barra-carros-chineses-até-2042/a-80261181?maca=bra-rss-br-all-1030-xml-mrss",
+     "idioma": "pt",
+     "trecho": "Medida é celebrada por sindicatos e montadoras americanas, que veem competição chinesa no setor como ameaça."
+    }
+   },
+   {
+    "titulo": "Trump planeja encontro com Kim Jong-un",
+    "texto": "O presidente dos Estados Unidos, Donald Trump, afirmou que planeja se reunir com o líder norte-coreano Kim Jong-un no próximo ano. O anúncio ocorreu durante uma reunião com o presidente da Coreia do Sul. Na ocasião, Trump também ameaçou retirar tropas americanas caso os sul-coreanos não gastem mais em defesa.",
+    "regiao": "eua",
+    "fontes": [
+     "New York Times"
+    ],
+    "links": [
+     "https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html"
+    ],
+    "citacao": {
+     "veiculo": "New York Times",
+     "quando": "18/12 22h48",
+     "link": "https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Fim do status de refugiados somalis",
+    "texto": "A administração do presidente americano Donald Trump determinou o fim do status de proteção para refugiados de nacionalidade somaliana. A medida faz parte de uma série de ações justificadas pelo governo como proteção à segurança nacional. A decisão impacta diretamente imigrantes que viviam em solo americano.",
+    "regiao": "eua",
+    "fontes": [
+     "Casa Branca"
+    ],
+    "links": [
+     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-trump-administration-terminates-refugee-status-for-somali-nationals/"
+    ],
+    "citacao": {
+     "veiculo": "Casa Branca",
+     "quando": "18/12 23h12",
+     "link": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-trump-administration-terminates-refugee-status-for-somali-nationals/",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Guterres pede continuidade na reforma da ONU",
+    "texto": "O secretário-geral das Nações Unidas, António Guterres, pediu aos Estados-membros que sustentem os esforços para tornar a organização mais eficiente. O apelo foi feito durante a apresentação do relatório final de progresso. Guterres alertou que a entidade não pode permitir que crises sucessivas determinem o seu futuro.",
+    "regiao": "global",
+    "fontes": [
+     "UN News"
+    ],
+    "links": [
+     "https://news.un.org/feed/view/en/story/2026/12/1169031"
+    ],
+    "citacao": {
+     "veiculo": "UN News",
+     "quando": "18/12 09h00",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169031",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Acordo de pesca entre UE e Reino Unido",
+    "texto": "A União Europeia e o Reino Unido alcançaram um acordo sobre oportunidades de pesca para o ano de dois mil e vinte e sete. O pacto garante cotas estimadas em mais de um bilhão e meio de euros para os pescadores europeus. A decisão traz previsibilidade para o setor pesqueiro na região.",
+    "regiao": "europa",
+    "fontes": [
+     "Comissão Europeia"
+    ],
+    "links": [
+     "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2885"
+    ],
+    "citacao": {
+     "veiculo": "Comissão Europeia",
+     "quando": "18/12 11h01",
+     "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2885",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Gabinete no Chile passa por mudanças",
+    "texto": "O presidente do Chile cobrou resultados e humildade de seus ministros durante uma nova remodelação ministerial. O mandatário instruiu o Ministério da Economia a destinar mais recursos públicos para combater a crise de desemprego. A decisão busca consolidar uma gestão voltada para todos os partidos da base.",
+    "regiao": "latam",
+    "fontes": [
+     "El País América"
+    ],
+    "links": [
+     "https://elpais.com/chile/2026-12-18/el-presidente-kast-pide-a-su-gabinete-terreno-resultados-y-humildad-y-le-raya-la-cancha-a-republicanos-este-es-el-gobierno-de-todos-los-chilenos-no-de-uno-u-otro-partido.html"
+    ],
+    "citacao": {
+     "veiculo": "El País América",
+     "quando": "18/12 09h42",
+     "link": "https://elpais.com/chile/2026-12-18/el-presidente-kast-pide-a-su-gabinete-terreno-resultados-y-humildad-y-le-raya-la-cancha-a-republicanos-este-es-el-gobierno-de-todos-los-chilenos-no-de-uno-u-otro-partido.html",
+     "idioma": "es",
+     "trecho": ""
+    }
+   }
+  ],
+  "roteiro": "Seguimos com as principais movimentações do cenário político nacional e internacional neste boletim informativo. Vamos agora aos detalhes dos fatos mais relevantes que movimentam os governos e os parlamentos ao redor do mundo.\n\nO presidente Luiz Inácio Lula da Silva criticou duramente o orçamento para dois mil e sete que foi aprovado pelo Congresso Nacional. O texto final prevê a liberação de cerca de sessenta e oito bilhões e setecentos milhões de reais destinados diretamente aos parlamentares. Desse total expressivo, a maior parte refere-se a emendas individuais e recursos passíveis de negociação política, segundo a Agência Brasil.\n\nNo tabuleiro político da esquerda brasileira, o presidente Lula atraiu nomes importantes do Partido Socialismo e Liberdade para fortalecer a hegemonia do Partido dos Trabalhadores. A articulação inclui a chegada do ministro Guilherme Boulos e da deputada Erika Hilton aos novos arranjos da legenda. A mudança altera a correlação de forças e o cenário para futuras disputas municipais, segundo o jornal El País América.\n\nPassando para a política externa e comercial, o Congresso dos Estados Unidos aprovou uma legislação rigorosa que barra a entrada de carros chineses no país até o ano de dois mil e quarenta e dois. A medida foi amplamente comemorada por sindicatos e montadoras norte-americanas, que enxergam a concorrência asiática como um risco. Em contrapartida, o governo da China criticou o que chamou de politização comercial, segundo a DW Brasil.\n\nAinda nos Estados Unidos, o presidente Donald Trump anunciou que pretende se reunir com o líder da Coreia do Norte, Kim Jong-un, no próximo ano. O plano foi revelado durante um encontro oficial com o presidente da Coreia do Sul, momento em que Trump também cobrou maiores gastos em defesa dos aliados asiáticos, segundo o New York Times.\n\nAinda na agenda da Casa Branca, a administração americana determinou o encerramento oficial do status de proteção para refugiados somalis nos Estados Unidos. A medida faz parte de um pacote de decisões justificadas pelo governo como essenciais para a segurança nacional e o controle imigratório, segundo a Casa Branca.\n\nNa esfera multilateral, o secretário-geral das Nações Unidas, António Guterres, pediu aos países membros que mantenham as reformas para fortalecer a eficácia da organização global. Durante a apresentação do relatório final de gestão, Guterres ressaltou que a entidade precisa superar os desafios impostos por sucessivas crises internacionais, segundo a ONU News.\n\nNa Europa, a União Europeia e o Reino Unido firmaram um acordo estratégico para definir as cotas de pesca referentes ao ano de dois mil e vinte e sete. O entendimento garante segurança jurídica e econômica para a frota europeia com recursos avaliados em mais de um bilhão e meio de euros, segundo a Comissão Europeia.\n\nPor fim, na América Latina, o presidente do Chile exigiu maior empenho e resultados concretos de seus ministros durante uma nova reestruturação do governo. O mandatário ordenou que a pasta econômica priorize o financiamento de medidas voltadas para a contenção do desemprego na região, segundo o El País América."
+ },
+ {
+  "id": "economia",
+  "titulo": "Economia e Mercados",
+  "cor": "#0E3B2E",
+  "cor2": "#1E7A5A",
+  "itens": [
+   {
+    "titulo": "Dólar fecha a semana em queda",
+    "texto": "O mercado financeiro brasileiro encerrou a sexta-feira com movimentos moderados nos indicadores econômicos. O dólar caiu cerca de zero vírgula três por cento, cotado a R$ 5,65, apesar da valorização da moeda norte-americana no exterior. Na bolsa de valores, o Índice Bovespa ficou praticamente estável, com alta de zero vírgula zero dois por cento, sustentado principalmente pelas ações da Petrobras. Segundo a Agência Brasil, no cenário internacional o petróleo fechou sem direção única, mas o barril tipo Brent acumulou alta de mais de seis por cento na semana e voltou a superar os noventa dólares.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Brasil"
+    ],
+    "links": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-031-e-fecha-semana-cotado-r-565"
+    ],
+    "citacao": {
+     "veiculo": "Agência Brasil",
+     "quando": "18/12 19h20",
+     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-031-e-fecha-semana-cotado-r-565",
+     "idioma": "pt",
+     "trecho": "O mercado financeiro brasileiro encerrou a sexta-feira (18) com movimentos moderados."
+    }
+   },
+   {
+    "titulo": "Mudanças no Ministério da Economia no Chile",
+    "texto": "O presidente do Chile realizou a quarta mudança de gabinete em nove meses de governo, incluindo novos nomes na equipe econômica. Diego Schalper, chefe dos deputados do partido Renovação Nacional, assumiu o Ministério do Trabalho. Guillermo Ramírez, presidente da União Demócrata Independiente, assumiu a pasta de Energia, enquanto Ximena Rincón foi transferida para o comando do Ministério da Economia. De acordo com o jornal El País América, o presidente reconheceu que houve avanços, mas que eles ainda não são suficientes para a população.",
+    "regiao": "latam",
+    "fontes": [
+     "El País América"
+    ],
+    "links": [
+     "https://elpais.com/chile/2026-12-18/kast-realiza-su-cuarto-cambio-de-gabinete-en-nueve-meses-entran-dos-politicos-de-la-derecha-tradicional-al-equipo-economico.html"
+    ],
+    "citacao": {
+     "veiculo": "El País América",
+     "quando": "18/12 08h29",
+     "link": "https://elpais.com/chile/2026-12-18/kast-realiza-su-cuarto-cambio-de-gabinete-en-nueve-meses-entran-dos-politicos-de-la-derecha-tradicional-al-equipo-economico.html",
+     "idioma": "es",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Acordo comercial entre União Europeia e Índia",
+    "texto": "Os líderes da União Europeia marcaram a assinatura de um acordo histórico de livre-comércio com a Índia durante encontros oficiais em Bruxelas. A presidente da Comissão Europeia, Ursula von der Leyen, e o presidente do Conselho Europeu, António Costa, se reuniram com o primeiro-ministro indiano, Narendra Modi. Conforme informou a Comissão Europeia, o evento também serviu para demonstrar o apoio integral do bloco europeu à Ucrânia e para fortalecer os laços estratégicos internacionais.",
+    "regiao": "europa",
+    "fontes": [
+     "Comissão Europeia"
+    ],
+    "links": [
+     "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2883"
+    ],
+    "citacao": {
+     "veiculo": "Comissão Europeia",
+     "quando": "18/12 06h59",
+     "link": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2883",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Pressão dos Estados Unidos sobre tropas na Coreia do Sul",
+    "texto": "O presidente dos Estados Unidos, Donald Trump, declarou que poderá retirar as tropas norte-americanas da península coreana caso Seul não chegue a um acordo satisfatório sobre comércio e custos militares. Durante um encontro na Flórida com o presidente sul-coreano, Lee Jae Myung, o líder norte-americano pressionou o aliado para reduzir o déficit comercial bilateral. Segundo publicações da agência Associated Press e do jornal South China Morning Post, os dois governos concordaram em continuar as consultas diplomáticas para evitar um impasse definitivo.",
+    "regiao": "eua",
+    "fontes": [
+     "South China Morning Post"
+    ],
+    "links": [
+     "https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit"
+    ],
+    "citacao": {
+     "veiculo": "South China Morning Post",
+     "quando": "19/12 02h18",
+     "link": "https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Bolsa de Seul fecha estável após cautela com semicondutores",
+    "texto": "As ações sul-coreanas reduziram ganhos anteriores e fecharam praticamente estáveis após a realização de lucros no setor de semicondutores e pressão vendedora de estrangeiros. O índice Kospi caiu zero vírgula zero seis por cento, encerrando o pregão em alta moderada, enquanto o won sul-coreano se fortaleceu frente ao dólar americano. De acordo com o jornal Korea Herald, o comportamento do mercado ocorreu apesar de um rali tecnológico positivo observado na véspera nas bolsas de valores de Wall Street.",
+    "regiao": "asia",
+    "fontes": [
+     "Korea Herald"
+    ],
+    "links": [
+     "https://www.koreaherald.com/article/10974232"
+    ],
+    "citacao": {
+     "veiculo": "Korea Herald",
+     "quando": "18/12 04h07",
+     "link": "https://www.koreaherald.com/article/10974232",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Projeto de cidadania digital em favelas",
+    "texto": "O governo federal lançou um projeto-piloto voltado para ampliar a cidadania digital e a inclusão tecnológica em comunidades carentes do país. Moradores de favelas de Fortaleza, no Ceará, vão participar ativamente da criação e do aprimoramento de serviços públicos digitais federais. Segundo a Agência Brasil, a iniciativa chamada Favelab Gov é fruto de uma parceria entre o Ministério da Gestão e da Inovação em Serviços Públicos, a Universidade Federal do Ceará e a Central Única das Favelas, contando com um investimento de um milhão de reais ao longo de doze meses.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Brasil"
+    ],
+    "links": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-lanca-projeto-para-ampliar-cidadania-digital-em-favelas"
+    ],
+    "citacao": {
+     "veiculo": "Agência Brasil",
+     "quando": "18/12 20h23",
+     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-lanca-projeto-para-ampliar-cidadania-digital-em-favelas",
+     "idioma": "pt",
+     "trecho": "Moradores de favelas de Fortaleza (CE) vão participar da criação e do aprimoramento de serviços públicos digitais do governo federal."
+    }
+   },
+   {
+    "titulo": "Desemprego na Argentina atinge maior patamar desde 2021",
+    "texto": "A taxa de desemprego na Argentina subiu para oito vírgula três por cento, alcançando o nível mais alto registrado desde o ano de dois mil e vinte e um. O indicador representa quase um milhão e novecentos mil trabalhadores sem ocupação em todo o território nacional. De acordo com o jornal Buenos Aires Times, o índice demonstra uma piora significativa no mercado de trabalho em comparação com o mesmo período do ano anterior, quando a taxa de desemprego estava em seis vírgula seis por cento.",
+    "regiao": "latam",
+    "fontes": [
+     "Buenos Aires Times"
+    ],
+    "links": [
+     "https://www.batimes.com.ar/news/economy/argentinas-unemployment-rate-hits-83-highest-since-2021.phtml"
+    ],
+    "citacao": {
+     "veiculo": "Buenos Aires Times",
+     "quando": "18/12 18h16",
+     "link": "https://www.batimes.com.ar/news/economy/argentinas-unemployment-rate-hits-83-highest-since-2021.phtml",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Banco Central limita repasses noturnos e em fins de semana",
+    "texto": "O Banco Central do Brasil aprovou novas regras para restringir a movimentação de dinheiro durante o período noturno, fins de semana e feriados a partir do mês de março. A medida tem como principal objetivo prevenir fraudes em transações financeiras e pagamentos eletrônicos no país. Conforme informou a Agência Brasil, as transferências realizadas nesses horários terão um limite acumulado de sete mil reais para pessoas físicas, incluindo os microempreendedores individuais, garantindo maior segurança aos correntistas.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Brasil"
+    ],
+    "links": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-limita-repasses-de-dinheiro-noite-e-nos-fins-de-semana"
+    ],
+    "citacao": {
+     "veiculo": "Agência Brasil",
+     "quando": "18/12 19h46",
+     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-limita-repasses-de-dinheiro-noite-e-nos-fins-de-semana",
+     "idioma": "pt",
+     "trecho": "A partir de março, a movimentação de dinheiro durante o período noturno, nos fins de semana e nos feriados terá restrições para prevenir fraudes em transações de…"
+    }
+   }
+  ],
+  "roteiro": "Vamos agora seguir com as principais notícias de economia e mercados para esta edição de sábado. O mercado financeiro brasileiro encerrou a sexta-feira com movimentos moderados nos indicadores econômicos nacionais. O dólar caiu cerca de zero vírgula três por cento, cotado a R$ 5,65, apesar da valorização da moeda norte-americana no exterior. Na bolsa de valores, o Índice Bovespa ficou praticamente estável, com alta de zero vírgula zero dois por cento, sustentado principalmente pelas ações da Petrobras. Segundo a Agência Brasil, no cenário internacional o petróleo fechou sem direção única, mas o barril tipo Brent acumulou alta de mais de seis por cento na semana e voltou a superar os noventa dólares.\n\nMudando de assunto e olhando para os nossos vizinhos na América Latina, o presidente do Chile realizou a quarta mudança de gabinete em nove meses de governo, incluindo novos nomes na equipe econômica. Diego Schalper, chefe dos deputados do partido Renovação Nacional, assumiu o Ministério do Trabalho. Guillermo Ramírez, presidente da União Demócrata Independiente, assumiu a pasta de Energia, enquanto Ximena Rincón foi transferida para o comando do Ministério da Economia. De acordo com o jornal El País América, o presidente reconheceu que houve avanços, mas que eles ainda não são suficientes para a população.\n\nCruzando o Atlântico rumo ao continente europeu, os líderes da União Europeia marcaram a assinatura de um acordo histórico de livre-comércio com a Índia durante encontros oficiais em Bruxelas. A presidente da Comissão Europeia, Ursula von der Leyen, e o presidente do Conselho Europeu, António Costa, se reuniram com o primeiro-ministro indiano, Narendra Modi. Conforme informou a Comissão Europeia, o evento também serviu para demonstrar o apoio integral do bloco europeu à Ucrânia e para fortalecer os laços estratégicos internacionais.\n\nAinda sobre acordos internacionais, o presidente dos Estados Unidos, Donald Trump, declarou que poderá retirar as tropas norte-americanas da península coreana caso Seul não chegue a um acordo satisfatório sobre comércio e custos militares. Durante um encontro na Flórida com o presidente sul-coreano, Lee Jae Myung, o líder norte-americano pressionou o aliado para reduzir o déficit comercial bilateral. Segundo publicações da imprensa internacional, os dois governos concordaram em continuar as consultas diplomáticas para evitar um impasse definitivo.\n\nPassando para o continente asiático, as ações sul-coreanas reduziram ganhos anteriores e fecharam praticamente estáveis após a realização de lucros no setor de semicondutores e pressão vendedora de estrangeiros. O índice Kospi caiu zero vírgula zero seis por cento, encerrando o pregão em alta moderada, enquanto o won sul-coreano se fortaleceu frente ao dólar americano. De acordo com o jornal Korea Herald, o comportamento do mercado ocorreu apesar de um rali tecnológico positivo observado na véspera nas bolsas de valores de Wall Street.\n\nVoltando a falar do Brasil, o governo federal lançou um projeto-piloto voltado para ampliar a cidadania digital e a inclusão tecnológica em comunidades carentes do país. Moradores de favelas de Fortaleza, no Ceará, vão participar ativamente da criação e do aprimoramento de serviços públicos digitais federais. Segundo a Agência Brasil, a iniciativa chamada Favelab Gov é fruto de uma parceria entre o Ministério da Gestão e da Inovação em Serviços Públicos, a Universidade Federal do Ceará e a Central Única das Favelas, contando com um investimento de um milhão de reais ao longo de doze meses.\n\nEm outra notícia econômica da América Latina, a taxa de desemprego na Argentina subiu para oito vírgula três por cento, alcançando o nível mais alto registrado desde o ano de dois mil e vinte e um. O indicador representa quase um milhão e novecentos mil trabalhadores sem ocupação em todo o território nacional. De acordo com o jornal Buenos Aires Times, o índice demonstra uma piora significativa no mercado de trabalho em comparação com o mesmo período do ano anterior, quando a taxa de desemprego estava em seis vírgula seis por cento.\n\nPara encerrar a nossa rodada econômica, o Banco Central do Brasil aprovou novas regras para restringir a movimentação de dinheiro durante o período noturno, fins de semana e feriados a partir do mês de março. A medida tem como principal objetivo prevenir fraudes em transações financeiras e pagamentos eletrônicos no país. Conforme informou a Agência Brasil, as transferências realizadas nesses horários terão um limite acumulado de sete mil reais para pessoas físicas, incluindo os microempreendedores individuais, garantindo maior segurança aos correntistas."
+ },
+ {
+  "id": "seguros",
+  "titulo": "Seguros e Corretoras",
+  "cor": "#3A3010",
+  "cor2": "#8C7426",
+  "itens": [
+   {
+    "titulo": "Bradesco Seguros oferece desconto de 15% em seguros auto light",
+    "texto": "A Bradesco Seguros anunciou um desconto de 15% na contratação dos produtos Auto Light e Auto Light para Motos durante o mês de dezembro. A condição especial abrange todos os tipos de contratação e busca ampliar as opções de proteção com foco em custo-benefício, segundo a Revista Cobertura.",
+    "regiao": "brasil",
+    "fontes": [
+     "Revista Cobertura"
+    ],
+    "links": [
+     "https://www.revistacobertura.com.br/noticias/auto-servicos/bradesco-seguros-oferece-15-de-desconto-nos-seguros-auto-light-e-auto-light-para-motos/"
+    ],
+    "citacao": {
+     "veiculo": "Revista Cobertura",
+     "quando": "18/12 11h30",
+     "link": "https://www.revistacobertura.com.br/noticias/auto-servicos/bradesco-seguros-oferece-15-de-desconto-nos-seguros-auto-light-e-auto-light-para-motos/",
+     "idioma": "pt",
+     "trecho": "Condição especial contempla todos os tipos de contratação dos produtos e reforça as opções de proteção com foco em custo-benefício Neste mês de dezembro, a Bradesco…"
+    }
+   },
+   {
+    "titulo": "Prazo para cancelar opção pelo Simples híbrido termina no domingo",
+    "texto": "A Fenacor e os Sindicatos dos Corretores de Seguros estão em negociações avançadas com o governo para obter a emissão de notas fiscais totalizadas e não individualizadas por apólice. A informação foi veiculada pela Revista Cobertura, que lembra ser domingo o último dia para cancelar a opção pelo Simples híbrido.",
+    "regiao": "brasil",
+    "fontes": [
+     "Revista Cobertura"
+    ],
+    "links": [
+     "https://www.revistacobertura.com.br/noticias/instituicoes/domingo-e-o-ultimo-dia-para-cancelar-a-opcao-pelo-simples-hibrido/"
+    ],
+    "citacao": {
+     "veiculo": "Revista Cobertura",
+     "quando": "18/12 11h10",
+     "link": "https://www.revistacobertura.com.br/noticias/instituicoes/domingo-e-o-ultimo-dia-para-cancelar-a-opcao-pelo-simples-hibrido/",
+     "idioma": "pt",
+     "trecho": "Fenacor e Sincors negociam com o governo mudanças na emissão de notas fiscais para corretoras de seguros A Fenacor e os Sincors estão tratando, em fase avançada, com o…"
+    }
+   },
+   {
+    "titulo": "Mercado de seguros no Brasil enfrenta avanço da guerra cibernética",
+    "texto": "O fundador do Centro de Qualificação do Corretor de Seguros, Gustavo Doria Filho, alertou para o crescimento dos ataques hackers com apoio de inteligência artificial. A declaração, destacada pelo portal CQCS, chama a atenção para a exposição crescente de seguradoras e corretores a esse tipo de ameaça digital no país.",
+    "regiao": "brasil",
+    "fontes": [
+     "CQCS"
+    ],
+    "links": [
+     "https://cqcs.com.br/noticia/guerra-cibernetica-chega-ao-mercado-de-seguros-no-brasil-alerta-fundador-do-cqcs/"
+    ],
+    "citacao": {
+     "veiculo": "CQCS",
+     "quando": "18/12 13h50",
+     "link": "https://cqcs.com.br/noticia/guerra-cibernetica-chega-ao-mercado-de-seguros-no-brasil-alerta-fundador-do-cqcs/",
+     "idioma": "pt",
+     "trecho": "No Pare e Pense, Gustavo Doria Filho chama atenção para o avanço dos ataques hackers com apoio da inteligência artificial e destaca a exposição de seguradoras e…"
+    }
+   },
+   {
+    "titulo": "Mulheres são maioria no setor de seguros mas lideram minoria dos cargos",
+    "texto": "Dados divulgados pelo portal CQCS mostram que as mulheres representam 54,4% dos profissionais do mercado de seguros brasileiro, mas ocupam apenas 28,5% dos cargos de gestão. Um artigo da presidente da entidade SOU SEGURA aponta os desafios contínuos para alcançar a equidade de gênero na liderança das empresas do setor.",
+    "regiao": "brasil",
+    "fontes": [
+     "CQCS"
+    ],
+    "links": [
+     "https://cqcs.com.br/noticia/mulheres-sao-maioria-no-mercado-de-seguros-mas-ocupam-apenas-285-dos-cargos-de-gestao/"
+    ],
+    "citacao": {
+     "veiculo": "CQCS",
+     "quando": "18/12 16h44",
+     "link": "https://cqcs.com.br/noticia/mulheres-sao-maioria-no-mercado-de-seguros-mas-ocupam-apenas-285-dos-cargos-de-gestao/",
+     "idioma": "pt",
+     "trecho": "Apesar de Representarem 54,4% dos profissionais do setor, mulheres ainda ocupam minoria nos cargos de liderança das seguradoras."
+    }
+   },
+   {
+    "titulo": "Global5 monitora milhões de quilômetros e projeta expansão para 2027",
+    "texto": "A empresa Global5 informou que monitorou mais de 92 milhões de quilômetros em operações de transporte de cargas no acumulado do ano, somando mais de 76 bilhões de reais em valores declarados. Segundo a Revista Cobertura, a companhia aposta em tecnologia própria para projetar uma forte expansão no mercado segurador no próximo ano.",
+    "regiao": "brasil",
+    "fontes": [
+     "Revista Cobertura"
+    ],
+    "links": [
+     "https://www.revistacobertura.com.br/noticias/seguros-gerais/global5-monitora-mais-de-92-milhoes-de-quilometros-e-projeta-forte-expansao-no-mercado-segurador-em-2027/"
+    ],
+    "citacao": {
+     "veiculo": "Revista Cobertura",
+     "quando": "18/12 10h51",
+     "link": "https://www.revistacobertura.com.br/noticias/seguros-gerais/global5-monitora-mais-de-92-milhoes-de-quilometros-e-projeta-forte-expansao-no-mercado-segurador-em-2027/",
+     "idioma": "pt",
+     "trecho": "Com R$ 76,28 bilhões em cargas declaradas, empresa aposta em tecnologia própria, inteligência operacional e aproximação estratégica com seguradoras e corretores…"
+    }
+   },
+   {
+    "titulo": "Progressive compra Fetch Pet Insurance por 1 bilhão e 200 milhões de dólares",
+    "texto": "A corporação norte-americana Progressive fechou a compra da Fetch Pet Insurance, empresa de seguros para animais de estimação, por aproximadamente 1 bilhão e 200 milhões de dólares em dinheiro. Conforme noticiado pelo Insurance Journal, a aquisição envolveu a gestora Warburg Pincus e amplia a atuação digital da seguradora.",
+    "regiao": "eua",
+    "fontes": [
+     "Insurance Journal"
+    ],
+    "links": [
+     "https://www.insurancejournal.com/news/national/2026/12/18/896490.htm"
+    ],
+    "citacao": {
+     "veiculo": "Insurance Journal",
+     "quando": "18/12 13h08",
+     "link": "https://www.insurancejournal.com/news/national/2026/12/18/896490.htm",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Fundo de pensão da Shell conclui transações de longevidade de 9 bilhões de libras",
+    "texto": "O fundo de pensão da Shell concluiu acordos de longevidade cobrindo cerca de 9 bilhões de libras em passivos previdenciários. De acordo com o portal Artemis, a transação teve como resseguradoras a Metropolitan Life Insurance Company e a Partner Reinsurance Europe SE após um processo competitivo.",
+    "regiao": "global",
+    "fontes": [
+     "Artemis"
+    ],
+    "links": [
+     "https://www.artemis.bm/news/shell-pension-fund-completes-9bn-of-longevity-swaps-with-metlife-partnerre-as-reinsurers/?utm_source=rss&utm_medium=rss&utm_campaign=shell-pension-fund-completes-9bn-of-longevity-swaps-with-metlife-partnerre-as-reinsurers"
+    ],
+    "citacao": {
+     "veiculo": "Artemis",
+     "quando": "18/12 13h15",
+     "link": "https://www.artemis.bm/news/shell-pension-fund-completes-9bn-of-longevity-swaps-with-metlife-partnerre-as-reinsurers/?utm_source=rss&utm_medium=rss&utm_campaign=shell-pension-fund-completes-9bn-of-longevity-swaps-with-metlife-partnerre-as-reinsurers",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Hamilton Insurance Group garante 300 milhões de dólares com novo título de catástrofe",
+    "texto": "O Hamilton Insurance Group anunciou a emissão de títulos de catástrofe por meio da Easton Re para ampliar sua proteção contra riscos de catástrofes naturais. A operação de 300 milhões de dólares contou com preços significativamente aprimorados em relação a emissões anteriores, segundo o portal Reinsurance News.",
+    "regiao": "europa",
+    "fontes": [
+     "Reinsurance News"
+    ],
+    "links": [
+     "https://www.reinsurancene.ws/hamilton-secures-300m-of-reinsurance-with-third-cat-bond/"
+    ],
+    "citacao": {
+     "veiculo": "Reinsurance News",
+     "quando": "18/12 12h00",
+     "link": "https://www.reinsurancene.ws/hamilton-secures-300m-of-reinsurance-with-third-cat-bond/",
+     "idioma": "en",
+     "trecho": ""
+    }
+   }
+  ],
+  "roteiro": "Seguimos agora para a cobertura completa dos principais acontecimentos no setor de seguros e corretoras no Brasil e no exterior.\n\nNo mercado nacional, a Bradesco Seguros anunciou um desconto de quinze por cento na contratação dos produtos Auto Light e Auto Light para Motos ao longo deste mês de dezembro. A condição especial abrange todos os tipos de contratação e busca ampliar as opções de proteção com foco em custo benefício, segundo a Revista Cobertura.\n\nAinda no cenário brasileiro, a Fenacor e os Sindicatos dos Corretores de Seguros mantêm negociações avançadas com o governo para viabilizar a emissão de notas fiscais totalizadas e não individualizadas por apólice. A informação foi veiculada pela Revista Cobertura, que reforça o alerta de que o próximo domingo é o prazo limite para cancelar a opção pelo Simples híbrido.\n\nA segurança digital também entrou na pauta do setor com o alerta emitido pelo fundador do Centro de Qualificação do Corretor de Seguros, Gustavo Doria Filho. De acordo com o portal CQCS, ele chamou a atenção para o crescimento dos ataques hackers impulsionados por inteligência artificial, o que aumenta de forma expressiva a exposição de seguradoras e corretores no país.\n\nA diversidade corporativa foi tema de um levantamento divulgado pelo portal CQCS, que aponta que as mulheres representam mais de cinquenta por cento dos profissionais do mercado de seguros brasileiro, mas ocupam apenas vinte e oito vírgula cinco por cento dos cargos de gestão. Um artigo da entidade SOU SEGURA destaca os desafios contínuos para garantir a equidade de gênero na liderança das companhias.\n\nFechando o panorama do Brasil, a empresa Global5 registrou o monitoramento de mais de noventa e dois milhões de quilômetros em viagens de transporte de cargas, acumulando valores declarados superiores a setenta e seis bilhões de reais. Segundo a Revista Cobertura, o uso de tecnologia própria sustenta as projeções otimistas da companhia de forte expansão no setor para o ano de dois mil e vinte e sete.\n\nPassando para o noticiário internacional, a corporação norte americana Progressive fechou um acordo para comprar a Fetch Pet Insurance por cerca de um bilhão e duzentos milhões de dólares em dinheiro. Conforme noticiado pelo Insurance Journal, a aquisição junto à gestora Warburg Pincus fortalece a presença da companhia no segmento de seguros para animais de estimação.\n\nAinda nos Estados Unidos, o fundo de pensão da Shell concluiu transações de longevidade envolvendo cerca de nove bilhões de libras em passivos. De acordo com o portal Artemis, a operação contou com a Metropolitan Life Insurance Company e a Partner Reinsurance Europe SE atuando como resseguradoras após um rigoroso processo de seleção.\n\nPara encerrar, o mercado global de resseguros registrou novas operações financeiras importantes, como a emissão de títulos de catástrofe de trezentos milhões de dólares realizada pelo Hamilton Insurance Group por meio da Easton Re. Segundo o portal Reinsurance News, a empresa obteve condições de preços significativamente aprimoradas para ampliar sua proteção contra exposições a catástrofes naturais."
+ },
+ {
+  "id": "clima",
+  "titulo": "Clima e Meio Ambiente",
+  "cor": "#12361F",
+  "cor2": "#3E8E4F",
+  "itens": [
+   {
+    "titulo": "China perto de comprar carne brasileira certificada",
+    "texto": "A China demonstra interesse crescente em produtos sustentáveis do Brasil. Importadores do país asiático preparam compras para dois mil e vinte e sete de carne livre de desmatamento na Amazônia. A certificação é feita pelo Imaflora com o selo Beef on Track, segundo o veículo Globo Rural.",
+    "regiao": "brasil",
+    "fontes": [
+     "Globo Rural"
+    ],
+    "links": [
+     "https://globorural.globo.com/pecuaria/noticia/2026/12/china-fica-mais-perto-de-comprar-carne-brasileira-certificada.ghtml"
+    ],
+    "citacao": {
+     "veiculo": "Globo Rural",
+     "quando": "18/12 05h00",
+     "link": "https://globorural.globo.com/pecuaria/noticia/2026/12/china-fica-mais-perto-de-comprar-carne-brasileira-certificada.ghtml",
+     "idioma": "pt",
+     "trecho": "Maior importadora de carne bovina do Brasil, a China tem dado sinais concretos de que o combate ao desmatamento importa para uma parcela dos seus consumidores."
+    }
+   },
+   {
+    "titulo": "El Niño segue afetando o campo brasileiro",
+    "texto": "Os prejuízos causados pelo fenômeno El Niño na agricultura e na pecuária do Brasil somaram quase doze bilhões de reais até novembro. Segundo a Confederação Nacional dos Municípios, o setor produtivo ainda deve conviver com os impactos climáticos nos primeiros seis meses do próximo ano, de acordo com o Globo Rural.",
+    "regiao": "brasil",
+    "fontes": [
+     "Globo Rural"
+    ],
+    "links": [
+     "https://globorural.globo.com/podcasts/cbn-agro/noticia/2026/12/el-nino-deve-seguir-afetando-o-campo-em-2027-aponta-cnm-ouca-o-comentario.ghtml"
+    ],
+    "citacao": {
+     "veiculo": "Globo Rural",
+     "quando": "18/12 14h27",
+     "link": "https://globorural.globo.com/podcasts/cbn-agro/noticia/2026/12/el-nino-deve-seguir-afetando-o-campo-em-2027-aponta-cnm-ouca-o-comentario.ghtml",
+     "idioma": "pt",
+     "trecho": "Cassiano Ribeiro destaca que, segundo a Confederação Nacional dos Municípios (CNM), os prejuízos do El Niño no campo somaram quase R$ 12 bilhões até novembro, sendo R$…"
+    }
+   },
+   {
+    "titulo": "Onda de calor em Rondônia",
+    "texto": "O estado de Rondônia deve enfrentar uma forte onda de calor nos próximos dias. Conforme a previsão da Climatempo, doze municípios registrarão temperaturas máximas de até trinta e seis graus Celsius, com desvios expressivos acima da média climatológica, segundo o Canal Rural.",
+    "regiao": "brasil",
+    "fontes": [
+     "Canal Rural"
+    ],
+    "links": [
+     "https://www.canalrural.com.br/previsao-do-tempo/ro/onda-de-calor-deve-elevar-maximas-a-36-c-em-rondonia-ate-sexta-feira-25/"
+    ],
+    "citacao": {
+     "veiculo": "Canal Rural",
+     "quando": "18/12 23h15",
+     "link": "https://www.canalrural.com.br/previsao-do-tempo/ro/onda-de-calor-deve-elevar-maximas-a-36-c-em-rondonia-ate-sexta-feira-25/",
+     "idioma": "pt",
+     "trecho": "Segundo a Climatempo, 12 municípios do estado devem registrar sequência de três dias com calor acima da normal climatológica, com desvios de até 7,6 °C."
+    }
+   },
+   {
+    "titulo": "Efeitos do El Niño na América Latina",
+    "texto": "O forte aquecimento do Pacífico provoca desastres naturais em diversos países sul-americanos. Um deslizamento de terra resultou na morte de mais de vinte pessoas no Peru, enquanto enchentes afetaram milhares de residências no Paraguai e no Equador, segundo o jornal The Guardian.",
+    "regiao": "europa",
+    "fontes": [
+     "The Guardian World"
+    ],
+    "links": [
+     "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america"
+    ],
+    "citacao": {
+     "veiculo": "The Guardian World",
+     "quando": "19/12 02h08",
+     "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Mineração em mar profundo nos Estados Unidos",
+    "texto": "A administração do presidente americano Donald Trump avançou com planos de exploração mineral no Oceano Pacífico. A Administração Nacional Oceânica e Atmosférica certificou o plano de recuperação da empresa The Metals Company, encaminhando o projeto para revisão ambiental, de acordo com o site Inside Climate News.",
+    "regiao": "eua",
+    "fontes": [
+     "Inside Climate News"
+    ],
+    "links": [
+     "https://insideclimatenews.org/news/18122026/noaa-approves-commercial-deep-sea-mining-plan/"
+    ],
+    "citacao": {
+     "veiculo": "Inside Climate News",
+     "quando": "18/12 17h11",
+     "link": "https://insideclimatenews.org/news/18122026/noaa-approves-commercial-deep-sea-mining-plan/",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Fundo climático da ONU aprova primeiras verbas",
+    "texto": "Países em desenvolvimento obtiveram um avanço histórico no financiamento para lidar com os custos da mudança climática. O Fundo de Resposta a Perdas e Danos das Nações Unidas aprovou seu primeiro pacote de subsídios para apoiar as nações vulneráveis, segundo o veículo Inside Climate News.",
+    "regiao": "eua",
+    "fontes": [
+     "Inside Climate News"
+    ],
+    "links": [
+     "https://insideclimatenews.org/news/18122026/un-loss-damage-fund-approves-first-grants-for-developing-nations/"
+    ],
+    "citacao": {
+     "veiculo": "Inside Climate News",
+     "quando": "18/12 15h11",
+     "link": "https://insideclimatenews.org/news/18122026/un-loss-damage-fund-approves-first-grants-for-developing-nations/",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Crise de fumaça na Ásia",
+    "texto": "Queimadas na Indonésia geraram uma grave crise de poluição atmosférica que atinge países vizinhos como Singapura e Malásia. A situação provocou impactos econômicos multibilionários e levou governos da região a cobrarem medidas legais das empresas responsáveis, segundo o South China Morning Post.",
+    "regiao": "asia",
+    "fontes": [
+     "South China Morning Post"
+    ],
+    "links": [
+     "https://www.scmp.com/week-asia/health-environment/article/3378629/southeast-asias-haze-isnt-inevitable-so-why-wont-it-end"
+    ],
+    "citacao": {
+     "veiculo": "South China Morning Post",
+     "quando": "18/12 21h00",
+     "link": "https://www.scmp.com/week-asia/health-environment/article/3378629/southeast-asias-haze-isnt-inevitable-so-why-wont-it-end",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Seguro automotivo e enchentes",
+    "texto": "Motoristas que enfrentam alagamentos nas grandes cidades precisam entender as regras das apólices de seguros. Especialistas explicam que a cobertura para danos elétricos e mecânicos varia conforme o contrato, existindo ainda a possibilidade de solicitar ressarcimento às prefeituras em determinados casos, de acordo com o portal InfoMoney.",
+    "regiao": "brasil",
+    "fontes": [
+     "InfoMoney Seguros"
+    ],
+    "links": [
+     "https://www.infomoney.com.br/minhas-financas/carro-alagado-seguro-indenizacao-prefeitura-sp/"
+    ],
+    "citacao": {
+     "veiculo": "InfoMoney Seguros",
+     "quando": "17/12 13h17",
+     "link": "https://www.infomoney.com.br/minhas-financas/carro-alagado-seguro-indenizacao-prefeitura-sp/",
+     "idioma": "pt",
+     "trecho": "Motoristas podem ter a indenização negada em determinadas situações e, em outros casos, pedir à Prefeitura de São Paulo o ressarcimento da franquia The post Seguro cobre…"
+    }
+   }
+  ],
+  "roteiro": "Abrimos agora a seção de Clima e Meio Ambiente do nosso boletim, trazendo os principais fatos que movimentam o cenário nacional e internacional nesta área.\n\nComeçamos pelo agronegócio brasileiro, onde o mercado externo demonstra novas exigências ambientais. A China sinaliza que o combate ao desmatamento ganha relevância para o consumidor e prepara para dois mil e vinte e sete suas primeiras compras de carne livre de desmatamento na Amazônia. O processo utiliza o selo Beef on Track, certificado pelo Instituto de Manejo e Certificação Florestal e Agrícola, segundo o veículo Globo Rural.\n\nAinda no campo, os impactos climáticos continuam gerando preocupação econômica em território nacional. Os prejuízos provocados pelo fenômeno El Niño na agricultura e na pecuária ultrapassaram a marca de onze bilhões de reais até novembro. De acordo com a Confederação Nacional dos Municípios, o setor produtivo precisará conviver com os reflexos do clima adverso durante o primeiro semestre do próximo ano, segundo o Globo Rural.\n\nCuidando das previsões meteorológicas no país, o calor extremo ganha destaque na região Norte. A Climatempo alerta que o estado de Rondônia deve enfrentar uma forte onda de calor, com doze municípios registrando temperaturas máximas de até trinta e seis graus Celsius e desvios expressivos acima da média histórica, segundo o Canal Rural.\n\nEnquanto isso, os reflexos do El Niño também castigam outras regiões da América Latina com desastres severos. O aquecimento anômalo das águas do Pacífico provocou um deslizamento de terra que matou mais de vinte pessoas no Peru e gerou inundações que afetaram milhares de famílias no Paraguai e no Equador, segundo o jornal The Guardian.\n\nPassando para os Estados Unidos, o governo avançou em uma controversa iniciativa de exploração mineral nos oceanos. A Administração Nacional Oceânica e Atmosférica certificou o plano de recuperação da empresa The Metals Company, permitindo que a atividade avance para a fase de revisão ambiental, segundo o site Inside Climate News.\n\nAinda no cenário internacional, países em desenvolvimento conquistaram um pequeno, porém histórico, avanço financeiro nas negociações globais. O Fundo de Resposta a Perdas e Danos das Nações Unidas aprovou o repasse de seus primeiros subsídios para ajudar as nações vulneráveis a arcar com os custos decorrentes da mudança climática, segundo o veículo Inside Climate News.\n\nNa Ásia, a repetição de crises ambientais volta a mobilizar os governos locais contra a poluição transfronteiriça. A fumaça gerada por incêndios florestais na Indonésia afetou severamente Singapura e Malásia, causando grandes prejuízos econômicos e forçando autoridades a adotarem medidas jurídicas contra empresas ligadas às queimadas, segundo o South China Morning Post.\n\nFechando esta edição com um alerta para os motoristas nas cidades, as fortes chuvas e enchentes colocam em debate a proteção dos veículos. Especialistas explicam que a cobertura das apólices de seguro para danos na bateria e no motor depende do tipo de contrato firmado, abrindo também a possibilidade de cobrança de ressarcimento judicial das prefeituras, segundo o portal InfoMoney."
+ },
+ {
+  "id": "tecnologia",
+  "titulo": "Tecnologia",
+  "cor": "#14254A",
+  "cor2": "#2F5DA8",
+  "itens": [
+   {
+    "titulo": "AGU processa Meta e TikTok",
+    "texto": "A Advocacia-Geral da União moveu uma ação civil pública contra a Meta e o TikTok. O motivo foi a veiculação de anúncios pagos para impulsionar sites de apostas após a proibição da atividade. A medida busca combater o enriquecimento sem causa das plataformas.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Brasil"
+    ],
+    "links": [
+     "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/agu-processa-meta-e-tiktok-por-lucros-com-anuncios-de-bets"
+    ],
+    "citacao": {
+     "veiculo": "Agência Brasil",
+     "quando": "18/12 20h14",
+     "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/agu-processa-meta-e-tiktok-por-lucros-com-anuncios-de-bets",
+     "idioma": "pt",
+     "trecho": "A Advocacia-Geral da União (AGU) moveu, nesta sexta-feira (18), uma ação civil pública contra as empresas multinacionais Meta e TikTok por causa da veiculação de…"
+    }
+   },
+   {
+    "titulo": "Senado argentino aprova orçamento e incentivos",
+    "texto": "Senadores argentinos aprovaram incentivos fiscais para empresas de tecnologia conhecidos como Super Rigi. A decisão ocorreu poucas horas após a aprovação do Orçamento para o ano de dois mil e vinte e sete.",
+    "regiao": "latam",
+    "fontes": [
+     "Buenos Aires Times"
+    ],
+    "links": [
+     "https://www.batimes.com.ar/news/argentina/senate-approves-super-rigi-tech-tax-incentives-2027-budget.phtml"
+    ],
+    "citacao": {
+     "veiculo": "Buenos Aires Times",
+     "quando": "18/12 11h45",
+     "link": "https://www.batimes.com.ar/news/argentina/senate-approves-super-rigi-tech-tax-incentives-2027-budget.phtml",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Trump chama chips de Taiwan de chineses",
+    "texto": "O presidente dos Estados Unidos, Donald Trump, referiu-se aos semicondutores fabricados em Taiwan como produtos feitos na China. A declaração representa um afastamento surpreendente da tradicional posição norte-americana de apoio à ilha.",
+    "regiao": "europa",
+    "fontes": [
+     "DW (EN)"
+    ],
+    "links": [
+     "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-all-1573-xml-mrss"
+    ],
+    "citacao": {
+     "veiculo": "DW (EN)",
+     "quando": "18/12 21h08",
+     "link": "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-all-1573-xml-mrss",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Antitruste mira aquisições de talentos e tecnologia",
+    "texto": "A Comissão Federal de Comércio e o Departamento de Justiça dos Estados Unidos emitiram uma diretriz sobre transações de aquisição reversa. Grandes empresas de tecnologia agora precisarão relatar acordos em que absorvem simultaneamente talentos e tecnologias de startups.",
+    "regiao": "eua",
+    "fontes": [
+     "The Verge"
+    ],
+    "links": [
+     "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+    ],
+    "citacao": {
+     "veiculo": "The Verge",
+     "quando": "18/12 19h37",
+     "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "LG Electronics e Universidade de Seul criam centro de IA",
+    "texto": "A LG Electronics firmou um acordo para estabelecer um centro conjunto de pesquisas com a Universidade Nacional de Seul. O foco será o desenvolvimento de inteligência artificial física voltada para o mercado de robótica.",
+    "regiao": "asia",
+    "fontes": [
+     "Korea Herald"
+    ],
+    "links": [
+     "https://www.koreaherald.com/article/10974164"
+    ],
+    "citacao": {
+     "veiculo": "Korea Herald",
+     "quando": "18/12 03h27",
+     "link": "https://www.koreaherald.com/article/10974164",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Pesquisador chinês usa IA para quebrar criptografia",
+    "texto": "Um pesquisador da Universidade de Tsinghua utilizou a tecnologia da empresa OpenAI para desenvolver um novo método matemático voltado para transações digitais. O trabalho foi realizado em apenas dez horas antes de sua conta ser banida.",
+    "regiao": "asia",
+    "fontes": [
+     "South China Morning Post"
+    ],
+    "links": [
+     "https://www.scmp.com/tech/tech-trends/article/3378637/chinese-researcher-uses-openai-crack-encryption-maths-being-banned"
+    ],
+    "citacao": {
+     "veiculo": "South China Morning Post",
+     "quando": "18/12 23h00",
+     "link": "https://www.scmp.com/tech/tech-trends/article/3378637/chinese-researcher-uses-openai-crack-encryption-maths-being-banned",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Conflito sobre o ritmo da inteligência artificial",
+    "texto": "Enquanto empresas de inteligência artificial e legisladores pedem restrições e cautela no avanço dos modelos tecnológicos, Wall Street aposta em forte aceleração. Analistas projetam receitas trilionárias para o setor nos próximos anos.",
+    "regiao": "eua",
+    "fontes": [
+     "TechCrunch AI"
+    ],
+    "links": [
+     "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
+    ],
+    "citacao": {
+     "veiculo": "TechCrunch AI",
+     "quando": "18/12 17h48",
+     "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Crescimento da ciência mundial com destaque para a Ásia",
+    "texto": "Um levantamento recente apontou que a produção científica global cresceu cinco vezes ao longo de trinta anos. O eixo da pesquisa internacional mudou de patamar com a Ásia ocupando o topo do ranking.",
+    "regiao": "brasil",
+    "fontes": [
+     "Revista Pesquisa FAPESP"
+    ],
+    "links": [
+     "https://revistapesquisa.fapesp.br/ciencia-mundial-cresce-cinco-vezes-em-30-anos-com-asia-no-topo/"
+    ],
+    "citacao": {
+     "veiculo": "Revista Pesquisa FAPESP",
+     "quando": "18/12 11h13",
+     "link": "https://revistapesquisa.fapesp.br/ciencia-mundial-cresce-cinco-vezes-em-30-anos-com-asia-no-topo/",
+     "idioma": "pt",
+     "trecho": "A produção científica mundial disparou e mudou de eixo, com a Ásia no topo"
+    }
+   }
+  ],
+  "roteiro": "Seguimos agora para as principais atualizações do noticiário de tecnologia neste sábado.\n\nComeçando pelo Brasil, a Advocacia-Geral da União moveu uma ação civil pública contra a Meta e o TikTok. O processo ocorreu porque as empresas veicularam anúncios pagos para impulsionar sites de apostas após a proibição da atividade. A medida busca combater o enriquecimento sem causa das plataformas, segundo a Agência Brasil.\n\nPassando para a América Latina, o Senado da Argentina aprovou incentivos fiscais voltados para empresas de tecnologia conhecidos como Super Rigi. A votação dos benefícios ocorreu poucas horas após os parlamentares aprovarem o Orçamento para o ano de dois mil e vinte e sete, de acordo com o Buenos Aires Times.\n\nNos Estados Unidos, o presidente Donald Trump referiu-se aos semicondutores fabricados em Taiwan como produtos feitos na China. A declaração representa um afastamento surpreendente da tradicional posição norte-americana de apoio à ilha, segundo a rede DW.\n\nAinda no mercado norte-americano, a Comissão Federal de Comércio e o Departamento de Justiça emitiram uma diretriz sobre transações de aquisição reversa. Grandes empresas de tecnologia agora precisarão relatar acordos em que absorvem simultaneamente talentos e tecnologias de startups, conforme publicou o site The Verge.\n\nNa Ásia, a LG Electronics firmou um acordo para estabelecer um centro conjunto de pesquisas com a Universidade Nacional de Seul. O novo polo de estudos focado em robótica terá como prioridade o desenvolvimento de inteligência artificial física, segundo o Korea Herald.\n\nAinda no continente asiático, um pesquisador da Universidade de Tsinghua utilizou a tecnologia da empresa OpenAI para desenvolver um método voltado para a matemática de transações digitais. O processo durou apenas dez horas antes que a conta do cientista fosse banida, de acordo com o South China Morning Post.\n\nVoltando a falar sobre o futuro da inteligência artificial, empresas do setor e legisladores defendem restrições e cautela no avanço dos modelos tecnológicos. Em contrapartida, Wall Street aposta em forte aceleração e projeta receitas trilionárias, segundo o TechCrunch.\n\nPara encerrar esta seção, um levantamento recente apontou que a produção científica global cresceu cinco vezes ao longo de trinta anos. Os dados indicam que o eixo da pesquisa internacional mudou de patamar, com a Ásia ocupando o topo do ranking, conforme destacou a Revista Pesquisa Fapesp."
+ },
+ {
+  "id": "ia",
+  "titulo": "Inteligência Artificial",
+  "cor": "#2A1B4A",
+  "cor2": "#6A4FB3",
+  "itens": [
+   {
+    "titulo": "Google lança Gemini Helium como novo modelo padrão após cinco semanas",
+    "texto": "O Google anunciou a substituição do modelo Hydrogen pelo Gemini Helium em seus serviços de inteligência artificial. A nova versão consome menos tokens computacionais e traz avanços em raciocínio, programação e execução autônoma de tarefas por agentes.",
+    "regiao": "brasil",
+    "fontes": [
+     "Tecnoblog"
+    ],
+    "links": [
+     "https://tecnoblog.net/noticias/gemini-helium-google-troca-modelo-de-ia-padrao-apos-apenas-cinco-semanas/"
+    ],
+    "citacao": {
+     "veiculo": "Tecnoblog",
+     "quando": "18/12 15h59",
+     "link": "https://tecnoblog.net/noticias/gemini-helium-google-troca-modelo-de-ia-padrao-apos-apenas-cinco-semanas/",
+     "idioma": "pt",
+     "trecho": "Sucessor do Hydrogen consome menos tokens, com avanços em programação, raciocínio e execução de tarefas por agentes."
+    }
+   },
+   {
+    "titulo": "ChatGPT expande atuação para o Apple Watch e concorre diretamente com a Siri",
+    "texto": "A OpenAI disponibilizou os agentes Dots do ChatGPT diretamente no relógio inteligente da Apple. O recurso permite acionar a inteligência artificial para interagir com aplicativos nativos do dispositivo, como Casa, Lembretes e Contatos.",
+    "regiao": "brasil",
+    "fontes": [
+     "Tecnoblog"
+    ],
+    "links": [
+     "https://tecnoblog.net/noticias/chatgpt-chega-ao-apple-watch-para-disputar-com-a-siri/"
+    ],
+    "citacao": {
+     "veiculo": "Tecnoblog",
+     "quando": "18/12 15h06",
+     "link": "https://tecnoblog.net/noticias/chatgpt-chega-ao-apple-watch-para-disputar-com-a-siri/",
+     "idioma": "pt",
+     "trecho": "Agentes Dots agora podem ser acionados no Apple Watch e acessar apps nativos, como Casa, Lembretes e Contatos. ChatGPT chega ao Apple Watch para disputar com a Siri"
+    }
+   },
+   {
+    "titulo": "Pesquisadores da OpenAI compreendem apenas metade das decisões tomadas por IA",
+    "texto": "Um estudo revelou que especialistas da OpenAI acertam somente cinquenta e um por cento das escolhas críticas feitas pelo Codex. A ferramenta automatiza tarefas de pesquisa e programação, expondo os desafios de transparência dos sistemas autônomos.",
+    "regiao": "brasil",
+    "fontes": [
+     "InfoMoney"
+    ],
+    "links": [
+     "https://www.infomoney.com.br/business/pesquisadores-da-openai-acertam-so-51-das-decisoes-importantes-tomadas-por-ia/"
+    ],
+    "citacao": {
+     "veiculo": "InfoMoney",
+     "quando": "18/12 19h38",
+     "link": "https://www.infomoney.com.br/business/pesquisadores-da-openai-acertam-so-51-das-decisoes-importantes-tomadas-por-ia/",
+     "idioma": "pt",
+     "trecho": "Estudo revela dificuldades para acompanhar escolhas feitas pelo Codex, ferramenta que automatiza tarefas de programação e pesquisa The post Pesquisadores da OpenAI…"
+    }
+   },
+   {
+    "titulo": "Autoridades dos Estados Unidos impõem regras antitruste a aquisições de talentos em IA",
+    "texto": "A Comissão Federal de Comércio e o Departamento de Justiça emitiram diretrizes determinando que contratações reversas de talentos e tecnologias devem passar por análise antitruste. A manobra vinha sendo usada por gigantes da tecnologia para absorver startups sem aprovação prévia.",
+    "regiao": "eua",
+    "fontes": [
+     "The Verge"
+    ],
+    "links": [
+     "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+    ],
+    "citacao": {
+     "veiculo": "The Verge",
+     "quando": "18/12 19h37",
+     "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Corrida por centros de dados de inteligência artificial eleva risco de emissão de metano",
+    "texto": "Grandes empresas de tecnologia estão recorrendo a geradores a gás para suprir a demanda urgente de energia em novos centros de processamento. A prática ameaça aumentar significativamente o escape de metano na atmosfera, um potente gás de efeito estufa.",
+    "regiao": "eua",
+    "fontes": [
+     "MIT Technology Review"
+    ],
+    "links": [
+     "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
+    ],
+    "citacao": {
+     "veiculo": "MIT Technology Review",
+     "quando": "18/12 07h00",
+     "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Regulador financeiro europeu adverte sobre riscos da inteligência artificial no setor",
+    "texto": "O novo chefe da autoridade de supervisão financeira da União Europeia afirmou que o bloco não pode ficar no escuro quanto aos perigos da tecnologia. Ele destacou que afirmar que o continente está totalmente preparado para esses impactos seria um exagero.",
+    "regiao": "europa",
+    "fontes": [
+     "Politico Europe"
+    ],
+    "links": [
+     "https://www.politico.eu/article/eu-ai-risks-new-finance-watchdog-boss-warning/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    ],
+    "citacao": {
+     "veiculo": "Politico Europe",
+     "quando": "18/12 14h42",
+     "link": "https://www.politico.eu/article/eu-ai-risks-new-finance-watchdog-boss-warning/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Regras na rede elétrica da Coreia do Sul travam centros de dados de IA",
+    "texto": "O endurecimento das normas energéticas sul-coreanas atrasou projetos de infraestrutura tecnológica e pode transferir investimentos para o Japão. A expansão de cento e vinte e cinco megawatts da Microsoft em Busan foi interrompida devido a entraves na conexão à rede.",
+    "regiao": "asia",
+    "fontes": [
+     "Korea Herald"
+    ],
+    "links": [
+     "https://www.koreaherald.com/article/10974138"
+    ],
+    "citacao": {
+     "veiculo": "Korea Herald",
+     "quando": "18/12 03h01",
+     "link": "https://www.koreaherald.com/article/10974138",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "LG Electronics e universidade sul-coreana criam centro de inteligência artificial física",
+    "texto": "A gigante de eletrônicos firmou parceria com a Universidade Nacional de Seul para acelerar negócios no segmento de robótica. A iniciativa desenvolverá sistemas para que máquinas percebam o ambiente, tomem decisões autônomas e interajam com o mundo físico.",
+    "regiao": "asia",
+    "fontes": [
+     "Korea Herald"
+    ],
+    "links": [
+     "https://www.koreaherald.com/article/10974164"
+    ],
+    "citacao": {
+     "veiculo": "Korea Herald",
+     "quando": "18/12 03h27",
+     "link": "https://www.koreaherald.com/article/10974164",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Fórum de Governança da Internet da ONU cobra governança responsável para inteligência artificial",
+    "texto": "O encontro anual promovido pelas Nações Unidas em Nairóbi terminou com um apelo por regras centradas no ser humano. Participantes destacaram a urgência de evitar que o avanço tecnológico amplie desigualdades enquanto bilhões de pessoas seguem sem conexão básica.",
+    "regiao": "global",
+    "fontes": [
+     "UN News"
+    ],
+    "links": [
+     "https://news.un.org/feed/view/en/story/2026/12/1169032"
+    ],
+    "citacao": {
+     "veiculo": "UN News",
+     "quando": "18/12 09h00",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169032",
+     "idioma": "en",
+     "trecho": ""
+    }
+   }
+  ],
+  "roteiro": "Entramos agora no universo da tecnologia e da inteligência artificial, que vive um momento de forte aceleração e cobrança por responsabilidade.\n\nO Google decidiu trocar o modelo padrão de sua inteligência artificial apenas cinco semanas após o lançamento anterior. A empresa anunciou a chegada do Gemini Helium em substituição ao Hydrogen. O novo sistema gasta menos dados computacionais no processamento e apresenta saltos significativos em programação, raciocínio lógico e execução de tarefas por agentes autônomos, de acordo com o portal Tecnoblog.\n\nEnquanto isso, a disputa pelos assistentes pessoais acaba de chegar ao pulso dos consumidores. Os agentes inteligentes da plataforma ChatGPT já podem ser operados diretamente no Apple Watch. A ferramenta consegue acessar aplicativos nativos do relógio, como o controle de casa inteligente, lembretes e lista de contatos, abrindo concorrência direta com a assistente Siri, segundo informações publicadas pelo Tecnoblog.\n\nApesar dos avanços comerciais, entender o funcionamento interno desses programas continua sendo um desafio formidável. Um levantamento interno revelou que os próprios pesquisadores da OpenAI acertam somente cinquenta e um por cento das decisões cruciais tomadas pelo Codex. O sistema é utilizado em larga escala para automatizar pesquisas e rotinas de programação, gerando preocupações sobre a transparência dos algoritmos, de acordo com o InfoMoney.\n\nNos Estados Unidos, o poder público decidiu fechar o cerco contra artimanhas societárias no setor de tecnologia. A Comissão Federal de Comércio e o Departamento de Justiça declararam que as chamadas contratações reversas terão que passar por análises antitruste. A manobra consiste na compra de equipes e patentes de startups sem a aquisição formal do negócio, método que vinha contornando os reguladores de concorrência, conforme relata o portal The Verge.\n\nOutro efeito colateral do avanço acelerado da inteligência artificial aparece na pegada climática dos equipamentos. Para garantir o funcionamento contínuo de novos centros de processamento de dados, empresas de tecnologia estão apostando em motores movidos a gás fóssil. Esse movimento pode gerar vazamentos volumosos de metano, gás com alto poder de aquecimento atmosférico, aponta uma investigação da revista MIT Technology Review.\n\nNa Europa, a preocupação gira em torno da estabilidade do sistema econômico diante da rápida automação dos serviços. Carlo Comporti, novo chefe da autoridade que supervisiona os mercados financeiros da União Europeia, alertou que o bloco não pode ficar no escuro quanto aos perigos tecnológicos. O regulador ressaltou que afirmar que a Europa está plenamente preparada para as turbulências da inteligência artificial seria um exagero perigoso, segundo a Politico Europe.\n\nNa Ásia, a infraestrutura física também impõe limites severos à expansão digital. As ambições da Coreia do Sul de se consolidar como polo regional de inteligência artificial estão travadas por novas regras de distribuição elétrica. Por causa de entraves na rede de transmissão, a Microsoft paralisou um projeto de expansão de cento e vinte e cinco megawatts na cidade de Busan e cogita transferir o investimento bilionário para o Japão, segundo o jornal Korea Herald.\n\nAinda no país asiático, a indústria busca soluções combinando algoritmos e mecânica pesada. A fabricante LG Electronics anunciou uma parceria estratégica com a Universidade Nacional de Seul para fundar um centro voltado à inteligência artificial física. A pesquisa terá foco direto no desenvolvimento de robôs com capacidade autônoma para perceber o espaço ao redor e tomar decisões práticas no ambiente de trabalho, informa o Korea Herald.\n\nPara encerrar, as Nações Unidas pedem um olhar atento sobre os abismos sociais gerados por essa revolução digital. No encerramento do Fórum de Governança da Internet, sediado em Nairóbi, representantes internacionais defenderam regras globais que priorizem a dignidade humana. O apelo enfatizou a urgência de democratizar os benefícios tecnológicos antes que a inteligência artificial aprofunde a exclusão de bilhões de cidadãos desconectados, de acordo com a ONU News."
+ },
+ {
+  "id": "saude",
+  "titulo": "Saúde",
+  "cor": "#0B3B3F",
+  "cor2": "#1C8C8C",
+  "itens": [
+   {
+    "titulo": "Casos de SRAG por covid-19 em alta no Brasil",
+    "texto": "Os casos de Síndrome Respiratória Aguda Grave por covid-19 registram alta em todo o território nacional. A Fundação Oswaldo Cruz também apontou um leve crescimento nas internações por influenza A no estado do Rio de Janeiro. Outros vírus respiratórios apresentam tendência de queda ou estabilidade em níveis baixos.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Brasil"
+    ],
+    "links": [
+     "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-de-srag-por-covid-19-estao-em-alta-em-todo-o-pais-diz-fiocruz"
+    ],
+    "citacao": {
+     "veiculo": "Agência Brasil",
+     "quando": "18/12 19h04",
+     "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-de-srag-por-covid-19-estao-em-alta-em-todo-o-pais-diz-fiocruz",
+     "idioma": "pt",
+     "trecho": "Os casos de Síndrome Respiratória Aguda Grave (SRAG) por covid-19 estão em alta em todo o país."
+    }
+   },
+   {
+    "titulo": "Ministério da Saúde envia vacinas contra mpox para São Paulo",
+    "texto": "O Ministério da Saúde entregou três mil frascos de vacina contra a mpox ao estado de São Paulo, que concentra o maior número de casos da doença no país. A aplicação intradérmica permite até cinco doses por frasco, segundo a pasta. Os imunizantes fazem parte de um lote disponibilizado pelo fabricante.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Brasil"
+    ],
+    "links": [
+     "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox"
+    ],
+    "citacao": {
+     "veiculo": "Agência Brasil",
+     "quando": "18/12 20h42",
+     "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox",
+     "idioma": "pt",
+     "trecho": "O Ministério da Saúde entregou nesta sexta-feira (18) três mil frascos da vacina contra a mpox ao estado de São Paulo, que concentra o maior número de casos confirmados…"
+    }
+   },
+   {
+    "titulo": "Luigi Mangione é condenado a 35 anos de prisão nos Estados Unidos",
+    "texto": "O jovem Luigi Mangione foi condenado a mais de trinta e cinco anos de prisão após admitir a perseguição e o assassinato de um executivo de plano de saúde em dois mil e vinte e quatro. O caso destacou a frustração pública com o sistema de saúde norte-americano. Durante o julgamento, a família da vítima prestou depoimento e o réu apresentou um pedido de desculpas.",
+    "regiao": "eua",
+    "fontes": [
+     "DW Brasil",
+     "BBC World"
+    ],
+    "links": [
+     "https://www.dw.com/pt-br/luigi-mangione-é-condenado-a-35-anos-de-prisão-nos-eua/a-80265364?maca=bra-rss-br-all-1030-xml-mrss"
+    ],
+    "citacao": {
+     "veiculo": "DW Brasil",
+     "quando": "18/12 19h43",
+     "link": "https://www.dw.com/pt-br/luigi-mangione-é-condenado-a-35-anos-de-prisão-nos-eua/a-80265364?maca=bra-rss-br-all-1030-xml-mrss",
+     "idioma": "pt",
+     "trecho": "Condenado pela perseguição que resultou na morte de CEO de plano de saúde, jovem foi exaltado por parte dos americanos como símbolo de revolta contra as práticas do…"
+    }
+   },
+   {
+    "titulo": "Ataques em hospitais dificultam controle de ebola na República Democrática do Congo",
+    "texto": "A atuação de grupos armados na República Democrática do Congo gera medo em pacientes e profissionais de saúde. Com fugas e unidades fechadas por causa da violência, o controle e o rastreamento da doença tornam-se mais difíceis, espalhando ainda mais o ebola.",
+    "regiao": "global",
+    "fontes": [
+     "ONU News (PT)"
+    ],
+    "links": [
+     "https://news.un.org/feed/view/pt/story/2026/12/1855209"
+    ],
+    "citacao": {
+     "veiculo": "ONU News (PT)",
+     "quando": "18/12 09h00",
+     "link": "https://news.un.org/feed/view/pt/story/2026/12/1855209",
+     "idioma": "pt",
+     "trecho": "Atuação de grupos armados gera medo aos moradores e aos profissionais de saúde; pacientes e pessoas com suspeita de infecção fogem em busca de segurança, mas levam…"
+    }
+   },
+   {
+    "titulo": "Falta de financiamento ameaça clínicas de saúde infantil no Afeganistão",
+    "texto": "O Fundo das Nações Unidas para a Infância alertou que mais crianças vão morrer no Afeganistão devido ao fechamento de centros de saúde provocado por cortes de financiamento. O aviso ocorre mesmo após o atendimento de um milhão de menores contra desnutrição aguda neste ano.",
+    "regiao": "global",
+    "fontes": [
+     "UN News"
+    ],
+    "links": [
+     "https://news.un.org/feed/view/en/story/2026/12/1169027"
+    ],
+    "citacao": {
+     "veiculo": "UN News",
+     "quando": "18/12 09h00",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169027",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Vacina de RNA mensageiro contra câncer mostra eficácia preliminar",
+    "texto": "As farmacêuticas Merck e Moderna divulgaram que uma vacina de RNA mensageiro voltada para o tratamento oncológico apresentou eficácia preliminar contra uma forma específica de câncer de bexiga. A pesquisa avança em meio aos testes clínicos na área.",
+    "regiao": "eua",
+    "fontes": [
+     "STAT News"
+    ],
+    "links": [
+     "https://www.statnews.com/pharmalot/2026/12/17/mrna-cancer-vaccine-bladder-results-betting-on-clinical-trials/?utm_campaign=rss"
+    ],
+    "citacao": {
+     "veiculo": "STAT News",
+     "quando": "17/12 11h35",
+     "link": "https://www.statnews.com/pharmalot/2026/12/17/mrna-cancer-vaccine-bladder-results-betting-on-clinical-trials/?utm_campaign=rss",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Agência dos Estados Unidos aprova novo tratamento para obesidade",
+    "texto": "A agência reguladora de medicamentos dos Estados Unidos aprovou um tratamento de nova geração para controle de peso desenvolvido pela farmacêutica Novo Nordisk. O medicamento é o primeiro aprovado contra a obesidade a focar no hormônio amilina.",
+    "regiao": "eua",
+    "fontes": [
+     "STAT News"
+    ],
+    "links": [
+     "https://www.statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway/?utm_campaign=rss"
+    ],
+    "citacao": {
+     "veiculo": "STAT News",
+     "quando": "17/12 19h22",
+     "link": "https://www.statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway/?utm_campaign=rss",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Registros de viagem de Robert F. Kennedy Júnior a Samoa viram alvo de investigação",
+    "texto": "Registros do governo norte-americano publicados pelo jornal The Guardian mostram detalhes da viagem de Robert F. Kennedy Júnior a Samoa em dois mil e dezenige, época em que liderava um grupo cético em relação a vacinas. Meses depois, um surto de sarampo matou oitenta e três pessoas na ilha do Pacífico, tornando o episódio alvo de uma investigação no Senado.",
+    "regiao": "europa",
+    "fontes": [
+     "The Guardian World"
+    ],
+    "links": [
+     "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip"
+    ],
+    "citacao": {
+     "veiculo": "The Guardian World",
+     "quando": "18/12 14h58",
+     "link": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip",
+     "idioma": "en",
+     "trecho": ""
+    }
+   }
+  ],
+  "roteiro": "Abrimos agora o bloco de saúde do nosso boletim diário com informações importantes sobre o cenário epidemiológico no país. Os casos de Síndrome Respiratória Aguda Grave por covid-19 registram alta em todo o território nacional nesta época do ano, segundo a Agência Brasil.\n\nA fundação também apontou um leve crescimento nas internações decorrentes de influenza A no estado do Rio de Janeiro. Outros vírus respiratórios seguem em trajetória de queda ou de estabilidade em patamares bastante baixos, de acordo com a Agência Brasil.\n\nAinda no cenário nacional, o Ministério da Saúde realizou a entrega de três mil frascos de vacina contra a mpox para o estado de São Paulo. O local concentra atualmente o maior número de confirmações da doença em todo o país, segundo a Agência Brasil.\n\nA aplicação ocorre por via intradérmica, o que permite até cinco utilizações por cada frasco distribuído. Os imunizantes repassados fazem parte de um lote total de vinte e cinco mil doses disponibilizadas pelo fabricante, de acordo com a Agência Brasil.\n\nPassando para o noticiário internacional, a justiça dos Estados Unidos condenou o jovem Luigi Mangione a mais de trinta e cinco anos de prisão. Ele admitiu a perseguição e a morte de um executivo de plano de saúde em dois mil e vinte e quatro, conforme a rede BBC World.\n\nO julgamento atraiu atenção mundial por evidenciar a profunda insatisfação de parte da população com o sistema de saúde americano. Durante a audiência final, familiares da vítima prestaram depoimento e o réu pediu desculpas formais, segundo a rede BBC World.\n\nNa República Democrática do Congo, a atuação de grupos armados compromete drasticamente o combate ao surto de ebola. Pacientes e profissionais de saúde enfrentam ameaças constantes que resultam no fechamento de unidades de atendimento, de acordo com a ONU News.\n\nCom o medo e a fuga de pessoas com suspeitas de infecção, o rastreamento da doença fica severamente prejudicado. A violência impede o acesso adequado aos centros médicos, espalhando ainda mais o vírus, segundo a ONU News.\n\nA situação humanitária também é crítica no Afeganistão, onde cortes severos de financiamento ameaçam o funcionamento de clínicas de saúde infantil. O Fundo das Nações Unidas para a Infância alertou que mais crianças estão sob risco iminente de morte no país asiático, segundo a UN News.\n\nO alerta foi emitido mesmo após o atendimento de cerca de um milhão de menores afetados por desnutrição aguda ao longo deste ano. A falta de recursos compromete a continuidade do suporte médico básico, de acordo com a UN News.\n\nNo setor de inovação farmacêutica, as empresas Merck e Moderna anunciaram resultados preliminares animadores para uma vacina baseada em RNA mensageiro. O imunizante mostrou eficácia no combate a uma forma específica de câncer de bexiga, segundo a STAT News.\n\nA pesquisa avança com apostas em novos testes clínicos para consolidar o tratamento oncológico nos próximos anos, de acordo com a STAT News.\n\nAinda nos Estados Unidos, a agência reguladora de medicamentos aprovou um tratamento de nova geração voltado para a perda de peso. Desenvolvido pela farmacêutica Novo Nordisk, o medicamento é o primeiro voltado contra a obesidade a atingir o hormônio amilina, segundo a STAT News.\n\nPor fim, documentos oficiais publicados pelo jornal The Guardian revelaram detalhes da viagem realizada por Robert F. Kennedy Júnior a Samoa em dois mil e dezenove. Na época dirigente de um grupo contrário à imunização, ele visitou a região meses antes de um surto de sarampo matar oitenta e três pessoas, tornando a viagem alvo de inquérito no Senado, segundo The Guardian World."
+ },
+ {
+  "id": "cultura",
+  "titulo": "Cultura",
+  "cor": "#4A2410",
+  "cor2": "#C2612B",
+  "itens": [
+   {
+    "titulo": "Exibições de Duna Parte Três na China são canceladas após menção ao Dalai Lama",
+    "texto": "As primeiras exibições do filme Duna Parte Três na China foram canceladas pelo Escritório de Filmes do país. A decisão ocorreu após o figurinista da produção afirmar que um traje usado pelo ator Timothée Chalamet foi inspirado em uma vestimenta do líder espiritual tibetano Dalai Lama, segundo o jornal The Guardian.",
+    "regiao": "europa",
+    "fontes": [
+     "The Guardian World"
+    ],
+    "links": [
+     "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment"
+    ],
+    "citacao": {
+     "veiculo": "The Guardian World",
+     "quando": "18/12 16h13",
+     "link": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Gimhae vence prêmio de diplomacia local na Coreia do Sul",
+    "texto": "A cidade sul-coreana de Gimhae conquistou o principal prêmio de diplomacia local por seus intercâmbios de patrimônio cultural com a Turquia e o Japão. O reconhecimento foi concedido em uma competição anual organizada pela Associação de Governadores da Coreia em Seul, de acordo com o veículo Korea Herald.",
+    "regiao": "asia",
+    "fontes": [
+     "Korea Herald"
+    ],
+    "links": [
+     "https://www.koreaherald.com/article/10974286"
+    ],
+    "citacao": {
+     "veiculo": "Korea Herald",
+     "quando": "18/12 04h52",
+     "link": "https://www.koreaherald.com/article/10974286",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "France 24 relembra matérias marcantes e curiosas de 2026",
+    "texto": "Para a última edição do programa Scoop de 2026, a equipe da emissora France 24 selecionou as manchetes mais engraçadas e reconfortantes do ano. Editores de tecnologia, música e imprensa participaram da retrospectiva abordando temas que geraram curiosidade ao longo dos últimos meses, segundo a France 24.",
+    "regiao": "europa",
+    "fontes": [
+     "France 24"
+    ],
+    "links": [
+     "https://www.france24.com/en/tv-shows/scoop/20261218-the-news-stories-we-loved-in-2026"
+    ],
+    "citacao": {
+     "veiculo": "France 24",
+     "quando": "18/12 12h42",
+     "link": "https://www.france24.com/en/tv-shows/scoop/20261218-the-news-stories-we-loved-in-2026",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Câmara aprova projeto que permite dirigir a partir dos 16 anos no Brasil",
+    "texto": "A Câmara dos Deputados aprovou um projeto de lei que permite a adolescentes de dezesseis e dezessete anos dirigirem veículos antes de obter a CNH definitiva. A proposta ainda precisa passar pelo Senado Federal antes de virar lei, conforme informou o portal G1.",
+    "regiao": "brasil",
+    "fontes": [
+     "G1"
+    ],
+    "links": [
+     "https://g1.globo.com/carros/noticia/2026/12/19/camara-aprova-projeto-que-permite-dirigir-a-partir-dos-16-anos-veja-o-que-falta-para-virar-lei.ghtml"
+    ],
+    "citacao": {
+     "veiculo": "G1",
+     "quando": "19/12 03h00",
+     "link": "https://g1.globo.com/carros/noticia/2026/12/19/camara-aprova-projeto-que-permite-dirigir-a-partir-dos-16-anos-veja-o-que-falta-para-virar-lei.ghtml",
+     "idioma": "pt",
+     "trecho": "Projeto de lei que libera permissão de dirigir a jovens de 16 anos vai para o Senado."
+    }
+   },
+   {
+    "titulo": "Café sobe na bolsa de Nova York impulsionado por variação do dólar",
+    "texto": "O café fechou o dia em alta na bolsa de Nova York, com o vencimento para março cotado a dois dólares e noventa e quatro centavos por libra-peso. A expectativa de queda do dólar em relação ao real ajudou a impulsionar os preços e afeta a competitividade das exportações do Brasil, segundo a publicação Globo Rural.",
+    "regiao": "brasil",
+    "fontes": [
+     "Globo Rural"
+    ],
+    "links": [
+     "https://globorural.globo.com/cotacoes/noticia/2026/12/cafe-sobe-na-bolsa-de-nova-york-com-influencia-da-queda-do-dolar.ghtml"
+    ],
+    "citacao": {
+     "veiculo": "Globo Rural",
+     "quando": "18/12 16h58",
+     "link": "https://globorural.globo.com/cotacoes/noticia/2026/12/cafe-sobe-na-bolsa-de-nova-york-com-influencia-da-queda-do-dolar.ghtml",
+     "idioma": "pt",
+     "trecho": "O café encerrou o dia em alta na bolsa de Nova York, nesta sexta-feira (18/12). O vencimento março ajustou para US$ 2,94 por libra-peso, aumento de 1,73%."
+    }
+   },
+   {
+    "titulo": "MetLife sofre ataque cibernético em meio a onda de invasões no setor",
+    "texto": "A empresa MetLife informou que um ataque cibernético ocorrido em novembro expôs informações armazenadas em portais de benefícios corporativos nos Estados Unidos. O caso integra uma série de incidentes recentes envolvendo seguradoras de vida e previdência privada, de acordo com o portal Sonho Seguro.",
+    "regiao": "brasil",
+    "fontes": [
+     "Sonho Seguro"
+    ],
+    "links": [
+     "https://www.sonhoseguro.com.br/2026/12/metlife-sofre-ataque-cibernetico-em-meio-a-escalada-de-invasoes-a-seguradoras-de-vida/"
+    ],
+    "citacao": {
+     "veiculo": "Sonho Seguro",
+     "quando": "17/12 06h50",
+     "link": "https://www.sonhoseguro.com.br/2026/12/metlife-sofre-ataque-cibernetico-em-meio-a-escalada-de-invasoes-a-seguradoras-de-vida/",
+     "idioma": "pt",
+     "trecho": "Fonte: Reuters A MetLife informou, na terça-feira (15), que um ataque cibernético ocorrido em novembro expôs informações armazenadas em seus portais de benefícios…"
+    }
+   },
+   {
+    "titulo": "Generali Brasil destaca-se no Prêmio Reclame Aqui pelo segundo ano",
+    "texto": "A Generali Brasil ficou entre as três empresas mais bem avaliadas na categoria de seguradoras no Prêmio Reclame Aqui doisso mil e vinte e seis. A conquista reflete a confiança dos consumidores e o compromisso da companhia com o atendimento ao cliente, segundo o site Sonho Seguro.",
+    "regiao": "brasil",
+    "fontes": [
+     "Sonho Seguro"
+    ],
+    "links": [
+     "https://www.sonhoseguro.com.br/2026/12/generali-brasil-fica-no-top-3-do-premio-reclame-aqui-pelo-segundo-ano-consecutivo/"
+    ],
+    "citacao": {
+     "veiculo": "Sonho Seguro",
+     "quando": "18/12 12h47",
+     "link": "https://www.sonhoseguro.com.br/2026/12/generali-brasil-fica-no-top-3-do-premio-reclame-aqui-pelo-segundo-ano-consecutivo/",
+     "idioma": "pt",
+     "trecho": "A Generali Brasil está entre as três empresas mais bem avaliadas na categoria “Seguradoras” do Prêmio Reclame Aqui 2026."
+    }
+   }
+  ],
+  "roteiro": "Seguimos agora para a nossa editoria de cultura e variedades, trazendo os principais destaques do cenário artístico e dos eventos internacionais recentes.\n\nComeçamos na China, onde as primeiras exibições do filme Duna Parte Três foram canceladas pelo Escritório de Filmes do país. A medida foi adotada depois que o figurinista da produção declarou que um dos trajes usados pelo ator Timothée Chalamet teve inspiração em uma vestimenta do líder espiritual tibetano Dalai Lama, segundo o jornal The Guardian.\n\nAinda no cenário internacional, a cidade sul-coreana de Gimhae conquistou o principal prêmio de diplomacia local por seus intercâmbios de patrimônio cultural com a Turquia e o Japão. O reconhecimento ocorreu em uma competição anual organizada pela Associação de Governadores da Coreia na capital Seul, de acordo com o veículo Korea Herald.\n\nEnquanto isso, a emissora France 24 dedicou a última edição do programa Scoop de dois mil e vinte e seis para relembrar matérias marcantes e curiosas do ano. Editores de tecnologia, música e imprensa participaram da retrospectiva destacando as notícias mais engraçadas e os temas que geraram maior curiosidade ao longo dos últimos meses, segundo a France 24.\n\nMudando de assunto para o cenário nacional, a Câmara dos Deputados aprovou um projeto de lei que permite a adolescentes de dezesseis e dezessete anos dirigirem veículos antes de obter a Carteira Nacional de Habilitação definitiva. O texto ainda precisa passar pelo crivo do Senado Federal antes de entrar em vigor, conforme informou o portal G1.\n\nNo mercado financeiro, o café fechou em alta na bolsa de Nova York nesta sexta-feira, com o vencimento para março negociado a dois dólares e noventa e quatro centavos por libra-peso. A expectativa de queda do dólar em relação ao real ajudou a impulsionar as cotações, interferindo diretamente na competitividade das exportações do Brasil, segundo a publicação Globo Rural.\n\nNo setor corporativo, a empresa MetLife comunicou que um ataque cibernético ocorrido em novembro acabou expondo dados armazenados em portais de benefícios corporativos nos Estados Unidos. O episódio faz parte de uma sequência de invasões virtuais registradas contra empresas de seguros de vida e previdência privada nas últimas semanas, de acordo com o portal Sonho Seguro.\n\nPara fechar esta edição, o mercado de seguros também registra o bom desempenho da Generali Brasil, que garantiu um lugar entre as três marcas mais bem avaliadas na categoria de seguradoras no Prêmio Reclame Aqui dois mil e vinte e seis. O resultado consecutivo demonstra o foco da corporação na qualidade do atendimento prestado aos consumidores, segundo o site Sonho Seguro."
+ },
+ {
+  "id": "checagem",
+  "titulo": "Checagem de fatos",
+  "cor": "#2B2F38",
+  "cor2": "#5E6778",
+  "itens": [
+   {
+    "titulo": "Governo da Bahia não vendeu distribuidora de gás à China",
+    "texto": "Circulam nas redes sociais publicações falsas alegando que o governo federal teria vendido a concessionária de gás natural canalizado da Bahia para a China. Segundo o projeto G1 Fato ou Fake, o negócio envolveu uma parte minoritária com um grupo do Japão, sem alterar o controle estadual da empresa.",
+    "regiao": "brasil",
+    "fontes": [
+     "G1 Fato ou Fake"
+    ],
+    "links": [
+     "https://g1.globo.com/fato-ou-fake/noticia/2026/12/18/e-fake-que-governo-lula-vendeu-distribuidora-de-gas-da-bahia-a-china-negocio-foi-com-grupo-do-japao-e-nao-tirou-controle-estadual.ghtml"
+    ],
+    "citacao": {
+     "veiculo": "G1 Fato ou Fake",
+     "quando": "18/12 17h03",
+     "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/18/e-fake-que-governo-lula-vendeu-distribuidora-de-gas-da-bahia-a-china-negocio-foi-com-grupo-do-japao-e-nao-tirou-controle-estadual.ghtml",
+     "idioma": "pt",
+     "trecho": "Governo estadual vendeu parte minoritária de empresa de gás g1 u Circulam nas redes sociais publicações alegando que o governo Lula (PT) teria vendido à China…"
+    }
+   },
+   {
+    "titulo": "Falso post sobre obrigatoriedade de aulas de religiões de matriz africana",
+    "texto": "Não são verdadeiras as mensagens que circulam nas redes sociais afirmando que o presidente Luiz Inácio Lula da Silva decretou aulas obrigatórias de candomblé e umbanda nas escolas a partir do próximo ano. De acordo com o site Aos Fatos, a postagem não existe nas contas oficiais do mandatário e o Ministério da Educação desmentiu o boato.",
+    "regiao": "brasil",
+    "fontes": [
+     "Aos Fatos"
+    ],
+    "links": [
+     "https://www.aosfatos.org/noticias/lula-aulas-candomble-obrigatorias/"
+    ],
+    "citacao": {
+     "veiculo": "Aos Fatos",
+     "quando": "18/12 19h22",
+     "link": "https://www.aosfatos.org/noticias/lula-aulas-candomble-obrigatorias/",
+     "idioma": "pt",
+     "trecho": "Não são reais os tweets em que o presidente Lula (PT) afirma que aulas de candomblé e umbanda serão obrigatórias nas escolas a partir de 2027, diferentemente do que…"
+    }
+   },
+   {
+    "titulo": "Vídeo de Lula aplaudido é de evento do G20 em 2024",
+    "texto": "Um vídeo que mostra o presidente Luiz Inácio Lula da Silva sendo aplaudido de pé por líderes internacionais não foi gravado na Cúpula de Líderes do Grupo dos Vinte de dois mil e vinte e seis. Segundo a Agência Lupa e o site Aos Fatos, a gravação é de um evento preparatório realizado no Rio de Janeiro ainda em dois mil e vinte e quatro.",
+    "regiao": "brasil",
+    "fontes": [
+     "Aos Fatos",
+     "Agência Lupa"
+    ],
+    "links": [
+     "https://www.aosfatos.org/noticias/video-lula-aplaudido-g20-2026-2024/",
+     "https://www.agencialupa.org/jornalismo/2026/12/17/video-de-lula-aplaudido-por-representantes-internacionais-e-de-evento-do-g20-em-2024/"
+    ],
+    "citacao": {
+     "veiculo": "Aos Fatos",
+     "quando": "18/12 17h13",
+     "link": "https://www.aosfatos.org/noticias/video-lula-aplaudido-g20-2026-2024/",
+     "idioma": "pt",
+     "trecho": "Não é recente nem foi gravado durante a Cúpula de Líderes do G20 de 2026 um vídeo que mostra o presidente Lula (PT) sendo aplaudido de pé por líderes internacionais ao…"
+    }
+   },
+   {
+    "titulo": "Primeira-dama Janja não foi excluída de foto oficial do G20",
+    "texto": "Publicações nas redes sociais espalharam a mentira de que a primeira-dama Janja da Silva teria sido excluída da foto oficial dos cônjuges de líderes durante o Grupo dos Vinte. De acordo com o site Aos Fatos, ela não apareceu no registro simplesmente porque não viajou para a conferência nos Estados Unidos, tendo permanecido no Brasil.",
+    "regiao": "brasil",
+    "fontes": [
+     "Aos Fatos"
+    ],
+    "links": [
+     "https://www.aosfatos.org/noticias/janja-excluida-foto-oficial-g20/"
+    ],
+    "citacao": {
+     "veiculo": "Aos Fatos",
+     "quando": "18/12 12h11",
+     "link": "https://www.aosfatos.org/noticias/janja-excluida-foto-oficial-g20/",
+     "idioma": "pt",
+     "trecho": "Não é verdade que a primeira-dama Janja da Silva tenha sido excluída da foto oficial dos cônjuges de líderes do G20, como afirmam postagens nas redes."
+    }
+   },
+   {
+    "titulo": "Imagens de festival na Índia são associadas falsamente ao funeral do cacique Raoni",
+    "texto": "Um vídeo que circula na rede social X com a legenda de que mostraria milhares de indígenas em uma cerimônia de despedida ao cacique Raoni Metuktire é falso. Conforme apuração da Agência Lupa, as imagens na verdade retratam um festival tradicional na Índia e não têm qualquer relação com o falecimento do líder do povo Kayapó Mebêngôkre.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Lupa"
+    ],
+    "links": [
+     "https://www.agencialupa.org/verificacao/2026/12/16/imagens-de-festival-na-india-sao-falsamente-associadas-ao-funeral-de-raoni/"
+    ],
+    "citacao": {
+     "veiculo": "Agência Lupa",
+     "quando": "16/12 17h25",
+     "link": "https://www.agencialupa.org/verificacao/2026/12/16/imagens-de-festival-na-india-sao-falsamente-associadas-ao-funeral-de-raoni/",
+     "idioma": "pt",
+     "trecho": "Circula no X um vídeo que, segundo a legenda, mostraria uma manifestação de milhares de indígenas em uma cerimônia de despedida ao cacique Raoni Metuktire, líder do povo…"
+    }
+   },
+   {
+    "titulo": "Investigação expõe redes sociais que lucram com falsas curas para o câncer",
+    "texto": "Uma investigação jornalística realizada pelos portais Maldita ponto es e Polígrafo revelou centenas de páginas e perfis no Facebook que exploram pessoas vulneráveis. Segundo os veículos europeus, essas contas prometem curas milagrosas para o câncer e outras doenças graves utilizando falsos tratamentos para gerar lucro comercial.",
+    "regiao": "europa",
+    "fontes": [
+     "Maldita.es"
+    ],
+    "links": [
+     "https://maldita.es/investigaciones/20261217/victims-facebook-profiles-doctors-cancer/"
+    ],
+    "citacao": {
+     "veiculo": "Maldita.es",
+     "quando": "17/12 08h52",
+     "link": "https://maldita.es/investigaciones/20261217/victims-facebook-profiles-doctors-cancer/",
+     "idioma": "es",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Vídeo de protesto na Holanda é descontextualizado na Alemanha",
+    "texto": "Um vídeo que mostra pessoas sirias comemorando com bandeiras e música em uma praça foi associado falsamente a protestos contra mercados de natal na Alemanha. De acordo com a plataforma Maldita ponto es, as imagens foram gravadas na cidade holandesa de Utreque para celebrar a queda de Bashar al-Assad e não têm relação com refugiados alemães.",
+    "regiao": "europa",
+    "fontes": [
+     "Maldita.es"
+    ],
+    "links": [
+     "https://maldita.es/malditobulo/20261216/mercados-navidenos-europa-desinformaciones/"
+    ],
+    "citacao": {
+     "veiculo": "Maldita.es",
+     "quando": "16/12 12h42",
+     "link": "https://maldita.es/malditobulo/20261216/mercados-navidenos-europa-desinformaciones/",
+     "idioma": "es",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Espanha enfrenta onda de desinformação pós-eleitoral com uso de inteligência artificial",
+    "texto": "A rede europeia Euronews Verify desmentiu uma série de publicações falsas espalhadas nas redes sociais após as recentes eleições na Espanha. Segundo a apuração, os conteúdos incluíam vídeos gerados por inteligência artificial, imagens fabricadas e postagens enganosas para manipular a percepção pública sobre o pleito.",
+    "regiao": "europa",
+    "fontes": [
+     "Euronews"
+    ],
+    "links": [
+     "https://www.euronews.com/2026/12/18/fact-check-whats-real-and-whats-fake-in-viral-claims-circulating-after-spains-election"
+    ],
+    "citacao": {
+     "veiculo": "Euronews",
+     "quando": "18/12 14h35",
+     "link": "https://www.euronews.com/2026/12/18/fact-check-whats-real-and-whats-fake-in-viral-claims-circulating-after-spains-election",
+     "idioma": "en",
+     "trecho": ""
+    }
+   }
+  ],
+  "roteiro": "Seguimos agora para a nossa seção de checagem de fatos, onde desvendamos o que é boato e o que é verdade nas redes sociais.\n\nComeçamos pelo Brasil, onde circulam publicações falsas alegando que o governo federal teria vendido a concessionária de gás natural canalizado da Bahia para a China. Segundo o projeto G1 Fato ou Fake, o negócio envolveu apenas uma parte minoritária com um grupo do Japão, sem alterar o controle estadual da empresa, o que desmente totalmente os boatos espalhados na internet.\n\nAinda sobre o cenário político brasileiro, não são verdadeiras as mensagens que afirmam que o presidente Luiz Inácio Lula da Silva decretou aulas obrigatórias de candomblé e umbanda nas escolas a partir do próximo ano. De acordo com o site Aos Fatos, a postagem não existe nas contas oficiais do mandatário e o Ministério da Educação desmentiu categoricamente o boato que circulava nas plataformas digitais.\n\nMudando de assunto mas ainda falando da presidência, um vídeo que mostra o presidente Luiz Inácio Lula da Silva sendo aplaudido de pé por líderes internacionais não foi gravado na Cúpula de Líderes do Grupo dos Vinte de dois mil e vinte e seis. Segundo a Agência Lupa e o site Aos Fatos, a gravação é na verdade de um evento preparatório realizado no Rio de Janeiro ainda em dois mil e vinte e quatro.\n\nOutro registro que gerou desinformação envolveu a primeira-dama Janja da Silva, alvo de publicações falsas que afirmavam sua exclusão da foto oficial dos cônjuges de líderes durante o Grupo dos Vinte. De acordo com o site Aos Fatos, ela não apareceu no registro simplesmente porque não viajou para a conferência nos Estados Unidos, tendo permanecido no Brasil o tempo todo.\n\nFechando os destaques nacionais da checagem, um vídeo que circula na rede social X com a legenda de que mostraria milhares de indígenas em uma cerimônia de despedida ao cacique Raoni Metuktire é falso. Conforme apuração da Agência Lupa, as imagens retratam na verdade um festival tradicional na Índia e não têm nenhuma relação com o falecimento do líder do povo Kayapó Mebêngôkre.\n\nCruzando o oceano e olhando para a Europa, uma investigação jornalística realizada pelos portais Maldita ponto es e Polígrafo revelou centenas de páginas e perfis no Facebook que exploram pessoas vulneráveis. Segundo os veículos, essas contas prometem curas milagrosas para o câncer e outras doenças graves utilizando falsos tratamentos médicos apenas para gerar lucro comercial com vítimas fragilizadas.\n\nAinda no continente europeu, um vídeo que mostra pessoas sirias comemorando com bandeiras e música em uma praça foi associado falsamente a protestos contra mercados de natal na Alemanha. De acordo com a plataforma Maldita ponto es, as imagens foram gravadas na cidade holandesa de Utreque para celebrar a queda de Bashar al-Assad e não têm relação com refugiados alemães ou mercados natalinos.\n\nPara encerrar, a rede europeia Euronews Verify desmentiu uma série de publicações falsas espalhadas nas redes sociais após as recentes eleições na Espanha. Segundo a apuração jornalística, os conteúdos falsos incluíam vídeos gerados por inteligência artificial, imagens fabricadas e postagens enganosas criadas especificamente para manipular a percepção pública sobre o resultado do pleito."
+ },
+ {
+  "id": "encerramento",
+  "titulo": "Resumo e agenda",
+  "cor": "#0B1F3A",
+  "cor2": "#3A4A63",
+  "itens": [
+   {
+    "titulo": "Encerramento e destaques do dia",
+    "texto": "Recapitulação dos principais fatos de 19 de dezembro de 2026, com foco nas discussões do orçamento federal, alerta epidemiológico de covid-19, segurança pública no Brasil, pressões geopolíticas de Donald Trump e o julgamento de Luigi Mangione nos Estados Unidos.",
+    "regiao": "global",
+    "fontes": [
+     "Agência Brasil",
+     "Fiocruz",
+     "Ministério do Meio Ambiente e Mudança do Clima",
+     "Ministério da Justiça e da Segurança Pública"
+    ],
+    "links": []
+   }
+  ],
+  "roteiro": "Chegamos ao final desta edição do Brasil e Mundo Hoje, e você confere agora os cinco assuntos mais importantes deste sábado.\n\nNo cenário nacional, o presidente Luiz Inácio Lula da Silva criticou duramente o orçamento para dois mil e vinte e sete aprovado pelo Congresso Nacional. O texto aprovado direciona quase sessenta e nove bilhões de reais para emendas parlamentares, gerando forte contrariedade no Palácio do Planalto.\n\nNa saúde pública, a Fundação Oswaldo Cruz acendeu um sinal de alerta com a alta dos casos de Síndrome Respiratória Aguda Grave causados pela covid-19 em várias regiões do país. A entidade reforça a importância dos cuidados preventivos enquanto outras infecções respiratórias permanecem em patamares estáveis.\n\nNa segurança pública, o país registrou avanços significativos ao longo deste ano. O Ministério da Justiça e da Segurança Pública divulgou uma redução de mais de dez por cento nos registros de homicídios dolosos entre janeiro e novembro de dois mil e vinte e seis.\n\nNo panorama internacional, o presidente norte-americano Donald Trump elevou as tensões ao ameaçar retirar contingentes militares da Coreia do Sul. O mandatário pressiona o governo de Seul a ampliar os investimentos em defesa e a renegociar termos comerciais para diminuir o déficit dos Estados Unidos.\n\nTambém nos Estados Unidos, a justiça condenou Luigi Mangione a trinta e cinco anos de prisão pelo assassinato do executivo de saúde Brian Thompson. O julgamento chamou a atenção mundial e reacendeu debates sobre o sistema privado de planos médicos no país norte-americano.\n\nFique atento aos acontecimentos que acompanharemos de perto nas próximas horas. No Nordeste, novas manchas de óleo devem atingir a faixa litorânea do sul da Paraíba a qualquer momento, segundo o Ministério do Meio Ambiente e Mudança do Clima. Na região Norte, o estado de Rondônia enfrenta uma forte onda de calor, com termômetros alcançando trinta e seis graus Celsius em doze cidades. Para os corretores de seguros, termina neste domingo o prazo final para cancelar a adesão ao modelo do Simples híbrido.\n\nTerminamos aqui a nossa transmissão. O boletim Brasil e Mundo Hoje volta amanhã com uma nova edição, disponível para você pontualmente a partir das seis horas da manhã. Tenha um excelente fim de semana e até a próxima."
+ }
+]
