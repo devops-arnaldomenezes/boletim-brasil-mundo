@@ -1,23 +1,23 @@
 {
- "fator_extensao": 1.21,
+ "fator_extensao": 1.23,
  "fontes": {
   "((o))eco": {
    "falhas_seguidas": 0,
    "itens_ultimo": 0,
-   "ultimo_ok": "2026-12-20"
+   "ultimo_ok": "2026-12-21"
   },
   "Agência Brasil": {
    "falhas_seguidas": 0,
    "itens_ultimo": 10,
-   "ultimo_ok": "2026-12-20"
+   "ultimo_ok": "2026-12-21"
   },
   "Agência Câmara": {
-   "falhas_seguidas": 0,
+   "falhas_seguidas": 1,
    "itens_ultimo": 0,
    "ultimo_ok": "2026-12-20"
   },
   "Agência Fiocruz": {
-   "falhas_seguidas": 0,
+   "falhas_seguidas": 1,
    "itens_ultimo": 7,
    "ultimo_ok": "2026-12-20"
   },
@@ -29,118 +29,118 @@
   },
   "Agência Lupa": {
    "falhas_seguidas": 0,
-   "itens_ultimo": 4,
-   "ultimo_ok": "2026-12-20"
+   "itens_ultimo": 0,
+   "ultimo_ok": "2026-12-21"
   },
   "Agência Senado": {
-   "falhas_seguidas": 0,
+   "falhas_seguidas": 1,
    "itens_ultimo": 0,
    "ultimo_ok": "2026-12-20"
   },
   "Al Jazeera": {
    "falhas_seguidas": 0,
    "itens_ultimo": 25,
-   "ultimo_ok": "2026-12-20"
+   "ultimo_ok": "2026-12-21"
   },
   "Aos Fatos": {
-   "falhas_seguidas": 1,
-   "itens_ultimo": 9,
-   "ultimo_ok": "2026-12-19"
+   "falhas_seguidas": 0,
+   "itens_ultimo": 3,
+   "ultimo_ok": "2026-12-21"
   },
   "Ars Technica": {
    "falhas_seguidas": 0,
-   "itens_ultimo": 2,
-   "ultimo_ok": "2026-12-20"
+   "itens_ultimo": 1,
+   "ultimo_ok": "2026-12-21"
   },
   "Artemis": {
    "falhas_seguidas": 0,
-   "itens_ultimo": 10,
-   "ultimo_ok": "2026-12-20"
+   "itens_ultimo": 7,
+   "ultimo_ok": "2026-12-21"
   },
   "BBC News Brasil": {
    "falhas_seguidas": 0,
    "itens_ultimo": 10,
-   "ultimo_ok": "2026-12-20"
+   "ultimo_ok": "2026-12-21"
   },
   "BBC World": {
    "falhas_seguidas": 0,
-   "itens_ultimo": 17,
-   "ultimo_ok": "2026-12-20"
+   "itens_ultimo": 15,
+   "ultimo_ok": "2026-12-21"
   },
   "BCE / ECB": {
    "falhas_seguidas": 0,
    "itens_ultimo": 0,
-   "ultimo_ok": "2026-12-20"
+   "ultimo_ok": "2026-12-21"
   },
   "Buenos Aires Times": {
    "falhas_seguidas": 0,
-   "itens_ultimo": 2,
-   "ultimo_ok": "2026-12-20"
+   "itens_ultimo": 6,
+   "ultimo_ok": "2026-12-21"
   },
   "CQCS": {
    "falhas_seguidas": 0,
    "itens_ultimo": 25,
-   "ultimo_ok": "2026-12-20"
+   "ultimo_ok": "2026-12-21"
   },
   "Canal Rural": {
    "falhas_seguidas": 0,
    "itens_ultimo": 10,
-   "ultimo_ok": "2026-12-20"
+   "ultimo_ok": "2026-12-21"
   },
   "Carbon Brief": {
    "falhas_seguidas": 0,
    "itens_ultimo": 0,
-   "ultimo_ok": "2026-12-20"
+   "ultimo_ok": "2026-12-21"
   },
   "Casa Branca": {
    "falhas_seguidas": 0,
-   "itens_ultimo": 1,
-   "ultimo_ok": "2026-12-20"
+   "itens_ultimo": 2,
+   "ultimo_ok": "2026-12-21"
   },
   "Channel NewsAsia": {
    "falhas_seguidas": 0,
    "itens_ultimo": 20,
-   "ultimo_ok": "2026-12-20"
+   "ultimo_ok": "2026-12-21"
   },
   "Climate Home News": {
-   "falhas_seguidas": 6,
+   "falhas_seguidas": 7,
    "itens_ultimo": 0,
    "ultimo_ok": "2026-12-14"
   },
   "Comissão Europeia": {
    "falhas_seguidas": 0,
    "itens_ultimo": 1,
-   "ultimo_ok": "2026-12-20"
+   "ultimo_ok": "2026-12-21"
   },
   "DW (EN)": {
    "falhas_seguidas": 0,
-   "itens_ultimo": 20,
-   "ultimo_ok": "2026-12-20"
+   "itens_ultimo": 14,
+   "ultimo_ok": "2026-12-21"
   },
   "DW Brasil": {
    "falhas_seguidas": 0,
-   "itens_ultimo": 10,
-   "ultimo_ok": "2026-12-20"
+   "itens_ultimo": 8,
+   "ultimo_ok": "2026-12-21"
   },
   "El País América": {
    "falhas_seguidas": 0,
-   "itens_ultimo": 22,
-   "ultimo_ok": "2026-12-20"
+   "itens_ultimo": 23,
+   "ultimo_ok": "2026-12-21"
   },
   "Estadão": {
    "falhas_seguidas": 0,
-   "itens_ultimo": 11,
-   "ultimo_ok": "2026-12-20"
+   "itens_ultimo": 10,
+   "ultimo_ok": "2026-12-21"
   },
   "Estadão Verifica": {
    "falhas_seguidas": 0,
-   "itens_ultimo": 5,
-   "ultimo_ok": "2026-12-20"
+   "itens_ultimo": 2,
+   "ultimo_ok": "2026-12-21"
   },
   "Euronews": {
    "falhas_seguidas": 0,
    "itens_ultimo": 25,
-   "ultimo_ok": "2026-12-20"
+   "ultimo_ok": "2026-12-21"
   },
   "FMI / IMF": {
    "falhas_seguidas": 14
@@ -148,206 +148,206 @@
   "Federal Reserve": {
    "falhas_seguidas": 0,
    "itens_ultimo": 0,
-   "ultimo_ok": "2026-12-20"
+   "ultimo_ok": "2026-12-21"
   },
   "Folha de S.Paulo": {
    "falhas_seguidas": 0,
    "itens_ultimo": 25,
-   "ultimo_ok": "2026-12-20"
+   "ultimo_ok": "2026-12-21"
   },
   "France 24": {
    "falhas_seguidas": 0,
    "itens_ultimo": 24,
-   "ultimo_ok": "2026-12-20"
+   "ultimo_ok": "2026-12-21"
   },
   "France 24 América Latina": {
    "falhas_seguidas": 0,
-   "itens_ultimo": 4,
-   "ultimo_ok": "2026-12-20"
+   "itens_ultimo": 5,
+   "ultimo_ok": "2026-12-21"
   },
   "G1": {
    "falhas_seguidas": 0,
    "itens_ultimo": 25,
-   "ultimo_ok": "2026-12-20"
+   "ultimo_ok": "2026-12-21"
   },
   "G1 Fato ou Fake": {
    "falhas_seguidas": 0,
-   "itens_ultimo": 3,
-   "ultimo_ok": "2026-12-20"
+   "itens_ultimo": 1,
+   "ultimo_ok": "2026-12-21"
   },
   "Globo Rural": {
    "falhas_seguidas": 0,
-   "itens_ultimo": 11,
-   "ultimo_ok": "2026-12-20"
+   "itens_ultimo": 9,
+   "ultimo_ok": "2026-12-21"
   },
   "InfoMoney": {
    "falhas_seguidas": 0,
    "itens_ultimo": 10,
-   "ultimo_ok": "2026-12-20"
+   "ultimo_ok": "2026-12-21"
   },
   "InfoMoney Seguros": {
    "falhas_seguidas": 0,
-   "itens_ultimo": 5,
-   "ultimo_ok": "2026-12-20"
+   "itens_ultimo": 3,
+   "ultimo_ok": "2026-12-21"
   },
   "Inside Climate News": {
    "falhas_seguidas": 0,
-   "itens_ultimo": 1,
-   "ultimo_ok": "2026-12-20"
+   "itens_ultimo": 2,
+   "ultimo_ok": "2026-12-21"
   },
   "Insurance Journal": {
    "falhas_seguidas": 0,
    "itens_ultimo": 25,
-   "ultimo_ok": "2026-12-20"
+   "ultimo_ok": "2026-12-21"
   },
   "Korea Herald": {
    "falhas_seguidas": 0,
    "itens_ultimo": 25,
-   "ultimo_ok": "2026-12-20"
+   "ultimo_ok": "2026-12-21"
   },
   "MIT Technology Review": {
    "falhas_seguidas": 0,
    "itens_ultimo": 0,
-   "ultimo_ok": "2026-12-20"
+   "ultimo_ok": "2026-12-21"
   },
   "Maldita.es": {
    "falhas_seguidas": 0,
-   "itens_ultimo": 19,
-   "ultimo_ok": "2026-12-20"
+   "itens_ultimo": 11,
+   "ultimo_ok": "2026-12-21"
   },
   "Mongabay Brasil": {
    "falhas_seguidas": 0,
    "itens_ultimo": 0,
-   "ultimo_ok": "2026-12-20"
+   "ultimo_ok": "2026-12-21"
   },
   "NPR News": {
    "falhas_seguidas": 0,
-   "itens_ultimo": 7,
-   "ultimo_ok": "2026-12-20"
+   "itens_ultimo": 9,
+   "ultimo_ok": "2026-12-21"
   },
   "Nature News": {
    "falhas_seguidas": 0,
    "itens_ultimo": 0,
-   "ultimo_ok": "2026-12-20"
+   "ultimo_ok": "2026-12-21"
   },
   "New York Times": {
    "falhas_seguidas": 0,
-   "itens_ultimo": 12,
-   "ultimo_ok": "2026-12-20"
+   "itens_ultimo": 15,
+   "ultimo_ok": "2026-12-21"
   },
   "Newtral": {
    "falhas_seguidas": 0,
    "itens_ultimo": 10,
-   "ultimo_ok": "2026-12-20"
+   "ultimo_ok": "2026-12-21"
   },
   "OMS / WHO": {
    "falhas_seguidas": 0,
    "itens_ultimo": 0,
-   "ultimo_ok": "2026-12-20"
+   "ultimo_ok": "2026-12-21"
   },
   "ONU News (PT)": {
    "falhas_seguidas": 0,
    "itens_ultimo": 0,
-   "ultimo_ok": "2026-12-20"
+   "ultimo_ok": "2026-12-21"
   },
   "ONU News Clima": {
    "falhas_seguidas": 0,
    "itens_ultimo": 0,
-   "ultimo_ok": "2026-12-20"
+   "ultimo_ok": "2026-12-21"
   },
   "ONU News Cultura e Educação": {
    "falhas_seguidas": 0,
    "itens_ultimo": 0,
-   "ultimo_ok": "2026-12-20"
+   "ultimo_ok": "2026-12-21"
   },
   "PBS NewsHour": {
    "falhas_seguidas": 0,
-   "itens_ultimo": 11,
-   "ultimo_ok": "2026-12-20"
+   "itens_ultimo": 16,
+   "ultimo_ok": "2026-12-21"
   },
   "Politico Europe": {
    "falhas_seguidas": 0,
-   "itens_ultimo": 1,
-   "ultimo_ok": "2026-12-20"
+   "itens_ultimo": 8,
+   "ultimo_ok": "2026-12-21"
   },
   "RTP Notícias": {
    "falhas_seguidas": 0,
    "itens_ultimo": 25,
-   "ultimo_ok": "2026-12-20"
+   "ultimo_ok": "2026-12-21"
   },
   "Reinsurance News": {
    "falhas_seguidas": 0,
    "itens_ultimo": 10,
-   "ultimo_ok": "2026-12-20"
+   "ultimo_ok": "2026-12-21"
   },
   "Revista Apólice": {
-   "falhas_seguidas": 0,
+   "falhas_seguidas": 1,
    "itens_ultimo": 10,
    "ultimo_ok": "2026-12-20"
   },
   "Revista Cobertura": {
    "falhas_seguidas": 0,
    "itens_ultimo": 10,
-   "ultimo_ok": "2026-12-20"
+   "ultimo_ok": "2026-12-21"
   },
   "Revista Pesquisa FAPESP": {
    "falhas_seguidas": 0,
    "itens_ultimo": 0,
-   "ultimo_ok": "2026-12-20"
+   "ultimo_ok": "2026-12-21"
   },
   "STAT News": {
    "falhas_seguidas": 0,
-   "itens_ultimo": 20,
-   "ultimo_ok": "2026-12-20"
+   "itens_ultimo": 16,
+   "ultimo_ok": "2026-12-21"
   },
   "STF Notícias": {
    "falhas_seguidas": 14
   },
   "Sonho Seguro": {
    "falhas_seguidas": 0,
-   "itens_ultimo": 11,
-   "ultimo_ok": "2026-12-20"
+   "itens_ultimo": 4,
+   "ultimo_ok": "2026-12-21"
   },
   "South China Morning Post": {
    "falhas_seguidas": 0,
    "itens_ultimo": 25,
-   "ultimo_ok": "2026-12-20"
+   "ultimo_ok": "2026-12-21"
   },
   "TechCrunch AI": {
    "falhas_seguidas": 0,
-   "itens_ultimo": 2,
-   "ultimo_ok": "2026-12-20"
+   "itens_ultimo": 5,
+   "ultimo_ok": "2026-12-21"
   },
   "Tecnoblog": {
    "falhas_seguidas": 0,
    "itens_ultimo": 0,
-   "ultimo_ok": "2026-12-20"
+   "ultimo_ok": "2026-12-21"
   },
   "The Guardian World": {
    "falhas_seguidas": 0,
    "itens_ultimo": 14,
-   "ultimo_ok": "2026-12-20"
+   "ultimo_ok": "2026-12-21"
   },
   "The Hindu": {
    "falhas_seguidas": 0,
    "itens_ultimo": 25,
-   "ultimo_ok": "2026-12-20"
+   "ultimo_ok": "2026-12-21"
   },
   "The Japan Times": {
    "falhas_seguidas": 0,
    "itens_ultimo": 25,
-   "ultimo_ok": "2026-12-20"
+   "ultimo_ok": "2026-12-21"
   },
   "The Verge": {
    "falhas_seguidas": 0,
-   "itens_ultimo": 6,
-   "ultimo_ok": "2026-12-20"
+   "itens_ultimo": 5,
+   "ultimo_ok": "2026-12-21"
   },
   "UN News": {
    "falhas_seguidas": 0,
    "itens_ultimo": 1,
-   "ultimo_ok": "2026-12-20"
+   "ultimo_ok": "2026-12-21"
   }
  },
- "ppm_medido": 146.7
+ "ppm_medido": 146.3
 }
