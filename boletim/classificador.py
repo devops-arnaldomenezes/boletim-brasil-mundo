@@ -17,7 +17,10 @@ PALAVRAS = {
               "queimada", "wildfire", "incendio florestal", " emissoes", " emissions", "carbono", " carbon ", "cop31",
               "cop30", "meio ambiente", "environment", "amazonia", "amazon rainforest", "biodiversidade",
               "biodiversity", " seca ", "drought", "enchente", "flood", "onda de calor", "heatwave", "el nino",
-              "energia renovavel", "renewable", "ibama", "inpe", "icmbio", "unfccc", "ipcc"],
+              "energia renovavel", "renewable", "ibama", "inpe", "icmbio", "unfccc", "ipcc",
+              # tempo severo (sem palavra-chave, "Rio tem previsão de mais pancadas de chuvas" caía em Política)
+              "chuvas", "pancadas de chuva", " temporal ", "temporais", "alagamento", "deslizamento", "defesa civil", "furacao",
+              "hurricane", "tufao", "typhoon", "ciclone", "cyclone"],
     "checagem": [" e falso", " e fake", " e  fake", "checagem", "fact check", "fact-check", "desinformacao",
                  "disinformation", "boato", "enganoso", "misleading", "nao e verdade", "golpe circula"],
     "ia": ["inteligencia artificial", " ia ", "artificial intelligence", " ai ", "openai", "anthropic", "claude",
@@ -44,7 +47,10 @@ PALAVRAS = {
     "cultura": ["cultura", "culture", "cinema", "film", "filme", "musica", "music", "festival", "livro", "book",
                 "arte", "art ", "museu", "museum", "teatro", "theatre", "theater", "oscar", "premio", "award",
                 "patrimonio", "heritage", "unesco", "literatura", "literature", "exposicao", "exhibition",
-                "show", "serie", "series", "netflix", "carnaval", "futebol", "football", "olimpiada", "esporte"],
+                "show", "serie", "series", "netflix", "carnaval", "futebol", "football", "olimpiada", "esporte",
+                # esporte (sem palavra-chave, "Braathen é campeão no slalom gigante" caía em Política)
+                "campeao", "campea", "campeonato", "torneio", "tournament", "atleta", "athlete", "medalha",
+                "copa do mundo", "world cup", "formula 1", "slalom", "tenis "],
 }
 
 PESO_TIPO = {"oficial": 1.5, "multilateral": 1.5, "ciencia": 1.2, "imprensa": 1.0}

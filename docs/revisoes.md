@@ -113,3 +113,19 @@ Edição: 72 itens de notícia, 40,2 min, Gemini (1 falha de IA), publicada às 
 Mudanças: nenhuma (sem falha grave de precisão; Brasil dentro da meta).
 
 A acompanhar: Checagem só espanhola às segundas (3ª semana seguida) e Saúde completada com itens fora do tema.
+
+## 2026-12-21 (segunda)
+Edição: 93 itens de notícia, 39,0 min, Gemini (0 falhas de IA), publicada às 06:00 com MP3 e MP4.
+
+| Checagem | Nota | Observação |
+|---|---|---|
+| Precisão (8 itens sorteados) | 8 | Fiéis à fonte: Coreia do Sul e tropas dos EUA (CNA), OpenAI suspende modelo EIM1 (DW/Euronews), Orgulho LGBTI+ na Hungria (Newtral), Po Pin Chau (SCMP), controle de exportação de chips (Euronews/TechCrunch), compras de Natal (Agência Brasil). CQCS (roubo de cargas): as duas últimas frases são comentário da IA, não estão na fonte. Anthropic no FT (InfoMoney): "papel de liderança na definição dos rumos éticos" é acréscimo da IA. Euronews chamada de "agência". |
+| Equilíbrio | 7 | Brasil 34% (32 de 93); Europa 23%, EUA 20%, Ásia 13%, América Latina 9%, global 1%. Política recebeu esqui (Braathen) e chuva no Rio, notícias sem palavra-chave que caíam em Política por padrão. Saúde com lesão de jogador e julgamento de Maradona. Checagem 9 de 9 da Espanha (4ª segunda seguida). |
+| Fontes oficiais/multilaterais | 4 | 17 de 93 itens (18%), melhor marca desde novembro, ainda abaixo de 25%. |
+| Locução | 9 | Sem URLs nem markdown; números por extenso. |
+| Resumo escrito | 8 | Conclusão primeiro, 2 a 4 frases por item. |
+
+Mudanças: palavras de esporte (Cultura) e de tempo severo (Clima) no classificador, para tirar essas notícias de
+Política; Climate Home News (403 desde 27/11, pausada) trocada por InfoAmazonia.
+
+A acompanhar: Checagem só espanhola às segundas; frases de comentário da IA no fim dos itens (CQCS, Anthropic).

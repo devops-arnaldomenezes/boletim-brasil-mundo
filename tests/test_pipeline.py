@@ -227,6 +227,9 @@ def test_classificador_novas_secoes():
     assert "checagem" in cats("É falso que vacina altere o DNA, mostra checagem")
     assert "clima" not in cats("Google amplia demissões para investir em IA")
     assert "checagem" not in cats("Trump ataca a imprensa e fala em the fake news")
+    # notícias sem palavra-chave caem em Política por padrão: esporte e tempo severo têm seção própria
+    assert cats("Lucas Pinheiro Braathen é campeão no slalom gigante em Alta Badia") == ["cultura"]
+    assert cats("Após estragos de sábado, Rio tem previsão de mais pancadas de chuvas") == ["clima"]
 
 
 def test_janela_por_fonte_e_links_publicados(tmp_path, monkeypatch):

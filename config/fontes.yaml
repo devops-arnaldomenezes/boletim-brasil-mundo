@@ -44,7 +44,8 @@ fontes:
   - {nome: "Canal Rural", url: "https://www.canalrural.com.br/feed/", regiao: brasil, idioma: pt, tipo: imprensa, categorias: [economia]}
   - {nome: "Globo Rural", url: "https://globorural.globo.com/rss/globorural/", regiao: brasil, idioma: pt, tipo: imprensa, categorias: [economia]}
   - {nome: "ONU News Clima", url: "https://news.un.org/feed/subscribe/en/news/topic/climate-change/feed/rss.xml", regiao: global, idioma: en, tipo: multilateral, categorias: [clima]}
-  - {nome: "Climate Home News", url: "https://www.climatechangenews.com/feed/", regiao: global, idioma: en, tipo: imprensa, categorias: [clima]}
+  # Climate Home News (403 desde 27/11/2026, pausada em 21/12) trocada por InfoAmazonia (jornalismo independente, PT).
+  - {nome: "InfoAmazonia", url: "https://infoamazonia.org/feed/", regiao: brasil, idioma: pt, tipo: imprensa, categorias: [clima]}
   - {nome: "Carbon Brief", url: "https://www.carbonbrief.org/feed/", regiao: europa, idioma: en, tipo: imprensa, categorias: [clima]}
   - {nome: "Inside Climate News", url: "https://insideclimatenews.org/feed/", regiao: eua, idioma: en, tipo: imprensa, categorias: [clima]}
 
