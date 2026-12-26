@@ -78,8 +78,9 @@ fontes:
 
   # ---------------- EUROPA ----------------
   - {nome: "Comissão Europeia", url: "https://ec.europa.eu/commission/presscorner/api/rss?language=en", regiao: europa, idioma: en, tipo: oficial}
-  # Parlamento Europeu (europarl.europa.eu/rss) bloqueia robôs (403/202) desde out/2026; substituído por Politico Europe.
-  - {nome: "Politico Europe", url: "https://www.politico.eu/feed/", regiao: europa, idioma: en, tipo: imprensa, categorias: [politica]}
+  # Parlamento Europeu (europarl.europa.eu/rss) bloqueia robôs (403/202) desde out/2026; Politico Europe também (403 desde 24/12/2026).
+  - {nome: "Conselho da UE", url: "https://www.consilium.europa.eu/en/rss/pressreleases.ashx", regiao: europa, idioma: en, tipo: oficial, categorias: [politica]}
+  - {nome: "Euractiv", url: "https://www.euractiv.com/feed/", regiao: europa, idioma: en, tipo: imprensa, categorias: [politica]}
   - {nome: "BCE / ECB", url: "https://www.ecb.europa.eu/rss/press.html", regiao: europa, idioma: en, tipo: oficial, categorias: [economia]}
   - {nome: "BBC World", url: "https://feeds.bbci.co.uk/news/world/rss.xml", regiao: europa, idioma: en, tipo: imprensa}
   - {nome: "DW (EN)", url: "https://rss.dw.com/xml/rss-en-all", regiao: europa, idioma: en, tipo: imprensa}
