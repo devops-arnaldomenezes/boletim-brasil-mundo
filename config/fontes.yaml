@@ -74,7 +74,8 @@ fontes:
   - {nome: "FMI / IMF", url: "https://www.imf.org/en/News/RSS?language=eng", regiao: global, idioma: en, tipo: multilateral, categorias: [economia]}
   # UNESCO (unesco.org/en/rss.xml) responde 503 desde out/2026; substituída pelo canal de cultura e educação da ONU News.
   - {nome: "ONU News Cultura e Educação", url: "https://news.un.org/feed/subscribe/en/news/topic/culture-and-education/feed/rss.xml", regiao: global, idioma: en, tipo: multilateral, categorias: [cultura]}
-  - {nome: "Nature News", url: "https://www.nature.com/nature.rss", regiao: global, idioma: en, tipo: ciencia, categorias: [saude, tecnologia]}
+  # Nature (nature.com/nature.rss, feeds.nature.com, news.rss) responde 503 desde 26/12/2026; substituída pela Science (AAAS).
+  - {nome: "Science News", url: "https://www.science.org/rss/news_current.xml", regiao: global, idioma: en, tipo: ciencia, categorias: [saude, tecnologia]}
 
   # ---------------- EUROPA ----------------
   - {nome: "Comissão Europeia", url: "https://ec.europa.eu/commission/presscorner/api/rss?language=en", regiao: europa, idioma: en, tipo: oficial}

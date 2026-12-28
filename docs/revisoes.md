@@ -129,3 +129,20 @@ Mudanças: palavras de esporte (Cultura) e de tempo severo (Clima) no classifica
 Política; Climate Home News (403 desde 27/11, pausada) trocada por InfoAmazonia.
 
 A acompanhar: Checagem só espanhola às segundas; frases de comentário da IA no fim dos itens (CQCS, Anthropic).
+
+## 2026-12-28 (segunda)
+Edição: 71 itens de notícia, 38,2 min, Gemini (0 falhas de IA), publicada às 06:00 com MP3 e MP4.
+
+| Checagem | Nota | Observação |
+|---|---|---|
+| Precisão (8 itens sorteados) | 8 | Fiéis à fonte: Charter x Lakers e glifosato (Insurance Journal), onda de calor na Bolívia (BBC), vídeo de sirenes em Havana (Newtral), show punk em Kuala Lumpur (SCMP), ciência indígena (Agência Brasil), mercados em 2027 (Euronews). Pasta de dente (El País): "casos específicos de salivação humana" é paráfrase vaga da fonte (uma mulher que protegia das cáries com os beijos). SCMP: "mais de uma tonelada" correto (1,2 t). |
+| Equilíbrio | 5 | Brasil só 23% (16 de 71), abaixo da meta pela 3ª edição desde o Natal (25/12: 26%, 27/12: 17%); EUA 24%, Europa 25%, Ásia 18%, América Latina 8%. Seguros recebeu itens sem relação com seguros vindos do Insurance Journal (glifosato, Lakers). Checagem 8 de 8 da Espanha (5ª segunda seguida). |
+| Fontes oficiais/multilaterais | 3 | 12 de 71 itens (17%). |
+| Locução | 9 | Sem URLs nem markdown; números por extenso. |
+| Resumo escrito | 8 | Conclusão primeiro, 2 a 4 frases por item. |
+
+Mudanças: a intercalação regional em `classificador.agrupar` passa a pôr o Brasil duas vezes por rodada
+(`ORDEM_RODADA`); simulado nas edições de 21 a 28/12, o material enviado à IA sobe de 20–26% para 27–39% de Brasil.
+Nature News (503 em todas as URLs desde 26/12) trocada pela Science News (AAAS).
+
+A acompanhar: Brasil na edição de 29/12; itens fora do tema em Seguros vindos do Insurance Journal.

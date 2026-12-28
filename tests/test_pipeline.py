@@ -272,3 +272,12 @@ def test_normalizar_remove_caracteres_chineses_da_ia():
                      "roteiro": "Huang fala de 芯片 hoje."})
     assert c["itens"][0]["texto"] == "possíveis acessos de da China."
     assert c["roteiro"] == "Huang fala de hoje."
+
+
+def test_intercalacao_da_peso_dobrado_ao_brasil():
+    # 28/12/2026: com pouco noticiário brasileiro no feriado, a rodada simples deixava o Brasil em 23% (meta 30%).
+    ns = [coletor.Noticia(titulo=f"Inflação e juros {r} {i}", resumo="economia", link=f"{r}{i}", fonte=r, regiao=r,
+                          idioma="pt", tipo="imprensa", publicado="", id=f"{r}{i}")
+          for r in ("brasil", "europa", "eua", "asia", "latam", "global") for i in range(10)]
+    grupos = classificador.agrupar(ns, ["economia"], 14)
+    assert sum(n.regiao == "brasil" for n in grupos["economia"]) == 4

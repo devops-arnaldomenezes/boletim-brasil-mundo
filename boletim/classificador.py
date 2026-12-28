@@ -55,6 +55,8 @@ PALAVRAS = {
 
 PESO_TIPO = {"oficial": 1.5, "multilateral": 1.5, "ciencia": 1.2, "imprensa": 1.0}
 PESO_REGIAO = {"brasil": 1.4, "latam": 1.15, "europa": 1.1, "eua": 1.1, "asia": 1.1, "global": 1.2}
+# Brasil entra duas vezes em cada rodada da intercalação: ênfase do boletim (meta ≥ 30% dos itens).
+ORDEM_RODADA = ["brasil", "global", "latam", "brasil", "europa", "eua", "asia"]
 
 
 def classificar(n: Noticia) -> Noticia:
@@ -93,7 +95,7 @@ def agrupar(noticias: list[Noticia], secoes: list[str], max_por_secao: int) -> d
             por_regiao.setdefault(n.regiao, []).append(n)
         escolhidos = []
         while len(escolhidos) < max_por_secao and any(por_regiao.values()):
-            for r in ["brasil", "global", "latam", "europa", "eua", "asia"]:
+            for r in ORDEM_RODADA:
                 if por_regiao.get(r) and len(escolhidos) < max_por_secao:
                     escolhidos.append(por_regiao[r].pop(0))
         grupos[s] = escolhidos
