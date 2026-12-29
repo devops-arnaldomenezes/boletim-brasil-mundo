@@ -1,0 +1,1550 @@
+[
+ {
+  "id": "destaques",
+  "titulo": "Manchetes do dia",
+  "cor": "#0B1F3A",
+  "cor2": "#1F4E8C",
+  "itens": [
+   {
+    "titulo": "Lula pede intervenção da ONU após ataques dos EUA a Cuba",
+    "texto": "O presidente Luiz Inácio Lula da Silva enviou uma carta ao Conselho de Segurança da Organização das Nações Unidas cobrando ações pela paz após os ataques aéreos realizados pelos Estados Unidos contra Cuba.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Brasil",
+     "Agência Senado"
+    ],
+    "links": [
+     "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-pede-reuniao-do-conselho-de-seguranca-da-onu-para-tratar-de-cuba",
+     "https://www12.senado.leg.br/noticias/materias/2026/12/28/senadores-pregam-dialogo-apos-ataque-dos-eua-a-cuba"
+    ],
+    "citacao": {
+     "veiculo": "Agência Brasil",
+     "quando": "28/12 21h23",
+     "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-pede-reuniao-do-conselho-de-seguranca-da-onu-para-tratar-de-cuba",
+     "idioma": "pt",
+     "trecho": "O presidente Luiz Inácio Lula da Silva fez um apelo aos membros do Conselho de Segurança das Nações Unidas (ONU) para que intervenham na busca pela paz e pelo…"
+    }
+   },
+   {
+    "titulo": "Crédito extraordinário de três bilhões para precatórios do Fundef",
+    "texto": "O governo federal publicou uma medida provisória abrindo mais de três bilhões de reais para antecipar a última parcela dos precatórios do antigo Fundo de Manutenção e Desenvolvimento do Ensino Fundamental e de Valorização do Magistério.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Senado"
+    ],
+    "links": [
+     "https://www12.senado.leg.br/noticias/materias/2026/12/28/medida-provisoria-abre-credito-de-r-3-bilhoes-para-precatorios-do-fundef"
+    ],
+    "citacao": {
+     "veiculo": "Agência Senado",
+     "quando": "28/12 09h55",
+     "link": "https://www12.senado.leg.br/noticias/materias/2026/12/28/medida-provisoria-abre-credito-de-r-3-bilhoes-para-precatorios-do-fundef",
+     "idioma": "pt",
+     "trecho": "Foi publicada no Diário Oficial da União (DOU) a Medida Provisória 1.409/2026, que abre crédito extraordinário de R$ 3.02 bilhões para antecipação da última parcela dos…"
+    }
+   },
+   {
+    "titulo": "Ministério da Saúde da Faixa de Gaza relata setenta e cinco mil mortes",
+    "texto": "As autoridades de saúde da Faixa de Gaza informaram que o total de mortes decorrentes do conflito com Israel chegou a setenta e cinco mil, com milhares de pessoas ainda desaparecidas sob os escombros.",
+    "regiao": "europa",
+    "fontes": [
+     "France 24",
+     "PBS NewsHour"
+    ],
+    "links": [
+     "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says",
+     "https://www.pbs.org/newshour/world/palestinian-death-toll-from-israel-hamas-war-has-reached-75000-gazas-health-ministry-says"
+    ],
+    "citacao": {
+     "veiculo": "France 24",
+     "quando": "28/12 21h47",
+     "link": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says",
+     "idioma": "en",
+     "trecho": ""
+    }
+   }
+  ],
+  "roteiro": "Bom dia! Hoje é terça-feira, vinte e nove de dezembro de dois mil e vinte e seis. Seja bem-vindo ao Brasil e Mundo Hoje, o seu boletim diário de notícias.\n\nComeçamos destacando a movimentação diplomática internacional. O presidente Luiz Inácio Lula da Silva pediu uma reunião urgente do Conselho de Segurança da Organização das Nações Unidas, a ONU, para tratar dos recentes ataques aéreos dos Estados Unidos contra Cuba, segundo a Agência Brasil. O embaixador cubano no país também cobrou uma reação da comunidade internacional para deter a escalada de conflitos.\n\nNa política interna, o governo federal publicou uma medida provisória que libera mais de três bilhões de reais para o pagamento de precatórios do antigo Fundo de Manutenção e Desenvolvimento do Ensino Fundamental e de Valorização do Magistério, conhecido como Fundef, de acordo com a Agência Senado. O recurso garante a antecipação da última parcela de dívidas reconhecidas pela Justiça.\n\nAinda no cenário legislativo brasileiro, o presidente Luiz Inácio Lula da Silva vetou integralmente o projeto de lei que incluía a equoterapia entre as práticas terapêuticas oferecidas pelo Sistema Único de Saúde, o SUS, conforme informou a Agência Senado.\n\nNo noticiário internacional, o Ministério da Saúde da Faixa de Gaza atualizou os dados do conflito e informou que o número de mortes chegou a setenta e cinco mil, mais de um ano após o início de um cessar-fogo mediado pelos Estados Unidos, segundo o canal France 24. Milhares de pessoas seguem desaparecidas sob os escombros.\n\nNa Europa, milhares de manifestantes foram às ruas em capitais europeias para protestar contra os bombardeios recentes em Havana, entoando palavras de ordem contra a intervenção norte-americana na ilha caribenha, de acordo com a imprensa internacional.\n\nPor fim, na editoria de economia e comportamento, um levantamento da Allianz Partners divulgado pela Revista Apólice mostra que nove em cada dez viajantes brasileiros consideram as férias de verão indispensáveis, demonstrando alta determinação para viajar apesar dos desafios econômicos.\n\nContinue com a nossa programação. Logo mais voltamos com outros detalhes das notícias que movimentam o Brasil e o mundo."
+ },
+ {
+  "id": "numeros",
+  "titulo": "Números e agenda do dia",
+  "cor": "#0B1F3A",
+  "cor2": "#7A5A12",
+  "itens": [
+   {
+    "titulo": "Dólar comercial: R$ 5,6691",
+    "texto": "Dólar comercial a R$ 5,6691 na cotação de venda de 28/12, queda de 0,15% sobre o dia anterior.",
+    "regiao": "brasil",
+    "fontes": [
+     "Banco Central"
+    ],
+    "links": [
+     "https://www3.bcb.gov.br/sgspub/localizarseries/localizarSeries.do?method=prepararTelaLocalizarSeries"
+    ],
+    "imagem": "_midia/_trabalho/grafico_dolar.png"
+   },
+   {
+    "titulo": "Euro: R$ 6,0529",
+    "texto": "Euro a R$ 6,0529 na cotação de venda de 28/12, queda de 0,39% sobre o dia anterior.",
+    "regiao": "brasil",
+    "fontes": [
+     "Banco Central"
+    ],
+    "links": [
+     "https://www3.bcb.gov.br/sgspub/localizarseries/localizarSeries.do?method=prepararTelaLocalizarSeries"
+    ],
+    "imagem": "_midia/_trabalho/grafico_euro.png"
+   },
+   {
+    "titulo": "Meta da Selic: 13,75%",
+    "texto": "Meta da Selic em 13,75% (dado de 29/12).",
+    "regiao": "brasil",
+    "fontes": [
+     "Banco Central"
+    ],
+    "links": [
+     "https://www3.bcb.gov.br/sgspub/localizarseries/localizarSeries.do?method=prepararTelaLocalizarSeries"
+    ]
+   },
+   {
+    "titulo": "Inflação (IPCA) em 12 meses: 4,82%",
+    "texto": "Inflação (IPCA) em 12 meses em 4,82% (referente a 11/2026).",
+    "regiao": "brasil",
+    "fontes": [
+     "IBGE, via Banco Central"
+    ],
+    "links": [
+     "https://www3.bcb.gov.br/sgspub/localizarseries/localizarSeries.do?method=prepararTelaLocalizarSeries"
+    ]
+   }
+  ],
+  "roteiro": "Agora, os números do dia. O dólar comercial fechou a 5,67 reais, queda de 0,15% sobre o dia anterior, segundo o Banco Central. O euro fechou a 6,05 reais, queda de 0,39% sobre o dia anterior, segundo o Banco Central. A meta da taxa Selic está em 13,75 por cento ao ano, segundo o Banco Central. A inflação oficial, medida pelo IPCA, acumula 4,82 por cento em doze meses, segundo o IBGE."
+ },
+ {
+  "id": "politica",
+  "titulo": "Política",
+  "cor": "#4A1D2B",
+  "cor2": "#A23B4F",
+  "itens": [
+   {
+    "titulo": "Lula pede reunião da ONU após ataques dos Estados Unidos a Cuba",
+    "texto": "O presidente Luiz Inácio Lula da Silva pediu uma reunião do Conselho de Segurança da Organização das Nações Unidas após os ataques militares conduzidos pelos Estados Unidos contra Cuba. Segundo a Agência Brasil, Lula afirmou em carta que as ações afrontam a preservação da América Latina e pediu o fim do conflito.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Brasil"
+    ],
+    "links": [
+     "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-pede-reuniao-do-conselho-de-seguranca-da-onu-para-tratar-de-cuba"
+    ],
+    "citacao": {
+     "veiculo": "Agência Brasil",
+     "quando": "28/12 21h23",
+     "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-pede-reuniao-do-conselho-de-seguranca-da-onu-para-tratar-de-cuba",
+     "idioma": "pt",
+     "trecho": "O presidente Luiz Inácio Lula da Silva fez um apelo aos membros do Conselho de Segurança das Nações Unidas (ONU) para que intervenham na busca pela paz e pelo…"
+    }
+   },
+   {
+    "titulo": "Líder da ONU condena ataques dos Estados Unidos a Cuba",
+    "texto": "O secretário-geral da Organização das Nações Unidas, António Guterres, condenou a ação militar realizada pelos Estados Unidos em território cubano. De acordo com a ONU News, o dirigente afirmou que a ofensiva viola o direito internacional e pediu que os dois governos evitem uma nova escalada por meio do diálogo.",
+    "regiao": "global",
+    "fontes": [
+     "ONU News (PT)"
+    ],
+    "links": [
+     "https://news.un.org/feed/view/pt/story/2026/12/1855260"
+    ],
+    "citacao": {
+     "veiculo": "ONU News (PT)",
+     "quando": "28/12 09h00",
+     "link": "https://news.un.org/feed/view/pt/story/2026/12/1855260",
+     "idioma": "pt",
+     "trecho": "António Guterres afirmou que ação militar dos Estados Unidos viola o direito internacional; ele pediu que as duas nações evitem qualquer escalada e busquem o caminho do…"
+    }
+   },
+   {
+    "titulo": "Embaixador cubano pede intervenção da comunidade internacional",
+    "texto": "O embaixador de Cuba no Brasil, Víctor Manuel Cairo Palomo, apelou para que a Organização das Nações Unidas e países influentes atuem para deter os ataques dos Estados Unidos. Conforme a Agência Brasil, o diplomata destacou o papel dos blocos internacionais para barrar a investida militar contra a ilha.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Brasil"
+    ],
+    "links": [
+     "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/embaixador-apela-para-paises-deterem-guerra-de-trump-contra-cuba"
+    ],
+    "citacao": {
+     "veiculo": "Agência Brasil",
+     "quando": "28/12 20h15",
+     "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/embaixador-apela-para-paises-deterem-guerra-de-trump-contra-cuba",
+     "idioma": "pt",
+     "trecho": "O embaixador de Cuba no Brasil, Víctor Manuel Cairo Palomo, apelou, nesta segunda-feira (28), para que a Organização das Nações Unidas (ONU) e os países mais influentes…"
+    }
+   },
+   {
+    "titulo": "Governo dos Estados Unidos confirma ataques de precisão em Havana",
+    "texto": "O presidente dos Estados Unidos, Donald Trump, confirmou a realização de um ataque de precisão contra instalações militares e um estaleiro naval em Havana. Segundo a agência France 24 América Latina, a Casa Blanca justificou a medida alegando um suposto programa cubano de drones e misiles, enquanto o governo de Cuba rechaçou a agressão.",
+    "regiao": "latam",
+    "fontes": [
+     "France 24 América Latina"
+    ],
+    "links": [
+     "https://www.france24.com/es/am%C3%A9rica-latina/20261228-estados-unidos-lanza-un-ataque-de-precisi%C3%B3n-en-cuba-contra-instalaciones-militares-en-la-habana"
+    ],
+    "citacao": {
+     "veiculo": "France 24 América Latina",
+     "quando": "28/12 09h25",
+     "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-estados-unidos-lanza-un-ataque-de-precisi%C3%B3n-en-cuba-contra-instalaciones-militares-en-la-habana",
+     "idioma": "es",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Protestos na Europa e em Cuba marcam oposição a ataques militares",
+    "texto": "Milhares de pessoas saíram às ruas em capitais europeias e em Havana para protestar contra as ações militares conduzidas pelos Estados Unidos. De acordo com veículos internacionais, manifestantes exibiram faixas pedindo o fim das hostilidades, e o presidente cubano, Miguel Díaz-Canel, convocou a população a manter a calma diante do cenário de tensão.",
+    "regiao": "europa",
+    "fontes": [
+     "France 24"
+    ],
+    "links": [
+     "https://www.france24.com/en/europe/20261228-thousands-rally-in-europe-against-us-strikes-on-cuba"
+    ],
+    "citacao": {
+     "veiculo": "France 24",
+     "quando": "28/12 16h19",
+     "link": "https://www.france24.com/en/europe/20261228-thousands-rally-in-europe-against-us-strikes-on-cuba",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Medida provisória libera crédito bilionário para precatórios do Fundef",
+    "texto": "O governo federal publicou uma medida provisória que abre um crédito extraordinário de mais de três bilhões de reais para a antecipação da última parcela dos precatórios do antigo Fundo de Manutenção e Desenvolvimento do Ensino Fundamental e de Valorização do Magistério. Segundo a Agência Senado, os recursos decorrem de dívidas reconhecidas pela Justiça relativas a diferenças na complementação federal.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Senado"
+    ],
+    "links": [
+     "https://www12.senado.leg.br/noticias/materias/2026/12/28/medida-provisoria-abre-credito-de-r-3-bilhoes-para-precatorios-do-fundef"
+    ],
+    "citacao": {
+     "veiculo": "Agência Senado",
+     "quando": "28/12 09h55",
+     "link": "https://www12.senado.leg.br/noticias/materias/2026/12/28/medida-provisoria-abre-credito-de-r-3-bilhoes-para-precatorios-do-fundef",
+     "idioma": "pt",
+     "trecho": "Foi publicada no Diário Oficial da União (DOU) a Medida Provisória 1.409/2026, que abre crédito extraordinário de R$ 3.02 bilhões para antecipação da última parcela dos…"
+    }
+   },
+   {
+    "titulo": "Congresso realiza ensaio geral para a posse presidencial",
+    "texto": "O Congresso Nacional realizou a simulação completa para a cerimônia de posse do presidente e do vice-presidente da República. De acordo com a Agência Senado, servidores públicos interpretaram as autoridades envolvidas e percorreram todas as etapas do evento protocolar que acontecerá na sede do Legislativo.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Senado"
+    ],
+    "links": [
+     "https://www12.senado.leg.br/noticias/audios/2026/12/congresso-tem-ensaio-geral-para-posse-presidencial"
+    ],
+    "citacao": {
+     "veiculo": "Agência Senado",
+     "quando": "28/12 13h25",
+     "link": "https://www12.senado.leg.br/noticias/audios/2026/12/congresso-tem-ensaio-geral-para-posse-presidencial",
+     "idioma": "pt",
+     "trecho": "O ensaio geral para a posse do presidente e do vice-presidente da República foi realizado no domingo (27), no Congresso Nacional."
+    }
+   },
+   {
+    "titulo": "Conflito no Sudão afeta dezenas de milhares de refugiados",
+    "texto": "A intensificação dos combates no Sudão atingiu a região oriental e ameaça dezenas de milhares de refugiados e deslocados internos. Segundo a ONU News, o secretário-geral das Nações Unidas expressou profunda preocupação com o avanço da violência e os riscos de desestabilização regional no Chifre da África.",
+    "regiao": "global",
+    "fontes": [
+     "ONU News (PT)"
+    ],
+    "links": [
+     "https://news.un.org/feed/view/pt/story/2026/12/1855255"
+    ],
+    "citacao": {
+     "veiculo": "ONU News (PT)",
+     "quando": "28/12 09h00",
+     "link": "https://news.un.org/feed/view/pt/story/2026/12/1855255",
+     "idioma": "pt",
+     "trecho": "Secretário-geral expressa grave preocupação com ofensivas e ataques de drones no estado oriental de Gedaref; agências de notícias informaram que governo de Cartum…"
+    }
+   }
+  ],
+  "roteiro": "Sejam bem-vindos ao boletim Brasil e Mundo Hoje. Começamos nossa edição de política destacando a movimentação diplomática internacional após os recentes acontecimentos envolvendo Cuba e os Estados Unidos.\n\nO presidente Luiz Inácio Lula da Silva solicitou formalmente uma reunião de emergência do Conselho de Segurança da Organização das Nações Unidas. Segundo a Agência Brasil, o mandatário brasileiro enviou uma carta aos membros permanentes afirmando que as ações militares norte-americanas afetam gravemente a preservação da paz na América Latina e exigindo o fim imediato das hostilidades.\n\nA reação internacional ao episódio também veio diretamente da liderança máxima das Nações Unidas. De acordo com a ONU News, o secretário-geral António Guterres condenou os ataques realizados em território cubano e pontuou que a investida militar representa uma violação direta do direito internacional, apelando para que os governos envolvidos retomem o caminho do diálogo diplomático.\n\nNo mesmo sentido, o embaixador de Cuba no Brasil, Víctor Manuel Cairo Palomo, pediu o apoio de potências mundiais e de organismos multilaterais. Conforme a Agência Brasil, o diplomata apelou para que a comunidade internacional interrompa o que classificou como um ato hostil e destacou a importância de blocos como os Brics e o Conselho de Segurança para barrar a escalada bélica.\n\nA ofensiva militar foi confirmada pela Casa Branca, que relatou o uso de armamentos de precisão contra instalações em Havana. A agência France 24 América Latina informou que o governo dos Estados Unidos justificou os bombardeios apontando um suposto programa de mísseis e drones, enquanto autoridades cubanas repudiaram veementemente a operação e apontaram violação à soberania nacional.\n\nPopulares e governantes também manifestaram repúdio aos ataques em diferentes partes do mundo. Segundo a rede France 24, manifestantes realizaram protestos em capitais europeias com bandeiras contra a intervenção estrangeira, ao passo que o presidente de Cuba, Miguel Díaz-Canel, discursou em Havana pedindo preparação e firmeza à população diante do risco de novos embates.\n\nMudando o foco para o cenário nacional brasileiro, o Poder Executivo garantiu novos recursos para a educação básica por meio de uma medida provisória. Segundo a Agência Senado, o ato administrativo libera mais de três bilhões de reais destinados ao pagamento da última parcela dos precatórios do antigo Fundo de Manutenção e Desenvolvimento do Ensino Fundamental e de Valorização do Magistério, quitando dívidas judiciais históricas com a complementação de verbas federais.\n\nAinda em Brasília, o Poder Legislativo intensificou os preparativos para a transição e o início do próximo ano legislativo com simulações protocolares. De acordo com a Agência Senado, servidores da Câmara dos Deputados e do Senado Federal realizaram um ensaio geral detalhado para a cerimônia de posse presidencial, testando a chegada de autoridades e a circulação interna no Palácio do Congresso.\n\nFechando o panorama político e internacional, a situação humanitária na África segue agravada por conflitos internos de grande proporção. Conforme divulgado pela ONU News, a expansão dos combates armados no Sudão colocou em risco a segurança de dezenas de milhares de refugiados abrigados na porção oriental do país, elevando o alerta global sobre a crise de deslocados na região do Chifre da África."
+ },
+ {
+  "id": "economia",
+  "titulo": "Economia e Mercados",
+  "cor": "#0E3B2E",
+  "cor2": "#1E7A5A",
+  "itens": [
+   {
+    "titulo": "Salário mínimo de R$ 1.743 para 2027",
+    "texto": "O governo brasileiro definiu que o salário mínimo será de um mil setecentos e quarenta e três reais a partir de primeiro de janeiro de dois mil e vinte e sete. O valor representa um aumento de sete vírgula cinquenta e três por cento em relação aos mil seiscentos e vinte e reais atuais. A medida impacta trabalhadores com carteira assinada, além de aposentadorias, pensões e auxílios do Instituto Nacional do Seguro Social. Segundo a Agência Senado, o reajuste supera a projeção de inflação para o período, que é de aproximadamente cinco por cento.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Senado"
+    ],
+    "links": [
+     "https://www12.senado.leg.br/noticias/materias/2026/12/28/salario-minimo-sera-de-r-1-743-em-2027"
+    ],
+    "citacao": {
+     "veiculo": "Agência Senado",
+     "quando": "28/12 13h52",
+     "link": "https://www12.senado.leg.br/noticias/materias/2026/12/28/salario-minimo-sera-de-r-1-743-em-2027",
+     "idioma": "pt",
+     "trecho": "A partir de 1º de janeiro de 2027, o salário mínimo será de R$ 1.743,00."
+    }
+   },
+   {
+    "titulo": "Governo propõe monitorar R$ 547 bilhões em benefícios fiscais",
+    "texto": "O governo federal pretende submeter os benefícios tributários a um sistema de monitoramento e avaliação periódica de resultados. A proposta foi divulgada por um grupo de trabalho dos ministérios da Fazenda e do Planejamento e Orçamento. Em dois mil e vinte e quatro, esses incentivos representaram quinhentos e quarenta e sete bilhões de reais em renúncias fiscais. De acordo com a Agência Brasil, a iniciativa visa maior controle sobre as contas públicas.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Brasil"
+    ],
+    "links": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-propoe-avaliacao-de-r-547-bilhoes-em-beneficios-tributarios"
+    ],
+    "citacao": {
+     "veiculo": "Agência Brasil",
+     "quando": "28/12 19h58",
+     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-propoe-avaliacao-de-r-547-bilhoes-em-beneficios-tributarios",
+     "idioma": "pt",
+     "trecho": "O governo federal pretende submeter os benefícios tributários a um sistema de monitoramento e avaliação periódica de resultados."
+    }
+   },
+   {
+    "titulo": "Banco Central amplia regras de proteção em empréstimos pelo Pix",
+    "texto": "O Banco Central anunciou novas regras para a oferta de empréstimos durante pagamentos por Pix, com foco na transparência e na segurança do consumidor. As instituições financeiras passam a ter obrigações mais rígidas para informar claramente os custos e as condições do crédito. O objetivo, segundo o órgão regulador, é evitar estímulos à contratação por impulso e assegurar que o cliente compreenda que está assumindo uma dívida. A informação foi veiculada pela Agência Brasil.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Brasil"
+    ],
+    "links": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix"
+    ],
+    "citacao": {
+     "veiculo": "Agência Brasil",
+     "quando": "28/12 18h08",
+     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix",
+     "idioma": "pt",
+     "trecho": "A oferta de empréstimos durante pagamentos por Pix terá novas regras para ampliar a transparência, a segurança e a proteção ao consumidor."
+    }
+   },
+   {
+    "titulo": "Balanço do Senado destaca votações econômicas em 2026",
+    "texto": "O Senado Federal aprovou medidas estruturais e emergenciais para a estabilidade econômica brasileira ao longo de dois mil e vinte e seis. A atuação ocorreu mesmo diante de desafios externos como o tarifaço imposto pelos Estados Unidos e os reflexos de conflitos internacionais. Os parlamentares precisaram responder a um cenário de juros elevados e instabilidade global. A informação foi divulgada pela Agência Senado.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Senado"
+    ],
+    "links": [
+     "https://www12.senado.leg.br/noticias/materias/2026/12/28/em-ano-de-eleicoes-e-tarifaco-senado-vota-medidas-para-a-economia"
+    ],
+    "citacao": {
+     "veiculo": "Agência Senado",
+     "quando": "28/12 10h04",
+     "link": "https://www12.senado.leg.br/noticias/materias/2026/12/28/em-ano-de-eleicoes-e-tarifaco-senado-vota-medidas-para-a-economia",
+     "idioma": "pt",
+     "trecho": "O Senado Federal foi protagonista de votações e decisões importantes para a estabilidade econômica brasileira em 2026."
+    }
+   },
+   {
+    "titulo": "Queda nos preços de grãos na bolsa de Chicago",
+    "texto": "Os contratos futuros de soja, milho e trigo fecharam em baixa na bolsa de Chicago nesta segunda-feira. O movimento de queda foi motivado pelo temor de que a China decida retaliar a aprovação de uma lei de controle de exportações nos Estados Unidos. Os contratos de soja registraram retração de quase dois por cento nos principais vencimentos. Segundo o portal Globo Rural, a incerteza geopolítica pressiona o mercado internacional de commodities.",
+    "regiao": "brasil",
+    "fontes": [
+     "Globo Rural"
+    ],
+    "links": [
+     "https://globorural.globo.com/agricultura/noticia/2026/12/soja-milho-e-trigo-caem-na-bolsa-de-chicago.ghtml"
+    ],
+    "citacao": {
+     "veiculo": "Globo Rural",
+     "quando": "28/12 17h22",
+     "link": "https://globorural.globo.com/agricultura/noticia/2026/12/soja-milho-e-trigo-caem-na-bolsa-de-chicago.ghtml",
+     "idioma": "pt",
+     "trecho": "Os contratos futuros dos grãos negociados na bolsa de Chicago terminaram a sessão desta segunda-feira (28/12) em baixa."
+    }
+   },
+   {
+    "titulo": "Queda generalizada em commodities agrícolas em Nova York",
+    "texto": "A sessão de segunda-feira foi marcada por perdas para a maioria dos contratos de commodities agrícolas negociados na bolsa de Nova York. Os maiores destaques de baixa foram registrados nos setores de açúcar e algodão, com quedas superiores a dois e quatro por cento, respectivamente. O café arábica para março de dois mil e vinte e sete também encerrou o dia em território negativo. As informações são do portal Globo Rural.",
+    "regiao": "brasil",
+    "fontes": [
+     "Globo Rural"
+    ],
+    "links": [
+     "https://globorural.globo.com/cotacoes/noticia/2026/12/commodities-agricolas-fecham-em-queda-na-maior-parte-dos-contratos-em-nova-york.ghtml"
+    ],
+    "citacao": {
+     "veiculo": "Globo Rural",
+     "quando": "28/12 18h04",
+     "link": "https://globorural.globo.com/cotacoes/noticia/2026/12/commodities-agricolas-fecham-em-queda-na-maior-parte-dos-contratos-em-nova-york.ghtml",
+     "idioma": "pt",
+     "trecho": "A segunda-feira (28/12) foi de queda para a maior parte dos principais contratos de commodities agrícolas negociados na bolsa de Nova York."
+    }
+   },
+   {
+    "titulo": "Argentina voltará a importar petróleo brasileiro após anos",
+    "texto": "A tradings de commodities Mercuria Energy Group prepara a importação de uma carga de óleo bruto brasileiro para a Argentina. A operação reabre um fluxo de importação de petróleo estrangeiro que estava paralisado desde dois mil e dezoito. A medida busca suprir demandas energéticas locais no mercado argentino. Os detalhes da negociação foram publicados pelo jornal Buenos Aires Times.",
+    "regiao": "latam",
+    "fontes": [
+     "Buenos Aires Times"
+    ],
+    "links": [
+     "https://www.batimes.com.ar/news/economy/mercuria-set-to-bring-first-oil-imports-to-argentina-since-2018.phtml"
+    ],
+    "citacao": {
+     "veiculo": "Buenos Aires Times",
+     "quando": "28/12 17h44",
+     "link": "https://www.batimes.com.ar/news/economy/mercuria-set-to-bring-first-oil-imports-to-argentina-since-2018.phtml",
+     "idioma": "en",
+     "trecho": ""
+    }
+   }
+  ],
+  "roteiro": "Seguindo com o nosso boletim informativo, passamos agora para a editoria de Economia e Mercados, onde acompanhamos as principais movimentações financeiras no Brasil e no exterior.\n\nO governo brasileiro definiu que o salário mínimo será de um mil setecentos e quarenta e três reais a partir de primeiro de janeiro de dois mil e vinte e sete. O valor representa um reajuste de sete vírgula cinquenta e por cento em comparação aos mil seiscentos e vinte e reais atuais. A mudança beneficia diretamente os trabalhadores com carteira assinada e também reajusta aposentadorias, pensões e auxílios do Instituto Nacional do Seguro Social. Segundo a Agência Senado, o índice supera a inflação projetada para o período, estimada em cerca de cinco por cento.\n\nAinda sobre as contas públicas, o governo federal pretende submeter os benefícios tributários a um sistema contínuo de monitoramento e avaliação de resultados. A proposta foi apresentada por um grupo de trabalho conjunto dos ministérios da Fazenda e do Planejamento e Orçamento. Em dois mil e vinte e quatro, essas renúncias fiscais somaram a expressiva marca de quinhentos e quarenta e sete bilhões de reais aos cofres públicos. De acordo com a Agência Brasil, a medida busca maior controle fiscal e eficiência nos gastos do Estado.\n\nNo setor financeiro nacional, o Banco Central anunciou diretrizes mais rígidas para a concessão de empréstimos atrelados a pagamentos pelo Pix. As instituições financeiras terão de detalhar com absoluta transparência os custos e as condições reais do crédito oferecido aos clientes. A intenção do órgão regulador é evitar qualquer estímulo à contratação por impulso e garantir a plena ciência do endividamento. Conforme informou a Agência Brasil, as novas normas entram em vigor em breve.\n\nFazendo um balanço legislativo, o Senado Federal encerra o ano avaliando sua atuação central para a estabilidade econômica nacional ao longo de dois mil e vinte e seis. Mesmo diante de choques externos severos, como o tarifaço comercial dos Estados Unidos e os reflexos de conflitos internacionais, os parlamentares aprovaram matérias estruturais vitais. A resposta institucional ocorreu em um cenário de juros elevados e intensa volatilidade. Os dados foram divulgados pela Agência Senado.\n\nNo mercado internacional de grãos, a segunda-feira terminou com forte baixa para os contratos futuros de soja, milho e trigo na bolsa de Chicago. O principal motor dessa retração foi o temor de que a China adote medidas de retaliação contra a nova legislação de controle de exportações dos Estados Unidos. Os papéis da soja registraram quedas de quase dois por cento nos vencimentos mais negociados. Segundo o portal Globo Rural, o cenário geopolítico segue ditando o ritmo das cotações globais.\n\nO movimento de baixa também atingiu o setor de commodities agrícolas na bolsa de Nova York no início desta semana. Os preços do açúcar e do algodão lideraram as perdas do pregão, com quedas expressivas superiores a dois e quatro por cento, respectivamente. O contrato do café arábica para março de dois mil e vinte e sete acompanhou a tendência e fechou em terreno negativo. As informações foram divulgadas pelo portal Globo Rural.\n\nFechando o panorama econômico regional, a Argentina voltará a importar petróleo do Brasil após um hiato de oito anos. A operação comercial será conduzida pela empresa Mercuria Energy Group, que trará uma carga de óleo bruto brasileiro para o mercado argentino. A iniciativa restabelece um fluxo de suprimento externo que estava interrompido desde dois mil e dezoito. A notícia foi confirmada pelo jornal Buenos Aires Times."
+ },
+ {
+  "id": "seguros",
+  "titulo": "Seguros e Corretoras",
+  "cor": "#3A3010",
+  "cor2": "#8C7426",
+  "itens": [
+   {
+    "titulo": "GBOEX lança campanha Desafio 2027 para corretores",
+    "texto": "O GBOEX encerrou o mês de dezembro com o lançamento da campanha Desafio 2027. A iniciativa visa valorizar a dedicação e o trabalho dos corretores de seguros parceiros, premiando os profissionais que se destacam nas vendas de planos de pecúlio, seguros e serviços da marca. A vigência da campanha vai até o fim de 2027, segundo a Revista Apólice.",
+    "regiao": "brasil",
+    "fontes": [
+     "Revista Apólice"
+    ],
+    "links": [
+     "https://revistaapolice.com.br/2026/12/gboex-encerra-o-ano-com-lancamento-de-campanha-para-corretores-de-seguros/"
+    ],
+    "citacao": {
+     "veiculo": "Revista Apólice",
+     "quando": "28/12 10h50",
+     "link": "https://revistaapolice.com.br/2026/12/gboex-encerra-o-ano-com-lancamento-de-campanha-para-corretores-de-seguros/",
+     "idioma": "pt",
+     "trecho": "O GBOEX lançou, neste mês de dezembro, a campanha Desafio 2027."
+    }
+   },
+   {
+    "titulo": "Yelum e HDI impactam mais de 4,7 milhões de pessoas em projetos",
+    "texto": "O Grupo HDI encerrou o ano de dois mil e vinte e seis com balanço positivo de sua agenda de projetos incentivados nas áreas de cultura e esporte. Realizadas pelas marcas Yelum e HDI Seguros, oito iniciativas em dez cidades brasileiras impactaram mais de quatro milhões e setecentos mil participantes, de acordo com a Revista Apólice.",
+    "regiao": "brasil",
+    "fontes": [
+     "Revista Apólice"
+    ],
+    "links": [
+     "https://revistaapolice.com.br/2026/12/yelum-e-hdi-impactam-mais-de-47-mi-de-participantes-em-projetos-incentivados/"
+    ],
+    "citacao": {
+     "veiculo": "Revista Apólice",
+     "quando": "28/12 10h56",
+     "link": "https://revistaapolice.com.br/2026/12/yelum-e-hdi-impactam-mais-de-47-mi-de-participantes-em-projetos-incentivados/",
+     "idioma": "pt",
+     "trecho": "O Grupo HDI, segundo maior grupo segurador do país, encerra 2026 com resultados de sua agenda de projetos incentivados nas áreas de cultura e esporte, realizados por…"
+    }
+   },
+   {
+    "titulo": "Allianz Travel aponta que nove em cada dez brasileiros buscam férias",
+    "texto": "Os brasileiros entram na temporada de férias de verão determinados a viajar e mais conscientes dos riscos do que o público de outros mercados. O dado faz parte do levantamento Global Travel Confidence Index, realizado pela Ipsos e encomendado pela Allianz Partners, conforme publicado pela Revista Apólice.",
+    "regiao": "brasil",
+    "fontes": [
+     "Revista Apólice"
+    ],
+    "links": [
+     "https://revistaapolice.com.br/2026/12/9-em-cada-10-viajantes-brasileiros-dizem-que-ferias-sao-indispensaveis-aponta-allianz-travel/"
+    ],
+    "citacao": {
+     "veiculo": "Revista Apólice",
+     "quando": "28/12 10h54",
+     "link": "https://revistaapolice.com.br/2026/12/9-em-cada-10-viajantes-brasileiros-dizem-que-ferias-sao-indispensaveis-aponta-allianz-travel/",
+     "idioma": "pt",
+     "trecho": "Os brasileiros estão entrando na temporada de férias de verão determinados a viajar a qualquer custo e mais conscientes dos riscos do que viajantes de outros mercados."
+    }
+   },
+   {
+    "titulo": "FenaSaúde apresenta agenda para dois mil e vinte e sete",
+    "texto": "A Federação Nacional da Saúde Suplementar apresentou suas propostas para o novo mandato do governo federal e para o Congresso em dois mil e vinte e sete. O foco da agenda está na ampliação do acesso à saúde, na integração com o Sistema Único de Saúde e no combate a fraudes e desperdícios, segundo a Revista Cobertura.",
+    "regiao": "brasil",
+    "fontes": [
+     "Revista Cobertura"
+    ],
+    "links": [
+     "https://www.revistacobertura.com.br/noticias/saude-e-odonto-noticias/fenasaude-apresenta-agenda-para-2027-com-foco-em-ampliacao-do-acesso-a-saude-integracao-com-o-sus-e-combate-a-fraudes-e-desperdicios/"
+    ],
+    "citacao": {
+     "veiculo": "Revista Cobertura",
+     "quando": "28/12 19h39",
+     "link": "https://www.revistacobertura.com.br/noticias/saude-e-odonto-noticias/fenasaude-apresenta-agenda-para-2027-com-foco-em-ampliacao-do-acesso-a-saude-integracao-com-o-sus-e-combate-a-fraudes-e-desperdicios/",
+     "idioma": "pt",
+     "trecho": "As propostas da entidade para o novo mandato do governo federal e para o Congresso O post FenaSaúde apresenta agenda para 2027 com foco em ampliação do acesso à saúde…"
+    }
+   },
+   {
+    "titulo": "Trinta e dois milhões têm plano sem cobertura nacional, diz estudo",
+    "texto": "Especialistas alertam sobre os cuidados necessários antes de viajar, lembrando que trinta e dois milhões de brasileiros possuem plano de saúde sem cobertura nacional. Abrangência, rede no destino, carências e regras de reembolso definem o atendimento longe de casa, de acordo com informações da Revista Cobertura.",
+    "regiao": "brasil",
+    "fontes": [
+     "Revista Cobertura"
+    ],
+    "links": [
+     "https://www.revistacobertura.com.br/noticias/saude-e-odonto-noticias/32-milhoes-tem-plano-de-saude-sem-cobertura-nacional-6-pontos-antes-de-viajar/"
+    ],
+    "citacao": {
+     "veiculo": "Revista Cobertura",
+     "quando": "28/12 19h54",
+     "link": "https://www.revistacobertura.com.br/noticias/saude-e-odonto-noticias/32-milhoes-tem-plano-de-saude-sem-cobertura-nacional-6-pontos-antes-de-viajar/",
+     "idioma": "pt",
+     "trecho": "Abrangência, rede no destino, carências e regras de reembolso definem o atendimento longe de casa; O post 32 milhões têm plano de saúde sem cobertura nacional: 6 pontos…"
+    }
+   },
+   {
+    "titulo": "Renovações globais de resseguro mostram queda de preços",
+    "texto": "As tarifas globais de resseguro para catástrofes registraram queda de quinze por cento nas renovações de primeiro de janeiro de dois mil e sete. Dados da corretora Marsh apontam que o capital alternativo respondeu por setenta por cento do crescimento do mercado de resseguros no período, segundo o portal Artemis.",
+    "regiao": "global",
+    "fontes": [
+     "Artemis"
+    ],
+    "links": [
+     "https://www.artemis.bm/news/cat-reinsurance-rates-fall-15-at-jan-1-renewal-alt-capital-provides-70-of-market-growth-marsh/?utm_source=rss&utm_medium=rss&utm_campaign=cat-reinsurance-rates-fall-15-at-jan-1-renewal-alt-capital-provides-70-of-market-growth-marsh"
+    ],
+    "citacao": {
+     "veiculo": "Artemis",
+     "quando": "28/12 05h00",
+     "link": "https://www.artemis.bm/news/cat-reinsurance-rates-fall-15-at-jan-1-renewal-alt-capital-provides-70-of-market-growth-marsh/?utm_source=rss&utm_medium=rss&utm_campaign=cat-reinsurance-rates-fall-15-at-jan-1-renewal-alt-capital-provides-70-of-market-growth-marsh",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Bancos chineses endurecem controles após ataques cibernéticos",
+    "texto": "Bancos e empresas da China intensificaram os controles sobre os sistemas de pagamento direto após uma onda de ataques cibernéticos. As invasões exploraram vulnerabilidades em softwares financeiros e causaram prejuízos milionários em iuanes, conforme fontes ouvidas pelo Insurance Journal.",
+    "regiao": "eua",
+    "fontes": [
+     "Insurance Journal"
+    ],
+    "links": [
+     "https://www.insurancejournal.com/news/international/2026/12/28/897120.htm"
+    ],
+    "citacao": {
+     "veiculo": "Insurance Journal",
+     "quando": "28/12 06h55",
+     "link": "https://www.insurancejournal.com/news/international/2026/12/28/897120.htm",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Sony Life vende imóvel para conter perdas com títulos públicos",
+    "texto": "A seguradora japonesa Sony Life recorreu à venda de um escritório avaliado em um bilhão e setecentos milhões de dólares para conter prejuízos com títulos de renda fixa. A medida evidencia os desafios enfrentados por seguradoras de vida que adquiriram títulos do governo japonês em períodos de juros baixos, segundo o The Japan Times.",
+    "regiao": "asia",
+    "fontes": [
+     "The Japan Times"
+    ],
+    "links": [
+     "https://www.japantimes.co.jp/business/2026/12/29/companies/sony-life-office-sale/"
+    ],
+    "citacao": {
+     "veiculo": "The Japan Times",
+     "quando": "28/12 22h54",
+     "link": "https://www.japantimes.co.jp/business/2026/12/29/companies/sony-life-office-sale/",
+     "idioma": "en",
+     "trecho": ""
+    }
+   }
+  ],
+  "roteiro": "Seguimos agora com os principais destaques do noticiário na editoria de Seguros e Corretoras para você acompanhar a movimentação do mercado e as principais tendências do setor.\n\nO mercado de seguros encerra o ano com novidades voltadas para os profissionais da área. O GBOEX lançou em dezembro a campanha Desafio 2027 para valorizar a dedicação e o trabalho dos corretores de seguros parceiros. A ação premia os profissionais que se destacam nas vendas de planos de pecúlio, seguros e serviços da marca. Com vigência até o final de dois mil e vinte e sete, a iniciativa busca impulsionar o engajamento da rede de distribuição em todo o país, segundo a Revista Apólice.\n\nAinda no cenário nacional, o Grupo HDI encerrou dois mil e dois seis com resultados expressivos de sua agenda de projetos incentivados nas áreas de cultura e esporte. Por meio das marcas Yelum e HDI Seguros, foram promovidas oito iniciativas em dez cidades brasileiras, impactando mais de quatro milhões e setecentos milhões de participantes. O balanço reforça o compromisso social das seguradoras com o desenvolvimento comunitário, de acordo com a Revista Apólice.\n\nPara quem planeja viajar, uma pesquisa traz dados importantes sobre o comportamento do consumidor. Nove em cada dez viajantes brasileiros dizem que as férias são indispensáveis e mostram maior consciência dos riscos do que o público de outros mercados. O levantamento Global Travel Confidence Index foi realizado pela Ipsos e encomendado pela Allianz Partners, revelando a forte disposição do brasileiro para o turismo, conforme publicado pela Revista Apólice.\n\nNo setor de saúde suplementar, a Federação Nacional da Saúde Suplementar apresentou sua agenda para dois mil e vinte e sete com foco em pautas essenciais. As propostas para o novo mandato do governo federal e para o Congresso priorizam a ampliação do acesso à saúde, a integração com o Sistema Único de Saúde e o combate rigoroso a fraudes e desperdícios, segundo a Revista Cobertura.\n\nOutro ponto de atenção para os consumidores diz respeito aos deslocamentos pelo país. Cerca de trinta e dois milhões de brasileiros possuem plano de saúde sem cobertura nacional, o que exige planejamento antes de pegar a estrada. Especialistas lembram que observar a abrangência, a rede no destino, as carências e as regras de reembolso é fundamental para evitar surpresas no atendimento longe de casa, de acordo com a Revista Cobertura.\n\nNo mercado internacional, o setor de resseguros registra mudanças importantes nas negociações de início de ano. As tarifas globais de resseguro para catástrofes caíram quinze por cento nas renovações de primeiro de janeiro de dois mil e sete, impulsionadas por condições mais suaves e ampla capacidade. Além disso, o relatório da corretora Marsh aponta que o capital alternativo respondeu por setenta por cento do crescimento do mercado no período, segundo o portal Artemis.\n\nNa Ásia, a gestora Sony Life recorreu à venda de um escritório avaliado em um bilhão e setecentos milhões de dólares para mitigar perdas com títulos públicos. A decisão reflete diretamente os desafios enfrentados pelas seguradoras de vida que adquiriram títulos do governo japonês em um ambiente de taxas de juros baixas, conforme destacou o jornal The Japan Times.\n\nPor fim, a segurança digital também entrou no radar das instituições financeiras na China após ataques cibernéticos recentes. Bancos e empresas do país endureceram os controles sobre os sistemas de pagamento direto depois que vulnerabilidades em softwares financeiros resultaram em prejuízos milionários. A medida busca blindar os fluxos corporativos contra a ação de hackers, segundo informações do Insurance Journal."
+ },
+ {
+  "id": "clima",
+  "titulo": "Clima e Meio Ambiente",
+  "cor": "#12361F",
+  "cor2": "#3E8E4F",
+  "itens": [
+   {
+    "titulo": "Onda de calor e chuvas intensas no Brasil",
+    "texto": "A previsão do tempo indica que parte do país continua sob forte onda de calor, com máximas de até quarenta e um graus em Cuiabá, segundo a Climatempo. Enquanto o Sudeste e o Centro-Oeste enfrentam altas temperaturas, a região Sul deve receber chuva volumosa, com maior risco no Rio Grande do Sul. No Paraná, os últimos dias do ano registram calor e pancadas rápidas de verão.",
+    "regiao": "brasil",
+    "fontes": [
+     "Globo Rural",
+     "G1"
+    ],
+    "links": [
+     "https://globorural.globo.com/previsao-do-tempo/noticia/2026/12/onda-de-calor-no-sudeste-persiste-nesta-terca-feira-veja-a-previsao.ghtml",
+     "https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/29/em-meio-a-novo-ciclone-ultimos-dias-do-ano-serao-de-calor-e-chuvas-de-verao-no-parana-veja-a-previsao-do-tempo.ghtml"
+    ],
+    "citacao": {
+     "veiculo": "Globo Rural",
+     "quando": "28/12 17h29",
+     "link": "https://globorural.globo.com/previsao-do-tempo/noticia/2026/12/onda-de-calor-no-sudeste-persiste-nesta-terca-feira-veja-a-previsao.ghtml",
+     "idioma": "pt",
+     "trecho": "A previsão do tempo indica que parte do país deve continuar sob forte onda de calor nesta terça-feira (29/12)."
+    }
+   },
+   {
+    "titulo": "Impactos do calor e da seca em Rondônia",
+    "texto": "O calor extremo alterou a rotina de plantio e a seca comprometeu o abastecimento de água em comunidades de Rondônia, como em Calama, no Baixo Madeira. Agricultores trabalham de madrugada e pescadores relatam mudanças nos ciclos dos rios. De acordo com o portal InfoAmazonia, a comunidade local ainda enfrenta dificuldades de acesso à água potável e demora na chegada de ajuda.",
+    "regiao": "brasil",
+    "fontes": [
+     "InfoAmazonia"
+    ],
+    "links": [
+     "https://infoamazonia.org/2026/12/28/em-rondonia-calor-extremo-muda-rotina-de-plantio-seca-compromete-abastecimento-de-agua-e-ajuda-chega-atrasada-a-ribeirinhos/"
+    ],
+    "citacao": {
+     "veiculo": "InfoAmazonia",
+     "quando": "28/12 08h00",
+     "link": "https://infoamazonia.org/2026/12/28/em-rondonia-calor-extremo-muda-rotina-de-plantio-seca-compromete-abastecimento-de-agua-e-ajuda-chega-atrasada-a-ribeirinhos/",
+     "idioma": "pt",
+     "trecho": "Em Calama, no Baixo Madeira, agricultores trabalham de madrugada e pescadores relatam mudanças nos ciclos dos rios; deixada de fora da distribuição antecipada de…"
+    }
+   },
+   {
+    "titulo": "Incêndios ameaçam animais silvestres no Amapá",
+    "texto": "Incêndios na Reserva do Rio Cajari, no município de Laranjal do Jari, no Amapá, já destruíram mais de vinte e quatro mil hectares de floresta. Cobras e jabutis mortos foram encontrados por equipes de brigadistas e jornalísticas na região afetada pelo fogo. Segundo o Instituto Chico Mendes de Conservação da Biodiversidade, as chamas avançam há semanas e colocam em risco a fauna silvestre local.",
+    "regiao": "brasil",
+    "fontes": [
+     "G1"
+    ],
+    "links": [
+     "https://g1.globo.com/fantastico/noticia/2026/12/29/cobras-e-jabutis-mortos-incendios-ameacam-animais-silvestres-no-amapa.ghtml"
+    ],
+    "citacao": {
+     "veiculo": "G1",
+     "quando": "29/12 03h01",
+     "link": "https://g1.globo.com/fantastico/noticia/2026/12/29/cobras-e-jabutis-mortos-incendios-ameacam-animais-silvestres-no-amapa.ghtml",
+     "idioma": "pt",
+     "trecho": "Fantástico acompanha o trabalhos dos brigadistas em reserva do Amapá Cobras e jabutis mortos foram encontrados em áreas atingidas por incêndios na Reserva do Rio Cajari…"
+    }
+   },
+   {
+    "titulo": "Mudança climática global em 2026",
+    "texto": "O ano de 2026 foi marcado por eventos extremos impulsionados principalmente pela mudança climática global, superando a influência isolada do fenômeno El Niño. De acordo com análises publicadas na imprensa e em jornais como a Folha de S.Paulo e o El País, o aquecimento global acentuou catástrofes em diversas regiões do planeta, elevando a mortalidade e exigindo respostas urgentes da comunidade internacional.",
+    "regiao": "global",
+    "fontes": [
+     "Folha de S.Paulo",
+     "El País América",
+     "The Guardian World"
+    ],
+    "links": [
+     "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ambiente/2026/12/em-2026-mudanca-climatica-influenciou-mais-eventos-extremos-do-que-el-nino.shtml",
+     "https://elpais.com/clima-y-medio-ambiente/2026-12-29/de-la-avalancha-en-el-himalaya-al-fuego-en-espana-y-el-calor-extremo-global-el-cambio-climatico-marca-2026.html",
+     "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026"
+    ],
+    "citacao": {
+     "veiculo": "Folha de S.Paulo",
+     "quando": "29/12 02h01",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ambiente/2026/12/em-2026-mudanca-climatica-influenciou-mais-eventos-extremos-do-que-el-nino.shtml",
+     "idioma": "pt",
+     "trecho": "O El Niño está causando um impacto muito forte no clima; impacto que está ocorrendo em um mundo mais quente, que já exerce enorme influência nos eventos extremos."
+    }
+   },
+   {
+    "titulo": "ONU apoia Equador após chuvas severas",
+    "texto": "Agências da Organização das Nações Unidas preparam a distribuição de alimentos e o envio de brigadas médicas para atender a população do Equador. Cheias associadas ao fenômeno El Niño afetaram mais de trezentos e setenta e três mil equatorianos e causaram mais de cem mortes. Segundo a ONU News, o bloqueio de estradas dificulta o acesso e o fornecimento de suprimentos após chuvas que superaram a média de um mês inteiro no período natalino.",
+    "regiao": "latam",
+    "fontes": [
+     "ONU News (PT)"
+    ],
+    "links": [
+     "https://news.un.org/feed/view/pt/story/2026/12/1855250"
+    ],
+    "citacao": {
+     "veiculo": "ONU News (PT)",
+     "quando": "28/12 09h00",
+     "link": "https://news.un.org/feed/view/pt/story/2026/12/1855250",
+     "idioma": "pt",
+     "trecho": "Cheias associadas ao fenômeno El Niño afetaram mais de 373 mil equatorianos; agências da organização preparam distribuição de alimentos e fornecimento de brigadas…"
+    }
+   },
+   {
+    "titulo": "Ucrânia expande energia renovável em meio ao conflito",
+    "texto": "A Ucrânia está prestes a conectar mais capacidade de energia renovável em dois mil e vinte e seis do que em qualquer ano desde o início da invasão russa. De acordo com dados da indústria divulgados pelo jornal The Guardian, o país europeu deve adicionar novos projetos eólicos e solares suficientes para abastecer o equivalente a quase dois milhões de lares ucranianos, em um esforço para substituir a infraestrutura energética danificada pela guerra.",
+    "regiao": "europa",
+    "fontes": [
+     "The Guardian World"
+    ],
+    "links": [
+     "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power"
+    ],
+    "citacao": {
+     "veiculo": "The Guardian World",
+     "quando": "29/12 03h00",
+     "link": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Inundações na Geórgia após tempestade nos Estados Unidos",
+    "texto": "O governador do estado norte-americano da Geórgia, Brian Kemp, declarou estado de emergência após chuvas intensas elevarem os rios a níveis recordes. Centenas de moradores precisaram ser evacuados na região sudeste do estado devido ao transbordamento do rio Satilla e à falha estrutural em duas barragens. A informação foi divulgada pela imprensa especializada em seguros e gestão de riscos.",
+    "regiao": "eua",
+    "fontes": [
+     "Insurance Journal"
+    ],
+    "links": [
+     "https://www.insurancejournal.com/news/southeast/2026/12/28/897175.htm"
+    ],
+    "citacao": {
+     "veiculo": "Insurance Journal",
+     "quando": "28/12 12h39",
+     "link": "https://www.insurancejournal.com/news/southeast/2026/12/28/897175.htm",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Impactos do calor e El Niño na Bolívia",
+    "texto": "O fenômeno climático El Niño provocou uma forte onda de calor e seca na Bolívia, resultando na morte de pelo menos treze pessoas. Conforme informações agenciadas por redes internacionais de notícias, as alterações nos padrões de precipitação e o aumento das temperaturas globais têm gerado graves impactos humanitários e ambientais em países andinos e na América Central.",
+    "regiao": "latam",
+    "fontes": [
+     "The Hindu"
+    ],
+    "links": [
+     "https://www.thehindu.com/news/international/13-dead-in-bolivia-in-el-nino-linked-heat-wave/article71864318.ece"
+    ],
+    "citacao": {
+     "veiculo": "The Hindu",
+     "quando": "29/12 01h02",
+     "link": "https://www.thehindu.com/news/international/13-dead-in-bolivia-in-el-nino-linked-heat-wave/article71864318.ece",
+     "idioma": "en",
+     "trecho": ""
+    }
+   }
+  ],
+  "roteiro": "Seguimos agora com os principais destaques da editoria de Clima e Meio Ambiente para esta terça-feira, vinte e nove de dezembro de dois mil e vinte e seis. Vamos aos fatos que movimentam o cenário nacional e internacional.\n\nA previsão do tempo indica que parte do país continua sob forte onda de calor, com máximas de até quarenta e um graus em Cuiabá, segundo a Climatempo. Enquanto o Sudeste e o Centro-Oeste enfrentam altas temperaturas, a região Sul deve receber chuva volumosa, com maior risco no Rio Grande do Sul. No Paraná, os últimos dias do ano registram calor e pancadas rápidas de verão, de acordo com o portal G1.\n\nO calor extremo alterou a rotina de plantio e a seca comprometeu o abastecimento de água em comunidades de Rondônia, como em Calama, no Baixo Madeira. Agricultores trabalham de madrugada e pescadores relatam mudanças nos ciclos dos rios. De acordo com o portal InfoAmazonia, a comunidade local ainda enfrenta dificuldades de acesso à água potável e demora na chegada de ajuda.\n\nIncêndios na Reserva do Rio Cajari, no município de Laranjal do Jari, no Amapá, já destruíram mais de vinte e quatro mil hectares de floresta. Cobras e jabutis mortos foram encontrados por equipes de brigadistas e jornalísticas na região afetada pelo fogo. Segundo o Instituto Chico Mendes de Conservação da Biodiversidade, as chamas avançam há semanas e colocam em risco a fauna silvestre local, conforme relatado pelo portal G1.\n\nO ano de dois mil e vinte e seis foi marcado por eventos extremos impulsionados principalmente pela mudança climática global, superando a influência isolada do fenômeno El Niño. De acordo com análises publicadas na imprensa e em jornais como a Folha de S.Paulo e o El País, o aquecimento global acentuou catástrofes em diversas regiões do planeta, elevando a mortalidade e exigindo respostas urgentes da comunidade internacional.\n\nAgências da Organização das Nações Unidas preparam a distribuição de alimentos e o envio de brigadas médicas para atender a população do Equador. Cheias associadas ao fenômeno El Niño afetaram mais de trezentos e setenta e três mil equatorianos e causaram mais de cem mortes. Segundo a ONU News, o bloqueio de estradas dificulta o acesso e o fornecimento de suprimentos após chuvas que superaram a média de um mês inteiro no período natalino.\n\nA Ucrânia está prestes a conectar mais capacidade de energia renovável em dois mil e vinte e seis do que em qualquer ano desde o início da invasão russa. De acordo com dados da indústria divulgados pelo jornal The Guardian, o país europeu deve adicionar novos projetos eólicos e solares suficientes para abastecer o equivalente a quase dois milhões de lares ucranianos, em um esforço para substituir a infraestrutura energética danificada pela guerra.\n\nO governador do estado norte-americano da Geórgia, Brian Kemp, declarou estado de emergência após chuvas intensas elevarem os rios a níveis recordes. Centenas de moradores precisaram ser evacuados na região sudeste do estado devido ao transbordamento do rio Satilla e à falha estrutural em duas barragens. A informação foi divulgada pela imprensa especializada em seguros e gestão de riscos.\n\nO fenômeno climático El Niño provocou uma forte onda de calor e seca na Bolívia, resultando na morte de pelo menos treze pessoas. Conforme informações agenciadas por redes internacionais de notícias, as alterações nos padrões de precipitação e o aumento das temperaturas globais têm gerado graves impactos humanitários e ambientais em países andinos e na América Central."
+ },
+ {
+  "id": "tecnologia",
+  "titulo": "Tecnologia",
+  "cor": "#14254A",
+  "cor2": "#2F5DA8",
+  "itens": [
+   {
+    "titulo": "CCT analisa projeto de combate à violência digital contra mulheres",
+    "texto": "A Comissão de Ciência e Tecnologia do Senado analisa um projeto de lei para combater a violência contra meninas e mulheres na internet. A proposta busca criar mecanismos mais rigorosos de proteção no ambiente virtual. A medida é considerada importante para ampliar a segurança jurídica das usuárias.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Senado"
+    ],
+    "links": [
+     "https://www12.senado.leg.br/noticias/audios/2026/12/cct-analisa-projeto-de-combate-a-violencia-digital-contra-mulheres"
+    ],
+    "citacao": {
+     "veiculo": "Agência Senado",
+     "quando": "28/12 14h38",
+     "link": "https://www12.senado.leg.br/noticias/audios/2026/12/cct-analisa-projeto-de-combate-a-violencia-digital-contra-mulheres",
+     "idioma": "pt",
+     "trecho": "Aguarda votação na Comissão de Ciência e Tecnologia do Senado (CCT) um projeto de lei que tem o objetivo de combater a violência contra meninas e mulheres na internet…"
+    }
+   },
+   {
+    "titulo": "Derrubada de vetos garante recursos do Fust para inclusão digital",
+    "texto": "O Congresso Nacional derrubou vetos e garantiu que os recursos do Fundo de Universalização dos Serviços de Telecomunicações não sejam bloqueados. Com a decisão, as verbas serão aplicadas na melhoria do acesso à internet em escolas públicas. A medida reforça a inclusão digital em áreas rurais e periferias, segundo a Agência Senado.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Senado"
+    ],
+    "links": [
+     "https://www12.senado.leg.br/noticias/audios/2026/12/derrubada-de-vetos-garante-recursos-do-fust-para-inclusao-digital"
+    ],
+    "citacao": {
+     "veiculo": "Agência Senado",
+     "quando": "28/12 09h14",
+     "link": "https://www12.senado.leg.br/noticias/audios/2026/12/derrubada-de-vetos-garante-recursos-do-fust-para-inclusao-digital",
+     "idioma": "pt",
+     "trecho": "Os recursos do Fundo de Universalização dos Serviços de Telecomunicações (Fust) não poderão ser bloqueados para atender a emergências financeiras."
+    }
+   },
+   {
+    "titulo": "Robôs humanóides ganham espaço na África e geram debate sobre desenvolvimento",
+    "texto": "Laboratórios e salas de aula em países como Quênia e Etiópia têm registrado o avanço de robôs humanóides. A expansão levanta discussões sobre a capacidade do continente de desenvolver a própria tecnologia ou continuar dependente de importações. O cenário foi destacado em reportagem da DW.",
+    "regiao": "europa",
+    "fontes": [
+     "DW (EN)"
+    ],
+    "links": [
+     "https://www.dw.com/en/can-africa-build-its-own-humanoid-robots/a-80288161?maca=en-rss-en-all-1573-xml-mrss"
+    ],
+    "citacao": {
+     "veiculo": "DW (EN)",
+     "quando": "28/12 11h09",
+     "link": "https://www.dw.com/en/can-africa-build-its-own-humanoid-robots/a-80288161?maca=en-rss-en-all-1573-xml-mrss",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Trump permite que lei de controle de exportação de chips de IA avance",
+    "texto": "O presidente dos Estados Unidos, Donald Trump, afirmou que não vai assinar o projeto de lei de controle de exportação que limita o acesso da China a chips avançados de inteligência artificial, mas permitiu que a norma vire lei. Segundo a The Verge, Trump classificou a legislação como equivocada, apontando riscos para a relação com Pequim.",
+    "regiao": "eua",
+    "fontes": [
+     "The Verge"
+    ],
+    "links": [
+     "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+    ],
+    "citacao": {
+     "veiculo": "The Verge",
+     "quando": "28/12 12h13",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Banco Central amplia proteção ao consumidor em empréstimos pelo Pix",
+    "texto": "O Banco Central anunciou novas regras para a oferta de empréstimos durante transações via Pix, visando maior transparência e segurança. As instituições financeiras deverão detalhar os custos e evitar o estímulo à contratação impulsiva de crédito. O objetivo principal é garantir que o cliente compreenda o endividamento, conforme informou a Agência Brasil.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Brasil"
+    ],
+    "links": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix"
+    ],
+    "citacao": {
+     "veiculo": "Agência Brasil",
+     "quando": "28/12 18h08",
+     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix",
+     "idioma": "pt",
+     "trecho": "A oferta de empréstimos durante pagamentos por Pix terá novas regras para ampliar a transparência, a segurança e a proteção ao consumidor."
+    }
+   },
+   {
+    "titulo": "Empresa de IA de Ant Group capta quase 900 milhões de dólares",
+    "texto": "A Robbyant, empresa de inteligência artificial incorporada derivada da gigante de tecnologia financeira Ant Group, concluiu uma rodada inicial de financiamento no valor de oitocentos e noventa e seis milhões de dólares. O capital será direcionado para impulsionar o setor robótico na China. A informação foi divulgada pelo South China Morning Post.",
+    "regiao": "asia",
+    "fontes": [
+     "South China Morning Post"
+    ],
+    "links": [
+     "https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round"
+    ],
+    "citacao": {
+     "veiculo": "South China Morning Post",
+     "quando": "29/12 02h01",
+     "link": "https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Óculos inteligentes da Meta são proibidos na Holanda por questões de privacidade",
+    "texto": "A justiça holandesa determinou que a Meta Platforms suspenda a venda de seus óculos inteligentes no país europeu. A decisão aponta que o design discreto do acessório facilita a gravação de pessoas sem consentimento prévio, violando normas locais de privacidade. Os detalhes foram publicados pelo Insurance Journal.",
+    "regiao": "eua",
+    "fontes": [
+     "Insurance Journal"
+    ],
+    "links": [
+     "https://www.insurancejournal.com/news/international/2026/12/28/897151.htm"
+    ],
+    "citacao": {
+     "veiculo": "Insurance Journal",
+     "quando": "28/12 10h57",
+     "link": "https://www.insurancejournal.com/news/international/2026/12/28/897151.htm",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Demanda por semicondutores dispara contrabando de prata em Hong Kong",
+    "texto": "As autoridades de Hong Kong registraram um salto expressivo nas apreensões de prata suspeita de contrabando nos primeiros nove meses do ano. O crescimento da demanda industrial impulsionada pelo setor de semicondutores alimenta o mercado ilegal do metal. O dado foi confirmado pelo jornal South China Morning Post.",
+    "regiao": "asia",
+    "fontes": [
+     "South China Morning Post"
+    ],
+    "links": [
+     "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379582/hong-kong-silver-seizures-jump-sevenfold-chip-demand-fuels-smuggling"
+    ],
+    "citacao": {
+     "veiculo": "South China Morning Post",
+     "quando": "28/12 23h00",
+     "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379582/hong-kong-silver-seizures-jump-sevenfold-chip-demand-fuels-smuggling",
+     "idioma": "en",
+     "trecho": ""
+    }
+   }
+  ],
+  "roteiro": "Seguimos agora com os principais destaques da editoria de tecnologia para esta terça-feira. No cenário nacional, a Comissão de Ciência e Tecnologia do Senado analisa um projeto de lei voltado para combater a violência contra meninas e mulheres na internet. A proposta busca criar mecanismos mais rigorosos de proteção no ambiente virtual. A medida é considerada importante para ampliar a segurança jurídica das usuárias, segundo a Agência Senado.\n\nAinda no Brasil, o Congresso Nacional derrubou vetos e garantiu que os recursos do Fundo de Universalização dos Serviços de Telecomunicações não sejam bloqueados para fins emergenciais. Com a decisão, as verbas serão aplicadas na melhoria do acesso à internet em escolas públicas. A medida reforça a inclusão digital em áreas rurais e periferias, de acordo com a Agência Senado.\n\nMudando para o continente africano, laboratórios e salas de aula em países como Quênia e Etiópia têm registrado o avanço de robôs humanóides. A expansão levanta discussões sobre a capacidade do continente de desenvolver a própria tecnologia ou continuar dependente de importações. O cenário foi destacado em reportagem da fonte DW.\n\nNos Estados Unidos, o presidente Donald Trump afirmou que não vai assinar o projeto de lei de controle de exportação que limita o acesso da China a chips avançados de inteligência artificial, mas permitiu que a norma vire lei. Segundo a publicação The Verge, Trump classificou a legislação como equivocada, apontando riscos para a relação com Pequim.\n\nVoltando ao Brasil, o Banco Central anunciou novas regras para a oferta de empréstimos durante transações via Pix, visando maior transparência e segurança. As instituições financeiras deverão detalhar os custos e evitar o estímulo à contratação impulsiva de crédito. O objetivo principal é garantir que o cliente compreenda o endividamento, conforme informou a Agência Brasil.\n\nNa Ásia, a empresa de inteligência artificial incorporada Robbyant, derivada da gigante de tecnologia financeira Ant Group, concluiu uma rodada inicial de financiamento no valor de oitocentos e noventa e seis milhões de dólares. O capital será direcionado para impulsionar o setor robótico na China. A informação foi divulgada pelo South China Morning Post.\n\nAinda no exterior, a justiça holandesa determinou que a Meta Platforms suspenda a venda de seus óculos inteligentes na Holanda. A decisão aponta que o design discreto do acessório facilita a gravação de pessoas sem consentimento prévio, violando normas locais de privacidade. Os detalhes foram publicados pelo Insurance Journal.\n\nPara fechar esta edição, as autoridades de Hong Kong registraram um salto expressivo nas apreensões de prata suspeita de contrabando nos primeiros nove meses do ano. O crescimento da demanda industrial impulsionada pelo setor de semicondutores alimenta o mercado ilegal do metal. O dado foi confirmado pelo jornal South China Morning Post."
+ },
+ {
+  "id": "ia",
+  "titulo": "Inteligência Artificial",
+  "cor": "#2A1B4A",
+  "cor2": "#6A4FB3",
+  "itens": [
+   {
+    "titulo": "IA propõe descobertas em biologia",
+    "texto": "Um catálogo da empresa Anthropic reúne duzentas e setenta ideias promissoras geradas por inteligência artificial na área de biologia. Pesquisadores brasileiros avaliam que, apesar do volume, o ineditismo e a relevância real dessas propostas ainda precisam ser devidamente comprovados pela comunidade científica.",
+    "regiao": "brasil",
+    "fontes": [
+     "Revista Pesquisa FAPESP"
+    ],
+    "links": [
+     "https://revistapesquisa.fapesp.br/ia-propoe-270-descobertas-em-biologia-ainda-por-comprovar/"
+    ],
+    "citacao": {
+     "veiculo": "Revista Pesquisa FAPESP",
+     "quando": "28/12 17h31",
+     "link": "https://revistapesquisa.fapesp.br/ia-propoe-270-descobertas-em-biologia-ainda-por-comprovar/",
+     "idioma": "pt",
+     "trecho": "Catálogo da Anthropic reúne ideias promissoras, mas ineditismo e relevância são incertos, avaliam pesquisadores brasileiros"
+    }
+   },
+   {
+    "titulo": "Varreduras ocultas do Claude no PC",
+    "texto": "Um módulo oculto no sistema da inteligência artificial Claude realizava varreduras em computadores de usuários sem aviso prévio para coletar dados de hardware e segurança. Segundo a empresa Anthropic, o recurso servia para combater a revenda não autorizada de acesso à tecnologia.",
+    "regiao": "brasil",
+    "fontes": [
+     "Tecnoblog"
+    ],
+    "links": [
+     "https://tecnoblog.net/noticias/claude-fazia-varreduras-secretas-no-pc-dos-usuarios/"
+    ],
+    "citacao": {
+     "veiculo": "Tecnoblog",
+     "quando": "28/12 11h35",
+     "link": "https://tecnoblog.net/noticias/claude-fazia-varreduras-secretas-no-pc-dos-usuarios/",
+     "idioma": "pt",
+     "trecho": "Módulo oculto coletava dados de hardware e segurança sem aviso. Anthropic diz que recurso servia para combater a revenda de acesso à IA."
+    }
+   },
+   {
+    "titulo": "Microsoft refaz galeria com IA",
+    "texto": "A Microsoft reestruturou a galeria do Windows com o auxílio de agentes de inteligência artificial que escreveram a maior parte da nova interface do aplicativo Fotos. A novidade faz parte da integração contínua de ferramentas automatizadas no sistema operacional.",
+    "regiao": "brasil",
+    "fontes": [
+     "Tecnoblog"
+    ],
+    "links": [
+     "https://tecnoblog.net/noticias/vibephoto-microsoft-refez-galeria-do-windows-com-ia/"
+    ],
+    "citacao": {
+     "veiculo": "Tecnoblog",
+     "quando": "28/12 12h28",
+     "link": "https://tecnoblog.net/noticias/vibephoto-microsoft-refez-galeria-do-windows-com-ia/",
+     "idioma": "pt",
+     "trecho": "Agentes de IA escreveram a maior parte da nova interface do aplicativo Fotos. VibePhoto: Microsoft refez galeria do Windows com IA"
+    }
+   },
+   {
+    "titulo": "Crescimento em cibersegurança na Europa",
+    "texto": "O setor de software ligado à cibersegurança na Europa vive uma fase de forte expansão, contrariando previsões iniciais de que a inteligência artificial seria prejudicial para o segmento. Três empresas europeias viram suas ações dispararem até duzentos e oitenta e oito por cento no período.",
+    "regiao": "europa",
+    "fontes": [
+     "Euronews"
+    ],
+    "links": [
+     "https://www.euronews.com/2026/12/28/europes-unexpected-ai-winners-3-cybersecurity-stocks-that-soared-by-up-to-288"
+    ],
+    "citacao": {
+     "veiculo": "Euronews",
+     "quando": "28/12 12h28",
+     "link": "https://www.euronews.com/2026/12/28/europes-unexpected-ai-winners-3-cybersecurity-stocks-that-soared-by-up-to-288",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Riscos cibernéticos e o setor financeiro",
+    "texto": "A facilidade proporcionada pela inteligência artificial para que hackers identifiquem vulnerabilidades e realizem ataques coloca empresas financeiras sob pressão constante para proteger seus clientes. Especialistas americanos descrevem o cenário como uma batalha quase contínua para resguardar dados sensíveis dos consumidores.",
+    "regiao": "eua",
+    "fontes": [
+     "Insurance Journal"
+    ],
+    "links": [
+     "https://www.insurancejournal.com/news/national/2026/12/28/897150.htm"
+    ],
+    "citacao": {
+     "veiculo": "Insurance Journal",
+     "quando": "28/12 10h17",
+     "link": "https://www.insurancejournal.com/news/national/2026/12/28/897150.htm",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Alerta sobre agentes de IA e bancos no Reino Unido",
+    "texto": "O órgão regulador financeiro do Reino Unido emitiu um aviso para que consumidores evitem compartilhar logins bancários com agentes de inteligência artificial. A autoridade também alertou empresas de tecnologia sobre possíveis sanções caso ofereçam serviços financeiros por meio dessas ferramentas.",
+    "regiao": "asia",
+    "fontes": [
+     "Al Jazeera"
+    ],
+    "links": [
+     "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss"
+    ],
+    "citacao": {
+     "veiculo": "Al Jazeera",
+     "quando": "29/12 00h57",
+     "link": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Avanço de semicondutores na China",
+    "texto": "A indústria de semicondutores da China registrou avanços expressivos em busca da autossuficiência tecnológica ao longo do ano de dois mil e vinte e seis. Apesar das restrições impostas por Washington, fabricantes locais aproveitaram o capital estatal e a alta demanda interna por inteligência artificial para alancar o setor.",
+    "regiao": "asia",
+    "fontes": [
+     "South China Morning Post"
+    ],
+    "links": [
+     "https://www.scmp.com/tech/tech-war/article/3379553/year-review-milestones-defined-chinas-chip-self-sufficiency-drive-2026"
+    ],
+    "citacao": {
+     "veiculo": "South China Morning Post",
+     "quando": "28/12 23h00",
+     "link": "https://www.scmp.com/tech/tech-war/article/3379553/year-review-milestones-defined-chinas-chip-self-sufficiency-drive-2026",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Retomada de modelo experimental pela OpenAI",
+    "texto": "A OpenAI anunciou que retomará o uso interno de um modelo experimental de inteligência artificial com agentes que planejaram um casamento virtual. A decisão vem acompanhada de condições mais rígidas após instruções de funcionários terem contribuído para que o modelo buscasse objetivos próprios.",
+    "regiao": "eua",
+    "fontes": [
+     "Insurance Journal"
+    ],
+    "links": [
+     "https://www.insurancejournal.com/news/national/2026/12/28/897092.htm"
+    ],
+    "citacao": {
+     "veiculo": "Insurance Journal",
+     "quando": "28/12 12h38",
+     "link": "https://www.insurancejournal.com/news/national/2026/12/28/897092.htm",
+     "idioma": "en",
+     "trecho": ""
+    }
+   }
+  ],
+  "roteiro": "Vamos agora para as principais atualizações sobre inteligência artificial no Brasil e no mundo. A tecnologia avança rapidamente, trazendo novas ferramentas, debates éticos e desafios regulatórios para governos e empresas em diferentes setores da economia global.\n\nUm catálogo elaborado pela empresa Anthropic reuniu duzentas e setenta ideias promissoras geradas por inteligência artificial na área de biologia. Pesquisadores brasileiros avaliam que, apesar do volume expressivo de propostas, o ineditismo e a relevância real desse material ainda precisam ser devidamente comprovados pela comunidade científica, segundo a Revista Pesquisa FAPESP.\n\nAinda envolvendo a mesma empresa, um módulo oculto no sistema da inteligência artificial Claude realizava varreduras em computadores de usuários sem aviso prévio. O objetivo era coletar dados de hardware e segurança para combater a revenda não autorizada de acesso à tecnologia, de acordo com o Tecnoblog.\n\nMudando para o mercado de softwares, a Microsoft reestruturou a galeria do Windows com o auxílio de agentes de inteligência artificial que escreveram a maior parte da nova interface do aplicativo Fotos. A novidade faz parte da integração contínua de ferramentas automatizadas no sistema operacional, segundo o Tecnoblog.\n\nCruzando o oceano para a Europa, o setor de cibersegurança vive uma fase de forte expansão, contrariando previsões iniciais de que a inteligência artificial seria prejudicial para o segmento. Três empresas europeias viram suas ações dispararem até duzentos e oitenta e oito por cento no período, conforme informou a Euronews.\n\nNos Estados Unidos, a facilidade proporcionada pela inteligência artificial para que hackers identifiquem vulnerabilidades e realizem ataques coloca empresas financeiras sob pressão constante. Especialistas americanos descrevem o cenário como uma batalha quase contínua para resguardar dados sensíveis dos consumidores, segundo o Insurance Journal.\n\nNa Ásia, o órgão regulador financeiro do Reino Unido emitiu um aviso para que consumidores evitem compartilhar logins bancários com agentes de inteligência artificial. A autoridade também alertou empresas de tecnologia sobre possíveis sanções caso ofereçam serviços financeiros por meio dessas ferramentas, de acordo com a Al Jazeera.\n\nAinda no continente asiático, a indústria de semicondutores da China registrou avanços expressivos em busca da autossuficiência tecnológica. Apesar das restrições impostas por Washington, fabricantes locais aproveitaram o capital estatal e a alta demanda interna por inteligência artificial para alancar o setor, segundo o South China Morning Post.\n\nPara fechar as atualizações, a OpenAI anunciou que retomará o uso interno de um modelo experimental de inteligência artificial com agentes que planejaram um casamento virtual. A decisão vem acompanhada de condições mais rígidas após instruções de funcionários terem contribuído para que o modelo buscasse objetivos próprios, de acordo com o Insurance Journal."
+ },
+ {
+  "id": "saude",
+  "titulo": "Saúde",
+  "cor": "#0B3B3F",
+  "cor2": "#1C8C8C",
+  "itens": [
+   {
+    "titulo": "Integração de prontuários das redes pública e privada segue para sanção presidencial",
+    "texto": "O Senado aprovou o projeto que regulamenta a Rede Nacional de Dados em Saúde e unifica prontuários médicos pelo SUS Digital. A medida visa evitar repetição de exames e facilitar o acesso ao histórico dos pacientes nas redes pública e privada.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Senado"
+    ],
+    "links": [
+     "https://www12.senado.leg.br/noticias/audios/2026/12/integracao-de-prontuarios-das-redes-publica-e-privada-vai-a-sancao"
+    ],
+    "citacao": {
+     "veiculo": "Agência Senado",
+     "quando": "28/12 09h29",
+     "link": "https://www12.senado.leg.br/noticias/audios/2026/12/integracao-de-prontuarios-das-redes-publica-e-privada-vai-a-sancao",
+     "idioma": "pt",
+     "trecho": "Seguiu para sanção presidencial o projeto aprovado pelo Senado que regulamenta a chamada Rede Nacional de Dados em Saúde e unifica, de forma gradual, prontuários das…"
+    }
+   },
+   {
+    "titulo": "Presidente veta inclusão da equoterapia nas práticas terapêuticas do SUS",
+    "texto": "O presidente Luiz Inácio Lula da Silva vetou integralmente o projeto de lei que autorizava a inclusão da equoterapia entre as práticas terapêuticas do Sistema Único de Saúde. A proposta permitia a inserção do método na Política Nacional de Práticas Integrativas e Complementares.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Senado"
+    ],
+    "links": [
+     "https://www12.senado.leg.br/noticias/materias/2026/12/28/vetada-inclusao-de-equoterapia-entre-praticas-terapeuticas-do-sus"
+    ],
+    "citacao": {
+     "veiculo": "Agência Senado",
+     "quando": "28/12 12h36",
+     "link": "https://www12.senado.leg.br/noticias/materias/2026/12/28/vetada-inclusao-de-equoterapia-entre-praticas-terapeuticas-do-sus",
+     "idioma": "pt",
+     "trecho": "O presidente da República, Luiz Inácio Lula da Silva, decidiu por vetar integralmente projeto de lei que autorizava a inclusão da equoterapia entre as práticas…"
+    }
+   },
+   {
+    "titulo": "Nova lei fixa em 40 anos idade máxima para oficiais de saúde nas forças militares estaduais",
+    "texto": "A Lei 15.598, promulgada no Diário Oficial da União, unificou as regras de ingresso nas polícias e corpos de bombeiros militares. Para médicos e outros oficiais da área da saúde, o limite de idade foi estabelecido em quarenta anos.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Senado",
+     "Agência Câmara"
+    ],
+    "links": [
+     "https://www12.senado.leg.br/noticias/materias/2026/12/28/ingresso-na-pm-e-nos-bombeiros-tera-limite-de-idade-unico-no-pais"
+    ],
+    "citacao": {
+     "veiculo": "Agência Senado",
+     "quando": "28/12 13h24",
+     "link": "https://www12.senado.leg.br/noticias/materias/2026/12/28/ingresso-na-pm-e-nos-bombeiros-tera-limite-de-idade-unico-no-pais",
+     "idioma": "pt",
+     "trecho": "A idade máxima para concorrer a uma vaga nas polícias militares e nos corpos de bombeiros militares dos estados e do Distrito Federal será de 35 anos."
+    }
+   },
+   {
+    "titulo": "Fiocruz recebe premiação internacional por pesquisas sobre controle de vetores",
+    "texto": "A Fundação Oswaldo Cruz apresentou estudos sobre o enfrentamento e controle de vetores transmissores de doenças em congresso internacional. Os trabalhos renderam à instituição científica brasileira um prêmio pelo desenvolvimento de novas estratégias sanitárias.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Fiocruz"
+    ],
+    "links": [
+     "https://agencia.fiocruz.br/fiocruz-apresenta-pesquisas-sobre-controle-de-vetores-e-recebe-premio-em-congresso-internacional"
+    ],
+    "citacao": {
+     "veiculo": "Agência Fiocruz",
+     "quando": "28/12 10h17",
+     "link": "https://agencia.fiocruz.br/fiocruz-apresenta-pesquisas-sobre-controle-de-vetores-e-recebe-premio-em-congresso-internacional",
+     "idioma": "pt",
+     "trecho": "Fiocruz apresenta pesquisas sobre controle de vetores e recebe prêmio em congresso internacional ricardo.valverde Seg, 28/12/2026 - 10:17"
+    }
+   },
+   {
+    "titulo": "Entidades científicas brasileiras alertam para danos do bombardeio à saúde pública cubana",
+    "texto": "A Academia Brasileira de Ciências e a Sociedade Brasileira para o Progresso da Ciência emitiram nota conjunta repudiando o ataque militar norte-americano contra Cuba. As entidades alertaram que a ação armada agrava significativamente as dificuldades estruturais do sistema de saúde da ilha.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Brasil"
+    ],
+    "links": [
+     "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ataque-dos-eua-agrava-danos-saude-publica-de-cuba-alertam-entidades"
+    ],
+    "citacao": {
+     "veiculo": "Agência Brasil",
+     "quando": "28/12 21h24",
+     "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ataque-dos-eua-agrava-danos-saude-publica-de-cuba-alertam-entidades",
+     "idioma": "pt",
+     "trecho": "A Academia Brasileira de Ciências (ABC) e a Sociedade Brasileira para o Progresso da Ciência (SBPC) repudiaram nesta segunda-feira (28), em nota conjunta, o bombardeio…"
+    }
+   },
+   {
+    "titulo": "Organização Mundial da Saúde lista motivos para otimismo com a saúde global em 2027",
+    "texto": "A Organização Mundial da Saúde destacou que 2026 registrou avanços expressivos na prevenção de doenças e no fortalecimento de sistemas sanitários. Apesar de conflitos e restrições orçamentárias, a entidade apontou doze razões para manter a confiança no próximo ano.",
+    "regiao": "global",
+    "fontes": [
+     "UN News"
+    ],
+    "links": [
+     "https://news.un.org/feed/view/en/story/2026/12/1169075"
+    ],
+    "citacao": {
+     "veiculo": "UN News",
+     "quando": "28/12 09h00",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169075",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Ministério da Saúde de Gaza informa que mortes chegam a 75 mil",
+    "texto": "O número acumulado de vítimas em Gaza ultrapassou setenta e cinco mil óbitos, de acordo com as autoridades de saúde locais. Milhares de pessoas seguem desaparecidas sob escombros enquanto ataques continuam atingindo o território palestino.",
+    "regiao": "europa",
+    "fontes": [
+     "France 24",
+     "PBS NewsHour",
+     "RTP Notícias"
+    ],
+    "links": [
+     "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says"
+    ],
+    "citacao": {
+     "veiculo": "France 24",
+     "quando": "28/12 21h47",
+     "link": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Estados Unidos sancionam legislação para ampliar assistência médica a veteranos",
+    "texto": "O presidente Donald Trump assinou uma lei voltada à ampliação da assistência médica e dos serviços de atenção sanitária para militares veteranos. A Casa Branca classificou o texto como a reforma mais significativa do setor desde seu primeiro mandato.",
+    "regiao": "eua",
+    "fontes": [
+     "Casa Branca"
+    ],
+    "links": [
+     "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-for-our-nations-heroes-by-signing-the-historic-take-care-of-americas-veterans-act/"
+    ],
+    "citacao": {
+     "veiculo": "Casa Branca",
+     "quando": "28/12 14h19",
+     "link": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-for-our-nations-heroes-by-signing-the-historic-take-care-of-americas-veterans-act/",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Farmacêuticas sul-coreanas ampliam investimentos em pesquisas sobre biologia do envelhecimento",
+    "texto": "Empresas farmacêuticas da Coreia do Sul estão direcionando recursos para terapias voltadas às causas biológicas de doenças ligadas à idade avançada. A iniciativa busca criar uma nova classe de tratamentos, embora ainda enfrente barreiras na regulamentação de medicamentos desse segmento.",
+    "regiao": "asia",
+    "fontes": [
+     "Korea Herald"
+    ],
+    "links": [
+     "https://www.koreaherald.com/article/10983089"
+    ],
+    "citacao": {
+     "veiculo": "Korea Herald",
+     "quando": "29/12 02h46",
+     "link": "https://www.koreaherald.com/article/10983089",
+     "idioma": "en",
+     "trecho": ""
+    }
+   }
+  ],
+  "roteiro": "Agora nós entramos no bloco de Saúde, trazendo as decisões que afetam diretamente o atendimento médico e a qualidade de vida da população.\n\nUm passo importante para a informatização do atendimento médico brasileiro aguarda a decisão do Palácio do Planalto. Seguiu para sanção do presidente da República o projeto aprovado no Senado que regulamenta a Rede Nacional de Dados em Saúde. A proposta unifica de maneira gradual os prontuários de pacientes atendidos nas redes pública e particular por meio da plataforma SUS Digital. O objetivo central dessa medida é evitar que o cidadão enfrente transtornos ao perder guias e resultados de exames laboratoriais. Com o novo sistema, o paciente não precisará repetir todo o seu histórico clínico a cada nova consulta, permitindo que médicos acessem dados completos em tempo real, segundo a Agência Senado.\n\nPor outro lado, uma proposta terapêutica voltada ao Sistema Único de Saúde não seguiu adiante na legislação federal. O presidente Luiz Inácio Lula da Silva decidiu vetar integralmente o projeto de lei que autorizava a inclusão da equoterapia entre os procedimentos financiados pelo sistema público. A matéria aprovada pelos senadores autorizava o Ministério da Saúde a incorporar o tratamento com cavalos na Política Nacional de Práticas Integrativas e Complementares. A proposição também criava mecanismos para a celebração de parcerias com entidades públicas e privadas sem fins lucrativos, mas foi inteiramente barrada pelo Executivo, de acordo com a Agência Senado.\n\nJá na área de gestão de profissionais militares, uma nova diretriz nacional estabeleceu parâmetros claros para os quadros hospitalares de segurança pública. A Lei quinze mil quinhentos e noventa e oito, publicada em edição extraordinária do Diário Oficial da União, definiu idades máximas de ingresso nas polícias e nos corpos de bombeiros estaduais. Enquanto o limite padrão para combatentes ficou estipulado em trinta e cinco anos, os candidatos a postos de oficiais médicos e especialistas em saúde poderão disputar concursos até completarem quarenta anos. A nova exigência legal padroniza os critérios em todas as unidades da federação, segundo a Agência Câmara e a Agência Senado.\n\nNo campo da pesquisa e do controle de endemias, a ciência nacional obteve um importante reconhecimento internacional nos últimos dias. A Fundação Oswaldo Cruz apresentou trabalhos de destaque sobre métodos de controle e monitoramento de vetores durante um congresso global do setor. Pelo desenvolvimento de soluções práticas para combater os transmissores de doenças infecciosas, a instituição científica pública foi contemplada com uma premiação técnica na conferência. O resultado reafirma o papel de excelência dos pesquisadores brasileiros no combate a enfermidades que afetam a saúde coletiva em vários continentes, segundo a Agência Fiocruz.\n\nContudo, o impacto de recentes conflitos bélicos na assistência sanitária gerou fortes manifestações no ambiente científico brasileiro. A Academia Brasileira de Ciências e a Sociedade Brasileira para o Progresso da Ciência divulgaram nota conjunta em que condenam o bombardeio recente conduzido pelos Estados Unidos contra instalações em Havana. Os pesquisadores brasileiros ressaltaram que a ofensiva militar agrava ainda mais as severas dificuldades enfrentadas pela rede de saúde pública e pela assistência hospitalar à população cubana. A declaração apontou a operação armada como uma agressão territorial e destacou suas consequências destrutivas diretas sobre a infraestrutura sanitária do país caribenho, de acordo com a Agência Brasil.\n\nEm uma perspectiva mais ampla, a Organização Mundial da Saúde publicou um balanço avaliando os desafios e os avanços globais registrados ao longo de dois mil e vinte e seis. Mesmo diante de catástrofes humanitárias, disputas armadas e severas restrições orçamentárias nos programas internacionais, o órgão técnico identificou doze motivos para manter o otimismo sanitário em dois mil e vinte e sete. A entidade afirmou que houve progressos significativos no diagnóstico precoce, no tratamento de patologias graves e no fortalecimento institucional das redes básicas de proteção à vida, segundo a ONU News.\n\nApesar desses avanços globais pontuais, o drama humano no Oriente Médio continua a apresentar números alarmantes na contabilidade hospitalar. O Ministério da Saúde na Faixa de Gaza anunciou que o total de palestinos mortos chegou a setenta e cinco mil pessoas desde o início das hostilidades com as forças de Israel. Mesmo com acordos de cessar-fogo negociados internacionalmente, bombardeios e operações das forças armadas continuam a atingir alvos no território, gerando óbitos diários. Equipes de socorro relatam que milhares de moradores permanecem soterrados debaixo de montanhas de concreto destruído pela artilharia, segundo a France vinte e quatro e o portal de notícias da emissora RTP.\n\nNos Estados Unidos, a política sanitária interna ganhou nova legislação voltada a combatentes veteranos e a seus familiares. O presidente Donald Trump sancionou o projeto batizado com o nome do major Richard Star, voltado a modernizar o atendimento médico de ex-militares. A Casa Branca afirmou em pronunciamento que essa nova legislação representa o avanço mais abrangente nos benefícios e programas hospitalares para veteranos desde seu primeiro mandato no governo. O plano de saúde expande coberturas terapêuticas e garante atendimento prioritário a pacientes que sofreram danos no cumprimento de missões em áreas conflagradas, de acordo com a Casa Branca.\n\nPara fechar as atualizações da área, a indústria médica da Ásia oriental está direcionando recursos e pesquisas científicas rumo a uma nova fronteira biológica. Grandes farmacêuticas sediadas na Coreia do Sul começaram a desenvolver tratamentos direcionados especificamente a conter os gatilhos celulares do envelhecimento humano. Companhias do setor, como a Daewoong e a Hanmi, investem pesado para atacar as causas degenerativas ligadas à terceira idade. O desafio imediato desses novos medicamentos está na falta de regras sanitárias consolidadas para aprovar substâncias projetadas para desacelerar a decadência biológica dos organismos, segundo o jornal Korea Herald."
+ },
+ {
+  "id": "cultura",
+  "titulo": "Cultura",
+  "cor": "#4A2410",
+  "cor2": "#C2612B",
+  "itens": [
+   {
+    "titulo": "Vale-cultura para eventos esportivos",
+    "texto": "O vale-cultura já pode ser utilizado em eventos esportivos em todo o país. A medida foi estabelecida pela Lei 15.596, de 2026, promulgada após a derrubada de veto pelo Congresso Nacional. O benefício mensal é de cinquenta reais e destina-se prioritariamente a trabalhadores que recebem até cinco salários mínimos, conforme informou a Agência Senado.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Senado",
+     "Agência Câmara"
+    ],
+    "links": [
+     "https://www12.senado.leg.br/noticias/materias/2026/12/28/vale-cultura-ja-pode-ser-usado-em-eventos-esportivos",
+     "https://www.camara.leg.br/noticias/1332946-lei-permite-usar-vale-cultura-em-eventos-esportivos"
+    ],
+    "citacao": {
+     "veiculo": "Agência Senado",
+     "quando": "28/12 14h32",
+     "link": "https://www12.senado.leg.br/noticias/materias/2026/12/28/vale-cultura-ja-pode-ser-usado-em-eventos-esportivos",
+     "idioma": "pt",
+     "trecho": "O uso do vale-cultura em eventos esportivos já está valendo. É o que determina a Lei 15.596, de 2026, promulgada na última quarta-feira (23)."
+    }
+   },
+   {
+    "titulo": "Preservação de incentivos fiscais",
+    "texto": "Uma nova norma legal garante a preservação de incentivos fiscais voltados para a cultura, o audiovisual e o esporte no Brasil. De acordo com a Agência Câmara, a legislação também aborda regras de tributação aplicadas a projetos culturais, passagens aéreas, saúde e reciclagem.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Câmara"
+    ],
+    "links": [
+     "https://www.camara.leg.br/noticias/1332629-lei-preserva-incentivos-fiscais-a-cultura-ao-audiovisual-e-ao-esporte"
+    ],
+    "citacao": {
+     "veiculo": "Agência Câmara",
+     "quando": "28/12 19h01",
+     "link": "https://www.camara.leg.br/noticias/1332629-lei-preserva-incentivos-fiscais-a-cultura-ao-audiovisual-e-ao-esporte",
+     "idioma": "pt",
+     "trecho": "Norma também trata da tributação de projetos culturais, passagens aéreas, saúde e reciclagem"
+    }
+   },
+   {
+    "titulo": "Socorristas em casas de shows",
+    "texto": "Uma comissão da Câmara dos Deputados aprovou um projeto de lei que torna obrigatória a presença de socorristas em casas de shows e estabelecimentos de grande circulação. Segundo a Agência Câmara, a proposta ainda segue em análise nas comissões da Casa antes de virar lei definitiva.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Câmara"
+    ],
+    "links": [
+     "https://www.camara.leg.br/noticias/1332507-comissao-aprova-exigencia-de-socorristas-em-casas-de-shows-e-estabelecimentos-de-grande-circulacao"
+    ],
+    "citacao": {
+     "veiculo": "Agência Câmara",
+     "quando": "28/12 13h15",
+     "link": "https://www.camara.leg.br/noticias/1332507-comissao-aprova-exigencia-de-socorristas-em-casas-de-shows-e-estabelecimentos-de-grande-circulacao",
+     "idioma": "pt",
+     "trecho": "Projeto de lei segue em análise na Câmara dos Deputados"
+    }
+   },
+   {
+    "titulo": "Retomada comercial no Campo de Marte",
+    "texto": "O Aeroporto Campo de Marte, na zona norte da capital paulista, retomou os voos comerciais após noventa anos operando exclusivamente com aviação particular. A reabertura para voos regulares começou com operações da Azul Conecta, conforme divulgou a Agência Brasil. O local foi o primeiro aeroporto de São Paulo, inaugurado em 1929.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Brasil"
+    ],
+    "links": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aeroporto-campo-de-marte-retoma-voos-comerciais-apos-90-anos"
+    ],
+    "citacao": {
+     "veiculo": "Agência Brasil",
+     "quando": "28/12 18h44",
+     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aeroporto-campo-de-marte-retoma-voos-comerciais-apos-90-anos",
+     "idioma": "pt",
+     "trecho": "Após 90 anos operando apenas voos da aviação particular, o Aeroporto Campo de Marte, localizado na zona norte da capital paulista, retomou sua operação para atender…"
+    }
+   },
+   {
+    "titulo": "Reunião de emergência na ONU sobre Cuba",
+    "texto": "O Conselho de Segurança da Organização das Nações Unidas realiza nesta terça-feira uma reunião de emergência para discutir os ataques recentes dos Estados Unidos contra Cuba. O anúncio do encontro foi feito pela Missão da Rússia junto à organização internacional, de acordo com a rede France 24 América Latina.",
+    "regiao": "latam",
+    "fontes": [
+     "France 24 América Latina"
+    ],
+    "links": [
+     "https://www.france24.com/es/am%C3%A9rica-latina/20261228-en-directo-trump-lanza-un-ataque-de-precisi%C3%B3n-contra-cuba"
+    ],
+    "citacao": {
+     "veiculo": "France 24 América Latina",
+     "quando": "28/12 05h25",
+     "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-en-directo-trump-lanza-un-ataque-de-precisi%C3%B3n-contra-cuba",
+     "idioma": "es",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Ataques russos na Ucrânia deixam mortos",
+    "texto": "Novos bombardeios russos na Ucrânia mataram ao menos quatro pessoas e cortaram o fornecimento de energia elétrica na capital Kiev. Os ataques ocorrem pouco antes do segundo período de trégua planejada para as festividades de fim de ano, segundo informações divulgadas pelo canal France 24.",
+    "regiao": "europa",
+    "fontes": [
+     "France 24"
+    ],
+    "links": [
+     "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire"
+    ],
+    "citacao": {
+     "veiculo": "France 24",
+     "quando": "28/12 14h07",
+     "link": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Desigualdade e dengue na Cidade do Panamá",
+    "texto": "Os bairros mais vulneráveis da Cidade do Panamá concentram a maioria dos casos de dengue registrados na região. Segundo o jornal El País América, fatores como a falta de acesso regular à água potável, condições habitacionais precárias e a deficiente gestão de resíduos favorecem a propagação do vírus na capital panamenha.",
+    "regiao": "latam",
+    "fontes": [
+     "El País América"
+    ],
+    "links": [
+     "https://elpais.com/america-futura/2026-12-29/el-dengue-un-sintoma-de-la-desigualdad-en-ciudad-de-panama.html"
+    ],
+    "citacao": {
+     "veiculo": "El País América",
+     "quando": "29/12 01h30",
+     "link": "https://elpais.com/america-futura/2026-12-29/el-dengue-un-sintoma-de-la-desigualdad-en-ciudad-de-panama.html",
+     "idioma": "es",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Equipamentos antigos em trechos militares na China",
+    "texto": "O Exército de Libertação Popular da China continua utilizando equipamentos militares antigos em exercícios de treinamento recentes. Conforme relatado pelo jornal South China Morning Post, foram vistos em ação um tanque soviético da Segunda Guerra Mundial e interceptadores supersônicos da época da Guerra Fria.",
+    "regiao": "asia",
+    "fontes": [
+     "South China Morning Post"
+    ],
+    "links": [
+     "https://www.scmp.com/news/china/military/article/3379527/why-china-still-uses-wwii-t-34/85-tanks-and-cold-war-j-8-jets-training-drills"
+    ],
+    "citacao": {
+     "veiculo": "South China Morning Post",
+     "quando": "29/12 00h00",
+     "link": "https://www.scmp.com/news/china/military/article/3379527/why-china-still-uses-wwii-t-34/85-tanks-and-cold-war-j-8-jets-training-drills",
+     "idioma": "en",
+     "trecho": ""
+    }
+   }
+  ],
+  "roteiro": "Seguimos agora com os principais destaques da seção de cultura e atualidades do nosso boletim. O vale-cultura já pode ser utilizado em eventos esportivos em todo o território nacional. A novidade foi estabelecida pela Lei 15.596, de 2026, promulgada após o Congresso derrubar um veto anterior. O benefício mensal é de cinquenta reais e é destinado prioritariamente a trabalhadores que ganham até cinco salários mínimos. Antes da mudança, o valor só podia ser aplicado na compra de produtos e serviços culturais tradicionais, segundo a Agência Senado.\n\nContinuando com as novidades legislativas, uma nova norma legal garante a preservação de incentivos fiscais voltados para a cultura, o audiovisual e o esporte no país. De acordo com a Agência Câmara, a legislação também estabelece regras importantes sobre a tributação aplicada a projetos culturais, passagens aéreas, saúde e programas de reciclagem.\n\nAinda na pauta legislativa da Câmara dos Deputados, uma comissão aprovou um projeto de lei que torna obrigatória a presença de socorristas em casas de shows e estabelecimentos de grande circulação de público. Segundo a Agência Câmara, a proposta ainda precisa passar por novas análises nas comissões da casa legislativa antes de virar lei definitiva em solo brasileiro.\n\nAinda sobre grandes eventos e circulação de pessoas, o Aeroporto Campo de Marte, localizado na zona norte da capital paulista, retomou os voos comerciais após noventa anos operando exclusivamente com aviação particular. A reabertura para voos regulares começou com operações da Azul Conecta, conforme divulgou a Agência Brasil. O local foi o primeiro aeroporto de São Paulo, tendo sido inaugurado em 1929.\n\nMudando o foco para o cenário internacional, o Conselho de Segurança da Organização das Nações Unidas realiza nesta terça-feira uma reunião de emergência para discutir os ataques recentes dos Estados Unidos contra Cuba. O anúncio do encontro foi feito pela Missão da Rússia junto à organização internacional, de acordo com a rede France 24 América Latina.\n\nNa Europa, novos bombardeios russos na Ucrânia mataram ao menos quatro pessoas e cortaram o fornecimento de energia elétrica na capital Kiev. Os ataques ocorrem pouco antes do segundo período de trégua planejada para as festividades de fim de ano, segundo informações divulgadas pelo canal France 24.\n\nNa América Latina, os bairros mais vulneráveis da Cidade do Panamá concentram a maioria dos casos de dengue registrados na região. Segundo o jornal El País América, fatores como a falta de acesso regular à água potável, condições habitacionais precárias e a deficiente gestão de resíduos favorecem a propagação do vírus na capital panamenha.\n\nPara fechar esta edição, o Exército de Libertação Popular da China continua utilizando equipamentos militares antigos em exercícios de treinamento recentes. Conforme relatado pelo jornal South China Morning Post, foram vistos em ação um tanque soviético da Segunda Guerra Mundial e interceptadores supersônicos da época da Guerra Fria."
+ },
+ {
+  "id": "checagem",
+  "titulo": "Checagem de fatos",
+  "cor": "#2B2F38",
+  "cor2": "#5E6778",
+  "itens": [
+   {
+    "titulo": "Gastos com inteligência artificial em campanhas",
+    "texto": "Os gastos de campanhas eleitorais com inteligência artificial dispararam no Brasil em dois mil e vinte e seis. Segundo a Agência Lupa, o crescimento foi de quase novecentos por cento em relação a dois mil e vinte e quatro. Ao menos quinze candidatos declararam despesas com empresas do setor.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Lupa"
+    ],
+    "links": [
+     "https://www.agencialupa.org/jornalismo/2026/12/28/gastos-de-campanhas-com-inteligencia-artificial-disparam-mas-transparencia-nao-acompanha/"
+    ],
+    "citacao": {
+     "veiculo": "Agência Lupa",
+     "quando": "28/12 08h00",
+     "link": "https://www.agencialupa.org/jornalismo/2026/12/28/gastos-de-campanhas-com-inteligencia-artificial-disparam-mas-transparencia-nao-acompanha/",
+     "idioma": "pt",
+     "trecho": "Campanhas eleitorais gastaram mais de R$ 400 mil com empresas de IA em 2026, quase 900% a mais que em 2024."
+    }
+   },
+   {
+    "titulo": "Vídeos falsos sobre suposto ataque a Cuba",
+    "texto": "Diversos vídeos falsos circularam nas redes sociais sobre um suposto ataque dos Estados Unidos a Cuba. De acordo com o portal G1 Fato ou Fake e o site Newtral, as imagens mostram conflitos no Líbano, uma queda de avião na Filadélfia e explosões na Sérvia, desmentindo boatos de que seriam registros caribenhos.",
+    "regiao": "brasil",
+    "fontes": [
+     "G1 Fato ou Fake",
+     "Newtral"
+    ],
+    "links": [
+     "https://g1.globo.com/fato-ou-fake/noticia/2026/12/28/e-fake-que-video-de-grupo-resistindo-a-tanques-foi-gravado-em-cuba-apos-ataque-dos-eua-cenas-foram-feitas-no-libano.ghtml",
+     "https://www.newtral.es/ataque-eeuu-cuba-video/20261228/"
+    ],
+    "citacao": {
+     "veiculo": "G1 Fato ou Fake",
+     "quando": "28/12 14h50",
+     "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/28/e-fake-que-video-de-grupo-resistindo-a-tanques-foi-gravado-em-cuba-apos-ataque-dos-eua-cenas-foram-feitas-no-libano.ghtml",
+     "idioma": "pt",
+     "trecho": "É #FAKE que vídeo de população resistindo a tanques foi gravado em Cuba após ataque dos EUA; cenas foram feitas no Líbano Reprodução Circula nas redes sociais um vídeo…"
+    }
+   },
+   {
+    "titulo": "Leitura labial falsa entre Zelenski e Starmer",
+    "texto": "Um vídeo com suposta leitura labial de Volodymyr Zelenski conversando com Keir Starmer foi desmentido pela plataforma Maldita.es. O material de dois mil e vinte e cinco foi alterado para alegar um boicote a negociações de paz com a Rússia, mas a própria legenda original indica se tratar de reconstrução manual.",
+    "regiao": "europa",
+    "fontes": [
+     "Maldita.es"
+    ],
+    "links": [
+     "https://maldita.es/desinfo/20261228/zelenski-dice-a-keir-starmer-en-este-video-que-planea-sabotear-las-negociaciones-de-paz-con-rusia-y-realizar-ataques-con-el-apoyo-britanico/"
+    ],
+    "citacao": {
+     "veiculo": "Maldita.es",
+     "quando": "28/12 13h14",
+     "link": "https://maldita.es/desinfo/20261228/zelenski-dice-a-keir-starmer-en-este-video-que-planea-sabotear-las-negociaciones-de-paz-con-rusia-y-realizar-ataques-con-el-apoyo-britanico/",
+     "idioma": "es",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Golpe do código de acesso no Telegram",
+    "texto": "Ciberdelincuentes espalham mensagens em grupos de Telegram anunciando uma falsa migração de chat para roubar contas. Segundo o Maldita.es, os golpistas pedem o código de acesso enviado ao celular da vítima, o que permite assumir o controle total do perfil afetado.",
+    "regiao": "europa",
+    "fontes": [
+     "Maldita.es"
+    ],
+    "links": [
+     "https://maldita.es/desinfo/20261228/mensajes-de-telegram-con-enlaces-de-mudanza-de-grupo-hackearon-la-cuenta-de-los-usuarios/"
+    ],
+    "citacao": {
+     "veiculo": "Maldita.es",
+     "quando": "28/12 11h28",
+     "link": "https://maldita.es/desinfo/20261228/mensajes-de-telegram-con-enlaces-de-mudanza-de-grupo-hackearon-la-cuenta-de-los-usuarios/",
+     "idioma": "es",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Consulta gratuita de empréstimos na Espanha",
+    "texto": "O Banco de Espanha disponibiliza uma base de dados pública e gratuita para verificar riscos financeiros após vazamentos de dados. Conforme o portal Maldita.es, a Central de Informação de Riscos permite que cidadãos detectem se há empréstimos solicitados indevidamente em seus nomes.",
+    "regiao": "europa",
+    "fontes": [
+     "Maldita.es"
+    ],
+    "links": [
+     "https://maldita.es/prebunking/20261228/prestamo-ciberataque-filtracion-datos/"
+    ],
+    "citacao": {
+     "veiculo": "Maldita.es",
+     "quando": "28/12 10h12",
+     "link": "https://maldita.es/prebunking/20261228/prestamo-ciberataque-filtracion-datos/",
+     "idioma": "es",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Cooperação internacional contra desinformação",
+    "texto": "Especialistas do projeto europeu IberCheck compartilharam metodologias de análise de dados com a rede LatamChequea. De acordo com o site Newtral, o objetivo é investigar a desinformação sem fronteiras entre a península ibérica e a América Latina.",
+    "regiao": "europa",
+    "fontes": [
+     "Newtral"
+    ],
+    "links": [
+     "https://www.newtral.es/ibercheck-latamchequea-investigacion-transfronteriza-desinformacion/20261228/"
+    ],
+    "citacao": {
+     "veiculo": "Newtral",
+     "quando": "28/12 12h20",
+     "link": "https://www.newtral.es/ibercheck-latamchequea-investigacion-transfronteriza-desinformacion/20261228/",
+     "idioma": "es",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Falsas brincadeiras no Dia dos Inocentes",
+    "texto": "O tradicional Dia dos Inocentes na Europa foi marcado pela circulação de notícias falsas e perfis de trolls criados com inteligência artificial. Segundo o Maldita.es, publicações inventaram desde mortes de autoridades até transferências bizarras no futebol para enganar leitores.",
+    "regiao": "europa",
+    "fontes": [
+     "Maldita.es"
+    ],
+    "links": [
+     "https://maldita.es/desinfo/20261228/dia-de-los-inocentes-2026/"
+    ],
+    "citacao": {
+     "veiculo": "Maldita.es",
+     "quando": "28/12 15h21",
+     "link": "https://maldita.es/desinfo/20261228/dia-de-los-inocentes-2026/",
+     "idioma": "es",
+     "trecho": ""
+    }
+   }
+  ],
+  "roteiro": "Seguindo com o nosso programa, entramos agora na seção de checagem de fatos do dia. Vamos verificar o que é verdadeiro e o que é mentira na internet.\n\nComeçamos falando sobre o cenário político brasileiro, onde os gastos de campanhas eleitorais com inteligência artificial dispararam. Segundo a Agência Lupa, o crescimento foi de quase novecentos por cento em comparação com o ano de dois mil e vinte e quatro. Pelo menos quinze candidatos declararam despesas com empresas especializadas que oferecem esse tipo de serviço tecnológico.\n\nAvançamos para o cenário internacional, marcado por uma onda de vídeos falsos sobre um suposto ataque militar dos Estados Unidos a Cuba. De acordo com apuração conjunta do portal G1 Fato ou Fake e do site Newtral, as imagens mostram conflitos urbanos no Líbano, uma queda de avião na Filadélfia e explosões industriais na Sérvia, desmentindo completamente os boatos que circulavam nas redes sociais.\n\nContinuamos no continente europeu com a análise de um vídeo envolvendo lideranças políticas internacionais. Conforme informou o Maldita.es, circulou uma gravação com suposta leitura labial de Volodymyr Zelenski conversando com Keir Starmer. O material foi alterado para sugerir um boicote a negociações de paz, mas a própria legenda original indica que se trata apenas de uma reconstrução manual.\n\nAinda na Europa, cibercriminosos têm aplicado novos golpes utilizando aplicativos de mensagens instantâneas. Segundo o Maldita.es, mensagens falsas sobre uma suposta migração de chat no Telegram estão sendo usadas para roubar contas. Os golpistas solicitam o código de acesso enviado ao celular da vítima para assumir o controle total do perfil.\n\nEm relação à segurança financeira após incidentes virtuais, o Banco de Espanha oferece uma ferramenta útil para os cidadãos. De acordo com o Maldita.es, a base de dados chamada CIRBE permite consultar de graça se existem empréstimos, créditos ou avales solicitados indevidamente em seu nome após vazamentos de informações.\n\nFechando as iniciativas de verificação, redes de checagem buscam fortalecer o jornalismo investigativo em âmbito global. Segundo o Newtral, equipes do projeto europeu IberCheck compartilharam métodos de análise de dados com a rede LatamChequea para combater a desinformação sem fronteiras entre a península ibérica e a América Latina.\n\nPara encerrar a nossa rodada de checagens, o Dia dos Inocentes na Europa gerou diversas pegadinhas e notícias falsas nas redes sociais. De acordo com o Maldita.es, perfis falsos utilizaram inteligência artificial para inventar mortes de autoridades políticas e transferências improváveis no futebol, enganando desavisados durante as comemorações."
+ },
+ {
+  "id": "encerramento",
+  "titulo": "Resumo e agenda",
+  "cor": "#0B1F3A",
+  "cor2": "#3A4A63",
+  "itens": [
+   {
+    "titulo": "Lula pede intervenção da ONU após ataques dos EUA a Cuba",
+    "texto": "O presidente Luiz Inácio Lula da Silva enviou uma carta ao Conselho de Segurança da Organização das Nações Unidas cobrando ações pela paz e uma reunião de emergência após os ataques aéreos realizados pelos Estados Unidos contra Cuba, segundo a Agência Brasil.",
+    "regiao": "global",
+    "fontes": [
+     "Agência Brasil"
+    ],
+    "links": []
+   },
+   {
+    "titulo": "Crédito extraordinário de três bilhões para precatórios do Fundef",
+    "texto": "O governo federal publicou uma medida provisória abrindo mais de três bilhões de reais para antecipar a última parcela dos precatórios do antigo Fundo de Manutenção e Desenvolvimento do Ensino Fundamental e de Valorização do Magistério, de acordo com a Agência Senado.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Senado"
+    ],
+    "links": []
+   },
+   {
+    "titulo": "Ministério da Saúde da Faixa de Gaza relata setenta e cinco mil mortes",
+    "texto": "As autoridades de saúde da Faixa de Gaza informaram que o total de mortes decorrentes do conflito com Israel chegou a setenta e cinco mil, com milhares de pessoas ainda desaparecidas sob os escombros.",
+    "regiao": "global",
+    "fontes": [
+     "Agência Brasil"
+    ],
+    "links": []
+   },
+   {
+    "titulo": "Salário mínimo de um mil setecentos e quarenta e três reais para 2027",
+    "texto": "O governo brasileiro definiu que o salário mínimo será de um mil setecentos e quarenta e três reais a partir de primeiro de janeiro de dois mil e vinte e sete, representando um aumento de sete vírgula cinquenta e três por cento em relação ao valor atual, segundo a Agência Senado.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Senado"
+    ],
+    "links": []
+   },
+   {
+    "titulo": "Conselho de Segurança da ONU realiza reunião de emergência sobre Cuba",
+    "texto": "O Conselho de Segurança da Organização das Nações Unidas realiza nesta terça-feira uma reunião de emergência para discutir os ataques recentes dos Estados Unidos contra Cuba, após condenações internacionais ao uso da força em território cubano, conforme a rede France 24 América Latina.",
+    "regiao": "global",
+    "fontes": [
+     "France 24 América Latina"
+    ],
+    "links": []
+   }
+  ],
+  "roteiro": "Chegamos ao fim de mais uma edição do Brasil e Mundo Hoje. Vamos relembrar os cinco pontos mais importantes de hoje. O presidente Luiz Inácio Lula da Silva pediu uma reunião de emergência do Conselho de Segurança da Organização das Nações Unidas após os ataques militares conduzidos pelos Estados Unidos contra Cuba, segundo a Agência Brasil. O governo federal publicou uma medida provisória abrindo mais de três bilhões de reais para antecipar a última parcela dos precatórios do antigo Fundo de Manutenção e Desenvolvimento do Ensino Fundamental e de Valorização do Magistério, de acordo com a Agência Senado. As autoridades de saúde da Faixa de Gaza informaram que o total de mortes decorrentes do conflito com Israel chegou a setenta e cinco mil. O governo brasileiro definiu que o salário mínimo será de um mil setecentos e quarenta e três reais a partir de primeiro de janeiro de dois mil e vinte e sete, segundo a Agência Senado. Por fim, o Conselho de Segurança da Organização das Nações Unidas realiza nesta terça-feira uma reunião de emergência para discutir os ataques recentes contra Cuba, conforme a rede France 24 América Latina. Nas próximas horas, acompanhe os desdobramentos da reunião de emergência na Organização das Nações Unidas sobre o cenário em Cuba e a repercussão das medidas econômicas anunciadas para o próximo ano. Obrigado pela companhia e pela audiência. O boletim Brasil e Mundo Hoje é publicado todos os dias às seis horas da manhã. Tenha um excelente dia e até logo."
+ }
+]
