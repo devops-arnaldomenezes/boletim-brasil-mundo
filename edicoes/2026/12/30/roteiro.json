@@ -1,0 +1,1602 @@
+[
+ {
+  "id": "destaques",
+  "titulo": "Manchetes do dia",
+  "cor": "#0B1F3A",
+  "cor2": "#1F4E8C",
+  "itens": [
+   {
+    "titulo": "Brasil condena ataques a Cuba na ONU e Lula manifesta solidariedade a Díaz-Canel",
+    "texto": "O governo brasileiro classificou de ficção as justificativas dos Estados Unidos para atacar Cuba em debate na ONU. O presidente Lula conversou por telefone com Miguel Díaz-Canel e condenou a agressão militar.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Brasil",
+     "The Japan Times"
+    ],
+    "links": [
+     "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/justificativa-dos-eua-para-atacar-cuba-e-ficcao-diz-brasil-na-onu",
+     "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-telefona-para-presidente-de-cuba-e-presta-solidariedade",
+     "https://www.japantimes.co.jp/news/2026/12/30/world/trump-israeli-intelligence-cuba-drone/"
+    ],
+    "citacao": {
+     "veiculo": "Agência Brasil",
+     "quando": "29/12 18h39",
+     "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/justificativa-dos-eua-para-atacar-cuba-e-ficcao-diz-brasil-na-onu",
+     "idioma": "pt",
+     "trecho": "O governo brasileiro classificou a justificativa dos Estados Unidos (EUA) para atacar Cuba de “ficção”, durante reunião do Conselho de Segurança das Nações Unidas (ONU)…"
+    }
+   },
+   {
+    "titulo": "Governo brasileiro aplica Lei da Reciprocidade contra a União Europeia",
+    "texto": "O Brasil determinou contramedidas provisórias após a manutenção de restrições europeias sobre a carne de aves e o mel brasileiros. A medida responde a bloqueios considerados injustificados.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Brasil"
+    ],
+    "links": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia"
+    ],
+    "citacao": {
+     "veiculo": "Agência Brasil",
+     "quando": "29/12 19h58",
+     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia",
+     "idioma": "pt",
+     "trecho": "O governo brasileiro informou, nesta terça-feira (29), que acionou mecanismos previstos na Lei da Reciprocidade Econômica para adoção de “contramedidas provisórias” em…"
+    }
+   },
+   {
+    "titulo": "Promulgada lei que cria contrato especial de primeiro emprego para jovens",
+    "texto": "A nova legislação concede incentivos fiscais para empresas contratarem trabalhadores de dezoito a vinte e nove anos sem experiência formal. A iniciativa reduz alíquotas do FGTS e da contribuição previdenciária.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Senado"
+    ],
+    "links": [
+     "https://www12.senado.leg.br/noticias/materias/2026/12/29/promulgada-lei-que-institui-contrato-de-primeiro-emprego"
+    ],
+    "citacao": {
+     "veiculo": "Agência Senado",
+     "quando": "29/12 14h12",
+     "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/promulgada-lei-que-institui-contrato-de-primeiro-emprego",
+     "idioma": "pt",
+     "trecho": "O presidente do Senado, Davi Alcolumbre, promulgou a lei que cria uma modalidade de contrato de trabalho voltada a jovens de 18 a 29 anos sem experiência profissional…"
+    }
+   },
+   {
+    "titulo": "SUS garante assistência integral a vítimas de queimaduras e cordão de identificação oculta",
+    "texto": "Novas leis federais asseguram reabilitação completa para pessoas com queimaduras na rede pública. O SUS também passa a distribuir o cordão de girassóis para identificar deficiências ocultas.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Senado"
+    ],
+    "links": [
+     "https://www12.senado.leg.br/noticias/materias/2026/12/29/lei-garante-assistencia-integral-pelo-sus-a-vitimas-de-queimaduras",
+     "https://www12.senado.leg.br/noticias/materias/2026/12/29/sus-devera-distribuir-cordao-de-girassois-para-identificar-pessoas-com-deficiencias-ocultas"
+    ],
+    "citacao": {
+     "veiculo": "Agência Senado",
+     "quando": "29/12 14h30",
+     "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/lei-garante-assistencia-integral-pelo-sus-a-vitimas-de-queimaduras",
+     "idioma": "pt",
+     "trecho": "Vítimas de queimaduras terão direito a tratamento integral pelo Sistema Único de Saúde (SUS), incluindo o cuidado com sequelas de qualquer natureza."
+    }
+   },
+   {
+    "titulo": "Educação financeira vira tema obrigatório e prazo para internet escolar é ampliado",
+    "texto": "Currículos dos ensinos fundamental e médio deverão incluir conteúdos de educação financeira por determinação legal. Estados ganham prazo até o fim de 2028 para utilizar verbas federais de internet escolar.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Senado"
+    ],
+    "links": [
+     "https://www12.senado.leg.br/noticias/materias/2026/12/29/educacao-financeira-passa-a-ser-tema-obrigatorio-nas-escolas",
+     "https://www12.senado.leg.br/noticias/materias/2026/12/29/estados-tem-novo-prazo-para-uso-de-recursos-destinados-a-internet-em-escolas-publicas"
+    ],
+    "citacao": {
+     "veiculo": "Agência Senado",
+     "quando": "29/12 14h18",
+     "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/educacao-financeira-passa-a-ser-tema-obrigatorio-nas-escolas",
+     "idioma": "pt",
+     "trecho": "Alunos dos ensinos fundamental e médio passarão a ter educação financeira como parte dos currículos escolares."
+    }
+   },
+   {
+    "titulo": "Pioneiras da seleção feminina de futebol de 1995 recebem prêmio de meio milhão de reais",
+    "texto": "Jogadoras que disputaram a Copa do Mundo feminina de 1995 terão direito a prêmio de quinhentos mil reais pago pelo Ministério do Esporte. A bonificação foi sancionada por lei federal.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Senado"
+    ],
+    "links": [
+     "https://www12.senado.leg.br/noticias/materias/2026/12/29/jogadoras-da-selecao-feminina-de-1995-terao-direito-a-premio-de-r-500-mil"
+    ],
+    "citacao": {
+     "veiculo": "Agência Senado",
+     "quando": "29/12 15h08",
+     "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/jogadoras-da-selecao-feminina-de-1995-terao-direito-a-premio-de-r-500-mil",
+     "idioma": "pt",
+     "trecho": "As jogadoras titulares e reservas da seleção brasileira feminina de futebol que participaram da Copa do Mundo de 1995 poderão receber um prêmio de R$ 500 mil cada."
+    }
+   },
+   {
+    "titulo": "Johnson e Johnson avança em proposta de acordo de 5,5 bilhões de dólares sobre talco",
+    "texto": "A empresa farmacêutica comunicou avanço para encerrar dezenas de milhares de processos judiciais nos Estados Unidos. A disputa envolve alegações de câncer de ovário ligado a produtos de talco.",
+    "regiao": "eua",
+    "fontes": [
+     "Insurance Journal"
+    ],
+    "links": [
+     "https://www.insurancejournal.com/news/national/2026/12/29/897358.htm"
+    ],
+    "citacao": {
+     "veiculo": "Insurance Journal",
+     "quando": "29/12 14h20",
+     "link": "https://www.insurancejournal.com/news/national/2026/12/29/897358.htm",
+     "idioma": "en",
+     "trecho": ""
+    }
+   }
+  ],
+  "roteiro": "Bom dia, ouvinte. Hoje é quarta-feira, trinta de dezembro de dois mil e vinte e seis. Está no ar o Brasil e Mundo Hoje, com o panorama completo das principais notícias desta penúltima manhã do ano.\n\nA diplomacia internacional amanhece sob forte tensão entre governos da América Latina e os Estados Unidos. O presidente Luiz Inácio Lula da Silva telefonou para o líder cubano Miguel Díaz-Canel e prestou solidariedade após os bombardeios norte-americanos contra Havana. Na sede das Nações Unidas em Nova York, o embaixador brasileiro no Conselho de Segurança classificou as justificativas de Washington como pura ficção. Enquanto isso, o presidente Donald Trump afirmou que a ação armada foi motivada por relatórios de inteligência sobre drones militares, segundo apuração do jornal The Japan Times.\n\nNas relações comerciais, o Ministério do Desenvolvimento anunciou a ativação da Lei da Reciprocidade Econômica contra a União Europeia. O país determinou a aplicação imediata de contramedidas provisórias diante dos bloqueios persistentes contra a carne de aves e o mel brasileiros. O Palácio do Planalto sustentou que auditorias técnicas recentes atestaram a qualidade dos produtos nacionais, mas o bloco europeu manteve barreiras injustificadas, de acordo com informações da Agência Brasil.\n\nNo campo do mercado de trabalho, jovens brasileiros de dezoito a vinte e nove anos passam a contar com um mecanismo inédito de inserção profissional. O presidente do Senado Federal, Davi Alcolumbre, promulgou a lei que cria o contrato de primeiro emprego sem exigência prévia de carteira assinada. O modelo corta pela metade os encargos patronais de previdência e reduz alíquotas do Fundo de Garantia do Tempo de Serviço, conforme detalhou a Agência Senado.\n\nNa saúde pública, o Diário Oficial da União traz duas importantes conquistas para os usuários do Sistema Único de Saúde. Pacientes que sofreram queimaduras graves passam a ter assistência multidisciplinar integral garantida por lei em todas as etapas do tratamento. Ao mesmo tempo, os postos de saúde de todo o território nacional deverão distribuir gratuitamente cordões com estampa de girassóis para facilitar a identificação de pessoas com deficiências ocultas, segundo a Agência Senado.\n\nNas salas de aula de todo o país, a educação financeira passa a integrar de maneira mandatória a grade curricular das redes de ensino fundamental e médio. Além disso, governadores e gestores municipais tiveram o prazo prorrogado até o fim de dois mil e vinte e oito para investir recursos federais em infraestrutura digital escolar. Os recursos contemplam aquisição de computadores e ampliação do sinal de internet para alunos e professores da rede pública, informa a Agência Senado.\n\nO esporte nacional presta um reconhecimento histórico às pioneiras do futebol feminino. Uma nova legislação sancionada garante o pagamento de um prêmio individual de quinhentos mil reais para atletas que disputaram a Copa do Mundo de mil novecentos e noventa e cinco. O montante será quitado em cota única pelo Ministério do Esporte mediante disponibilidade do caixa federal, de acordo com a Agência Senado.\n\nNo cenário corporativo internacional, a multinacional Johnson e Johnson confirmou progressos significativos para selar um acordo financeiro de cinco bilhões e meio de dólares. A quantia visa encerrar dezenas de milhares de ações cíveis que associam o uso prolongado de talco cosmético ao surgimento de câncer de ovário, de acordo com a cobertura do Insurance Journal.\n\nEm instantes, vamos detalhar todos esses acontecimentos, além dos preparativos da Esplanada dos Ministérios para o início do novo mandato republicano em Brasília. Fique na nossa companhia e tenha um excelente dia."
+ },
+ {
+  "id": "numeros",
+  "titulo": "Números e agenda do dia",
+  "cor": "#0B1F3A",
+  "cor2": "#7A5A12",
+  "itens": [
+   {
+    "titulo": "Dólar comercial: R$ 5,6797",
+    "texto": "Dólar comercial a R$ 5,6797 na cotação de venda de 29/12, alta de 0,19% sobre o dia anterior.",
+    "regiao": "brasil",
+    "fontes": [
+     "Banco Central"
+    ],
+    "links": [
+     "https://www3.bcb.gov.br/sgspub/localizarseries/localizarSeries.do?method=prepararTelaLocalizarSeries"
+    ],
+    "imagem": "_midia/_trabalho/grafico_dolar.png"
+   },
+   {
+    "titulo": "Euro: R$ 6,0546",
+    "texto": "Euro a R$ 6,0546 na cotação de venda de 29/12, alta de 0,03% sobre o dia anterior.",
+    "regiao": "brasil",
+    "fontes": [
+     "Banco Central"
+    ],
+    "links": [
+     "https://www3.bcb.gov.br/sgspub/localizarseries/localizarSeries.do?method=prepararTelaLocalizarSeries"
+    ],
+    "imagem": "_midia/_trabalho/grafico_euro.png"
+   },
+   {
+    "titulo": "Meta da Selic: 13,75%",
+    "texto": "Meta da Selic em 13,75% (dado de 30/12).",
+    "regiao": "brasil",
+    "fontes": [
+     "Banco Central"
+    ],
+    "links": [
+     "https://www3.bcb.gov.br/sgspub/localizarseries/localizarSeries.do?method=prepararTelaLocalizarSeries"
+    ]
+   },
+   {
+    "titulo": "Inflação (IPCA) em 12 meses: 4,82%",
+    "texto": "Inflação (IPCA) em 12 meses em 4,82% (referente a 11/2026).",
+    "regiao": "brasil",
+    "fontes": [
+     "IBGE, via Banco Central"
+    ],
+    "links": [
+     "https://www3.bcb.gov.br/sgspub/localizarseries/localizarSeries.do?method=prepararTelaLocalizarSeries"
+    ]
+   }
+  ],
+  "roteiro": "Agora, os números do dia. O dólar comercial fechou a 5,68 reais, alta de 0,19% sobre o dia anterior, segundo o Banco Central. O euro fechou a 6,05 reais, alta de 0,03% sobre o dia anterior, segundo o Banco Central. A meta da taxa Selic está em 13,75 por cento ao ano, segundo o Banco Central. A inflação oficial, medida pelo IPCA, acumula 4,82 por cento em doze meses, segundo o IBGE."
+ },
+ {
+  "id": "politica",
+  "titulo": "Política",
+  "cor": "#4A1D2B",
+  "cor2": "#A23B4F",
+  "itens": [
+   {
+    "titulo": "Lula presta solidariedade a Cuba após ataques dos EUA",
+    "texto": "O presidente Luiz Inácio Lula da Silva telefonou para o presidente de Cuba, Miguel Díaz-Canel, para prestar solidariedade após os ataques dos Estados Unidos a Havana. Segundo o Palácio do Planalto, Lula criticou a omissão do Conselho de Segurança da Organização das Nações Unidas e condenou o uso do poder econômico e bélico contra a soberania da ilha. A medida reforça o posicionamento diplomático brasileiro diante da crise internacional.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Brasil"
+    ],
+    "links": [
+     "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-telefona-para-presidente-de-cuba-e-presta-solidariedade"
+    ],
+    "citacao": {
+     "veiculo": "Agência Brasil",
+     "quando": "29/12 21h17",
+     "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-telefona-para-presidente-de-cuba-e-presta-solidariedade",
+     "idioma": "pt",
+     "trecho": "O presidente Luiz Inácio Lula da Silva telefonou nesta terça-feira (29) para o presidente de Cuba, Miguel Díaz-Canel, para prestar solidariedade após os ataques dos…"
+    }
+   },
+   {
+    "titulo": "ONU alerta para escalada perigosa em crise entre Estados Unidos e Cuba",
+    "texto": "Em sessão de emergência do Conselho de Segurança, o secretário-geral António Guterres advertiu para uma perigosa escalada regional na crise entre Estados Unidos e Cuba. Com as relações diplomáticas rompidas pelos cubanos, a prioridade da Organização das Nações Unidas agora é evitar novos confrontos e proteger a população local. O debate reflete a tensão global gerada pelos recentes bombardeios na ilha caribenha.",
+    "regiao": "global",
+    "fontes": [
+     "ONU News (PT)"
+    ],
+    "links": [
+     "https://news.un.org/feed/view/pt/story/2026/12/1855266"
+    ],
+    "citacao": {
+     "veiculo": "ONU News (PT)",
+     "quando": "29/12 09h00",
+     "link": "https://news.un.org/feed/view/pt/story/2026/12/1855266",
+     "idioma": "pt",
+     "trecho": "Em sessão de emergência do Conselho de Segurança, António Guterres adverte para “perigosa escalada” regional; com relações diplomáticas rompidas por Cuba, prioridade…"
+    }
+   },
+   {
+    "titulo": "Casa Branca defende ataques de precisão contra Cuba",
+    "texto": "O governo dos Estados Unidos declarou que os ataques de precisão realizados pelas forças armadas e pelo Comando Sul destruíram um programa ofensivo de drones e mísseis do regime cubano. A Casa Branca afirmou que a ilha representava uma ameaça direta a apenas noventa milhas da costa americana. O presidente Donald Trump classificou a operação como um sucesso completo.",
+    "regiao": "eua",
+    "fontes": [
+     "Casa Branca"
+    ],
+    "links": [
+     "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-orders-precision-strikes-neutralizing-direct-threat-to-the-american-homeland/"
+    ],
+    "citacao": {
+     "veiculo": "Casa Branca",
+     "quando": "29/12 13h33",
+     "link": "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-orders-precision-strikes-neutralizing-direct-threat-to-the-american-homeland/",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Presidente da Argentina apoia ações dos Estados Unidos em Cuba",
+    "texto": "O presidente da Argentina, Javier Milei, ofereceu seu apoio mais fervoroso às ações do governo norte-americano em território cubano. O mandatário argentino descreveu o governo da ilha como uma ditadura assassina e expressou total solidariedade ao aliado em Washington. A declaração aprofunda o alinhamento político regional em meio ao conflito diplomático.",
+    "regiao": "latam",
+    "fontes": [
+     "Buenos Aires Times"
+    ],
+    "links": [
+     "https://www.batimes.com.ar/news/argentina/milei-offers-most-fervent-support-for-trumps-actions-in-cuba.phtml"
+    ],
+    "citacao": {
+     "veiculo": "Buenos Aires Times",
+     "quando": "30/12 00h37",
+     "link": "https://www.batimes.com.ar/news/argentina/milei-offers-most-fervent-support-for-trumps-actions-in-cuba.phtml",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Educação financeira passa a ser obrigatória nas escolas brasileiras",
+    "texto": "Alunos dos ensinos fundamental e médio passarão a contar com educação financeira nos currículos escolares de todo o país. A mudança foi estabelecida por lei publicada no Diário Oficial da União e altera a Lei de Diretrizes e Bases da Educação Nacional. A medida visa preparar os estudantes para decisões econômicas mais conscientes ao longo da vida.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Senado"
+    ],
+    "links": [
+     "https://www12.senado.leg.br/noticias/materias/2026/12/29/educacao-financeira-passa-a-ser-tema-obrigatorio-nas-escolas"
+    ],
+    "citacao": {
+     "veiculo": "Agência Senado",
+     "quando": "29/12 14h18",
+     "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/educacao-financeira-passa-a-ser-tema-obrigatorio-nas-escolas",
+     "idioma": "pt",
+     "trecho": "Alunos dos ensinos fundamental e médio passarão a ter educação financeira como parte dos currículos escolares."
+    }
+   },
+   {
+    "titulo": "Brasil aciona Lei da Reciprocidade contra a União Europeia",
+    "texto": "O governo brasileiro acionou mecanismos da Lei da Reciprocidade Econômica para adotar contramedidas provisórias contra a União Europeia. A decisão responde à manutenção injustificada de restrições impostas pelo bloco europeu às exportações brasileiras de carne de aves e mel. O pleito do governo nacional baseia-se em resultados favoráveis obtidos em auditorias oficiais do setor.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Brasil"
+    ],
+    "links": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia"
+    ],
+    "citacao": {
+     "veiculo": "Agência Brasil",
+     "quando": "29/12 19h58",
+     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia",
+     "idioma": "pt",
+     "trecho": "O governo brasileiro informou, nesta terça-feira (29), que acionou mecanismos previstos na Lei da Reciprocidade Econômica para adoção de “contramedidas provisórias” em…"
+    }
+   },
+   {
+    "titulo": "Brasília decreta ponto facultativo para a posse presidencial",
+    "texto": "A cidade de Brasília terá ponto facultativo nos dias quatro e cinco de janeiro para os servidores públicos da administração federal na Esplanada dos Ministérios. A medida foi adotada devido aos preparativos e à realização da solenidade de posse da presidência da República, agendada para a próxima terça-feira. A restrição abrange exclusivamente os órgãos federais localizados na capital federal.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Brasil"
+    ],
+    "links": [
+     "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/brasilia-tera-dois-pontos-facultativos-por-causa-da-posse-presidencial"
+    ],
+    "citacao": {
+     "veiculo": "Agência Brasil",
+     "quando": "29/12 19h10",
+     "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/brasilia-tera-dois-pontos-facultativos-por-causa-da-posse-presidencial",
+     "idioma": "pt",
+     "trecho": "Brasília terá ponto facultativo nos dias 4 e 5 de janeiro para os servidores públicos que atuam em órgãos e entidades da administração pública federal na Esplanada dos…"
+    }
+   },
+   {
+    "titulo": "Rei da Espanha pede que líder conservador forme governo",
+    "texto": "O rei Felipe da Espanha convidou o líder da oposição conservadora, Alberto Nunez Feijoo, a formar o próximo governo do país. A indicação ocorre após o partido de extrema direita Vox garantir apoio parlamentar ao candidato conservador. A articulação política busca definir o comando do poder executivo espanhol nos próximos meses.",
+    "regiao": "europa",
+    "fontes": [
+     "DW (EN)"
+    ],
+    "links": [
+     "https://www.dw.com/en/spain-s-king-felipe-asks-conservative-leader-feijoo-to-form-government/a-80316036?maca=en-rss-en-all-1573-xml-mrss"
+    ],
+    "citacao": {
+     "veiculo": "DW (EN)",
+     "quando": "29/12 12h07",
+     "link": "https://www.dw.com/en/spain-s-king-felipe-asks-conservative-leader-feijoo-to-form-government/a-80316036?maca=en-rss-en-all-1573-xml-mrss",
+     "idioma": "en",
+     "trecho": ""
+    }
+   }
+  ],
+  "roteiro": "Seguimos agora com os principais destaques da política nacional e internacional nesta quarta-feira, trinta de dezembro de dois mil e vinte e seis. O cenário diplomático global amanhece mobilizado pela crise envolvendo os Estados Unidos e Cuba, com desdobramentos diretos na América Latina e reações na diplomacia brasileira.\n\nO presidente Luiz Inácio Lula da Silva telefonou nesta terça-feira para o presidente de Cuba, Miguel Díaz-Canel, para prestar solidariedade após os ataques dos Estados Unidos a Havana. De acordo com o Palácio do Planalto, Lula criticou a omissão do Conselho de Segurança da Organização das Nações Unidas e condenou o uso do poder econômico e bélico contra a soberania da ilha caribenha. Essa movimentação diplomática reforça a posição do governo brasileiro diante do recente conflito internacional, segundo a Agência Brasil.\n\nEm Genebra, o chefe da Organização das Nações Unidas alertou para a gravidade da situação diplomática. Em sessão de emergência do Conselho de Segurança, António Guterres advertiu para uma perigosa escalada regional na crise entre americanos e cubanos. Com as relações diplomáticas rompidas por Cuba, a prioridade máxima agora é evitar novos confrontos e proteger a população local, segundo a ONU News.\n\nDo lado norte-americano, a justificativa para a ofensiva militar foi formalizada em Washington. A Casa Branca declarou que os ataques de precisão ordenados pelo presidente Donald Trump destruíram o programa ofensivo de drones e mísseis do regime cubano. O governo dos Estados Unidos afirmou que a ilha representava uma ameaça direta a apenas noventa milhas da costa americana, classificando a operação como um sucesso absoluto, conforme os registros oficiais da Casa Branca.\n\nNa região sul-americana, a reação ao conflito veio acompanhada de alinhamento político explícito. O presidente da Argentina, Javier Milei, ofereceu seu apoio mais fervoroso às ações do governo norte-americano em Cuba. O mandatário argentino descreveu o governo da ilha como uma ditadura assassina e expressou total solidariedade ao aliado em Washington, segundo o jornal Buenos Aires Times.\n\nNo cenário interno brasileiro, mudanças importantes foram oficializadas no setor educacional. Alunos dos ensinos fundamental e médio passarão a ter educação financeira como tema obrigatório nos currículos escolares. A mudança está na lei publicada no Diário Oficial da União, que altera a Lei de Diretrizes e Bases da Educação Nacional para preparar os jovens desde cedo para a gestão de recursos, de acordo com o Agência Senado.\n\nO governo brasileiro também adotou medidas firmes no comércio exterior contra parceiros internacionais. O país acionou os mecanismos previstos na Lei da Reciprocidade Econômica para a adoção de contramedidas provisórias em relação à União Europeia. O motivo é a manutenção injustificada de restrições impostas pelo bloco europeu às exportações brasileiras de carne de aves e mel, apesar de auditorias favoráveis, segundo a Agência Brasil.\n\nAinda em Brasília, a proximidade da cerimônia de posse presidencial altera a rotina da administração pública. A capital federal terá ponto facultativo nos dias quatro e cinco de janeiro para os servidores públicos que atuam em órgãos da administração federal na Esplanada dos Ministérios. A medida decorre dos preparativos para a solenidade de posse do presidente reeleito Luiz Inácio Lula da Silva, agendada para a próxima terça-feira, de acordo com a Agência Brasil.\n\nFora do continente americano, a política europeia registra novidades na formação de governos nacionais. Na Espanha, o rei Felipe pediu ao líder da oposição conservadora, Alberto Nunez Feijoo, que forme o novo governo do país. A indicação ocorre após o partido de extrema direita Vox prometer apoio político ao candidato conservador, abrindo caminho para a transição no poder executivo espanhol, segundo a emissora DW."
+ },
+ {
+  "id": "economia",
+  "titulo": "Economia e Mercados",
+  "cor": "#0E3B2E",
+  "cor2": "#1E7A5A",
+  "itens": [
+   {
+    "titulo": "Promulgada lei do primeiro emprego",
+    "texto": "O presidente do Senado, Davi Alcolumbre, promulgou a lei que cria uma modalidade de contrato voltada a jovens de 18 a 29 anos sem experiência formal. A medida busca facilitar a entrada no mercado de trabalho com incentivos como a redução de alíquotas do FGTS e da contribuição previdenciária patronal, segundo a Agência Senado.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Senado"
+    ],
+    "links": [
+     "https://www12.senado.leg.br/noticias/materias/2026/12/29/promulgada-lei-que-institui-contrato-de-primeiro-emprego"
+    ],
+    "citacao": {
+     "veiculo": "Agência Senado",
+     "quando": "29/12 14h12",
+     "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/promulgada-lei-que-institui-contrato-de-primeiro-emprego",
+     "idioma": "pt",
+     "trecho": "O presidente do Senado, Davi Alcolumbre, promulgou a lei que cria uma modalidade de contrato de trabalho voltada a jovens de 18 a 29 anos sem experiência profissional…"
+    }
+   },
+   {
+    "titulo": "Prorrogada isenção de taxa de navegação",
+    "texto": "Foi publicada a lei que prorroga para até janeiro de 2027 a isenção da taxa de navegação de carga nas Regiões Norte e Nordeste. A medida visa reduzir custos logísticos e estimular a competitividade fluvial na Amazônia, conforme informou a Agência Senado.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Senado"
+    ],
+    "links": [
+     "https://www12.senado.leg.br/noticias/materias/2026/12/29/prorrogada-ate-2031-isencao-de-taxa-de-navegacao-de-carga-no-norte-e-nordeste"
+    ],
+    "citacao": {
+     "veiculo": "Agência Senado",
+     "quando": "29/12 14h56",
+     "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/prorrogada-ate-2031-isencao-de-taxa-de-navegacao-de-carga-no-norte-e-nordeste",
+     "idioma": "pt",
+     "trecho": "Foi publicada nesta terça-feira (29) a lei que prorroga para até 8 de janeiro de 2027 a isenção da taxa de navegação para cargas transportadas nas Regiões Norte e…"
+    }
+   },
+   {
+    "titulo": "Lei garante Bolsa Família a safristas",
+    "texto": "O Congresso Nacional promulgou a lei que assegura aos trabalhadores contratados por safra o direito de manter benefícios sociais como o Bolsa Família. A remuneração temporária não será computada no cálculo da renda familiar mensal, segundo a Agência Senado e o Globo Rural.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Senado",
+     "Globo Rural"
+    ],
+    "links": [
+     "https://www12.senado.leg.br/noticias/materias/2026/12/29/lei-garante-beneficio-social-a-trabalhador-contratado-por-safra",
+     "https://globorural.globo.com/agricultura/noticia/2026/12/congresso-promulga-lei-para-manter-bolsa-familia-a-safristas.ghtml"
+    ],
+    "citacao": {
+     "veiculo": "Agência Senado",
+     "quando": "29/12 14h46",
+     "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/lei-garante-beneficio-social-a-trabalhador-contratado-por-safra",
+     "idioma": "pt",
+     "trecho": "A remuneração dos trabalhadores contratados por safra não será considerada no cálculo da renda familiar mensal para manutenção de benefícios sociais."
+    }
+   },
+   {
+    "titulo": "Brasil aciona lei de reciprocidade contra UE",
+    "texto": "Os ministérios das Relações Exteriores e da Agricultura pediram o início do acionamento da Lei de Reciprocidade Econômica contra a União Europeia devido a restrições à carne de aves e mel. A medida foi detalhada pelo portal Globo Rural.",
+    "regiao": "brasil",
+    "fontes": [
+     "Globo Rural"
+    ],
+    "links": [
+     "https://globorural.globo.com/pecuaria/aves/noticia/2026/12/brasil-vai-acionar-lei-de-reciprocidade-contra-ue-por-restricao-a-carne-de-aves-e-mel.ghtml"
+    ],
+    "citacao": {
+     "veiculo": "Globo Rural",
+     "quando": "29/12 17h29",
+     "link": "https://globorural.globo.com/pecuaria/aves/noticia/2026/12/brasil-vai-acionar-lei-de-reciprocidade-contra-ue-por-restricao-a-carne-de-aves-e-mel.ghtml",
+     "idioma": "pt",
+     "trecho": "Os ministérios das Relações Exteriores e da Agricultura apresentaram nesta segunda-feira (28/12) um pedido conjunto ao Comitê Interministerial de Negociação e…"
+    }
+   },
+   {
+    "titulo": "Argentina eleva preço de passaportes dourados",
+    "texto": "O governo do presidente Javier Milei estabeleceu novas diretrizes elevando para quinhentos mil dólares o custo da cidadania por investimento na Argentina. A alteração nas regras dos chamados passaportes dourados foi divulgada pelo Buenos Aires Times.",
+    "regiao": "latam",
+    "fontes": [
+     "Buenos Aires Times"
+    ],
+    "links": [
+     "https://www.batimes.com.ar/news/argentina/argentina-hikes-price-tag-for-golden-passports-to-us500000.phtml"
+    ],
+    "citacao": {
+     "veiculo": "Buenos Aires Times",
+     "quando": "29/12 14h54",
+     "link": "https://www.batimes.com.ar/news/argentina/argentina-hikes-price-tag-for-golden-passports-to-us500000.phtml",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Demanda por resseguros cresce no mundo",
+    "texto": "A corretora Aon divulgou que as renovações de resseguros em primeiro de janeiro de 2027 registraram alta de cerca de cinco por cento na demanda global. As taxas de catástrofe de propriedade caíram de quinze a vinte por cento, segundo o Reinsurance News.",
+    "regiao": "europa",
+    "fontes": [
+     "Reinsurance News"
+    ],
+    "links": [
+     "https://www.reinsurancene.ws/reinsurance-demand-up-5-as-january-2027-renewals-deliver-for-buyers-aon/"
+    ],
+    "citacao": {
+     "veiculo": "Reinsurance News",
+     "quando": "29/12 13h30",
+     "link": "https://www.reinsurancene.ws/reinsurance-demand-up-5-as-january-2027-renewals-deliver-for-buyers-aon/",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Mercado de trabalho britânico impactado por IA",
+    "texto": "O avanço da inteligência artificial continua gerando forte impacto no mercado de trabalho no Reino Unido. Um dos principais recrutadores do país alertou que vagas estão sendo consumidas rapidamente pela nova tecnologia, de acordo com o Insurance Journal.",
+    "regiao": "eua",
+    "fontes": [
+     "Insurance Journal"
+    ],
+    "links": [
+     "https://www.insurancejournal.com/news/international/2026/12/29/897281.htm"
+    ],
+    "citacao": {
+     "veiculo": "Insurance Journal",
+     "quando": "29/12 10h15",
+     "link": "https://www.insurancejournal.com/news/international/2026/12/29/897281.htm",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Coreia do Sul define formadores de mercado",
+    "texto": "O banco central sul-coreano selecionou seis bancos locais e quatro filiais estrangeiras para atuar como formadores de mercado no comércio direto entre o won sul-coreano e o yuan chinês no próximo ano, conforme o Korea Herald.",
+    "regiao": "asia",
+    "fontes": [
+     "Korea Herald"
+    ],
+    "links": [
+     "https://www.koreaherald.com/article/10984181"
+    ],
+    "citacao": {
+     "veiculo": "Korea Herald",
+     "quando": "30/12 01h29",
+     "link": "https://www.koreaherald.com/article/10984181",
+     "idioma": "en",
+     "trecho": ""
+    }
+   }
+  ],
+  "roteiro": "Seguimos agora para a nossa editoria de Economia e Mercados, trazendo os principais fatos que movimentam o cenário financeiro e trabalhista no país e no exterior.\n\nComeçamos pelo Brasil, onde o presidente do Senado, Davi Alcolumbre, promulgou a lei que cria uma modalidade de contrato de trabalho voltada a jovens de dezoito a vinte e nove anos sem experiência profissional formal. A medida busca facilitar a entrada desses trabalhadores no mercado de trabalho por meio de incentivos diretos às empresas, incluindo a redução das alíquotas dos depósitos do Fundo de Garantia do Tempo de Serviço e da contribuição previdenciária patronal. A mudança legislativa tenta dinamizar a contratação inicial e foi destacada pela Agência Senado.\n\nContinuando nas decisões legislativas brasileiras, foi publicada a lei que prorroga para até oito de janeiro de 2027 a isenção da taxa de navegação para cargas transportadas nas Regiões Norte e Nordeste. A medida reduz os custos logísticos e estimula a competitividade da navegação fluvial e de longo curso, especialmente em áreas que enfrentam desafios estruturais e ambientais na Amazônia. A prorrogação traz alívio para o setor de transporte regional, segundo informou a Agência Senado.\n\nAinda no âmbito nacional, o Congresso Nacional promulgou a lei que regulariza a contratação de trabalhadores safristas e garante a manutenção de benefícios sociais. A nova regra assegura que a remuneração desses profissionais temporários não seja considerada no cálculo da renda familiar mensal para o recebimento do Bolsa Família. Com isso, os trabalhadores safristas mantêm o amparo governamental durante os períodos de safra, de acordo com o portal Globo Rural e a Agência Senado.\n\nFechando o bloco do Brasil, os ministérios das Relações Exteriores e da Agricultura apresentaram um pedido conjunto para acionar a Lei de Reciprocidade Econômica contra a União Europeia. O processo é uma resposta direta às restrições impostas pelos europeus à importação de carne de aves e mel produzidos em território nacional. Esse é o primeiro passo para que o governo brasileiro adote contramedidas comerciais, segundo publicou o portal Globo Rural.\n\nPassando para a América Latina, a administração do presidente Javier Milei estabeleceu novas diretrizes para os chamados passaportes dourados na Argentina. As regras determinam que o preço da cidadania por investimento foi elevado para quinhentos mil dólares para estrangeiros interessados em obter o documento no país. A alteração na política migratória e financeira foi detalhada pelo jornal Buenos Aires Times.\n\nNa Europa, o grupo global de corretagem Aon divulgou seu relatório sobre o mercado de resseguros para o início de dois mil e vinte e sete. O documento aponta que a demanda global por resseguros cresceu cerca de cinco por cento, com compradores buscando maior proteção contra volatilidade, enquanto as taxas de catástrofe de propriedade caíram entre quinze e vinte por cento no mundo, segundo o Reinsurance News.\n\nNos Estados Unidos e no Reino Unido, o avanço tecnológico continua ditando o ritmo das corporações. Um dos principais recrutadores britânicos emitiu um alerta informando que as vagas de emprego estão sendo consumidas rapidamente pela expansão da inteligência artificial. A tecnologia segue gerando forte impacto e transformando a dinâmica do mercado de trabalho na região, conforme noticiou o Insurance Journal.\n\nFinalizando na Ásia, o banco central da Coreia do Sul anunciou a seleção de seis bancos locais e quatro filiais de bancos estrangeiros para atuarem como formadores de mercado. O grupo será responsável pelo comércio direto entre o won sul-coreano e o yuan chinês ao longo do próximo ano, buscando otimizar as transações cambiais bilaterais, segundo informações do Korea Herald."
+ },
+ {
+  "id": "seguros",
+  "titulo": "Seguros e Corretoras",
+  "cor": "#3A3010",
+  "cor2": "#8C7426",
+  "itens": [
+   {
+    "titulo": "Governo libera verba complementar para subvenção do seguro rural",
+    "texto": "O Ministério da Agricultura vai aplicar mais 65,8 milhões de reais no pagamento de subvenção de apólices de seguro rural para grãos de verão na reta final de 2026. Com a liberação tardia do Comitê Gestor Interministerial do Seguro Rural, o programa deve fechar o ano com cerca de 46% do orçamento previsto executado.",
+    "regiao": "brasil",
+    "fontes": [
+     "Globo Rural"
+    ],
+    "links": [
+     "https://globorural.globo.com/credito-e-investimento/noticia/2026/12/com-liberacao-tardia-governo-aplica-46percent-da-verba-do-seguro-rural-em-2026.ghtml"
+    ],
+    "citacao": {
+     "veiculo": "Globo Rural",
+     "quando": "29/12 18h13",
+     "link": "https://globorural.globo.com/credito-e-investimento/noticia/2026/12/com-liberacao-tardia-governo-aplica-46percent-da-verba-do-seguro-rural-em-2026.ghtml",
+     "idioma": "pt",
+     "trecho": "O Ministério da Agricultura vai aplicar mais R$ 65,8 milhões no pagamento de subvenção de apólices de seguro rural para grãos de verão nos últimos dias de 2026."
+    }
+   },
+   {
+    "titulo": "Preços de resseguro para catástrofes caem até 20% nas renovações de janeiro",
+    "texto": "As taxas globais de resseguro patrimonial para catástrofes registraram queda entre 15% e 20% nas renovações de janeiro de 2027, segundo relatórios das corretoras Aon e Marsh Re. A forte concorrência e a expansão da capacidade no setor favoreceram compradores, enquanto a demanda por proteções subiu cerca de 5%.",
+    "regiao": "global",
+    "fontes": [
+     "Artemis",
+     "Reinsurance News"
+    ],
+    "links": [
+     "https://www.reinsurancene.ws/global-property-cat-reinsurance-rates-fall-15-as-cedents-strengthen-risk-protection-marsh-re/"
+    ],
+    "citacao": {
+     "veiculo": "Reinsurance News",
+     "quando": "29/12 06h00",
+     "link": "https://www.reinsurancene.ws/global-property-cat-reinsurance-rates-fall-15-as-cedents-strengthen-risk-protection-marsh-re/",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Capital alternativo em resseguro alcança 146 bilhões de dólares",
+    "texto": "Projeções atualizadas da Marsh Re e da AM Best indicam que o capital alternativo dedicado ao mercado de resseguro atingirá 146 bilhões de dólares no encerramento de 2026. O volume representa uma expansão expressiva de 19% ao longo do ano, superando com folga as previsões divulgadas no meio do ano.",
+    "regiao": "global",
+    "fontes": [
+     "Artemis"
+    ],
+    "links": [
+     "https://www.artemis.bm/news/alternative-reinsurance-capital-growth-outpaces-forecast-to-hit-146bn-in-2026-marsh-re-am-best/?utm_source=rss&utm_medium=rss&utm_campaign=alternative-reinsurance-capital-growth-outpaces-forecast-to-hit-146bn-in-2026-marsh-re-am-best"
+    ],
+    "citacao": {
+     "veiculo": "Artemis",
+     "quando": "29/12 07h45",
+     "link": "https://www.artemis.bm/news/alternative-reinsurance-capital-growth-outpaces-forecast-to-hit-146bn-in-2026-marsh-re-am-best/?utm_source=rss&utm_medium=rss&utm_campaign=alternative-reinsurance-capital-growth-outpaces-forecast-to-hit-146bn-in-2026-marsh-re-am-best",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Preços globais de seguros comerciais têm nono trimestre seguido de retração",
+    "texto": "O Relatório Global do Mercado de Seguros da Marsh Risk apontou recuo de 5% nos preços dos seguros comerciais no terceiro trimestre de 2026. Esta foi a nona queda trimestral consecutiva registrada no índice internacional, confirmando a trajetória de abrandamento das taxas comerciais.",
+    "regiao": "brasil",
+    "fontes": [
+     "Revista Cobertura"
+    ],
+    "links": [
+     "https://www.revistacobertura.com.br/noticias/estudos-de-mercado/precos-globais-de-seguros-comerciais-caem-5-no-terceiro-trimestre-de-2026-marcando-o-nono-trimestre-consecutivo-de-queda/"
+    ],
+    "citacao": {
+     "veiculo": "Revista Cobertura",
+     "quando": "28/12 20h03",
+     "link": "https://www.revistacobertura.com.br/noticias/estudos-de-mercado/precos-globais-de-seguros-comerciais-caem-5-no-terceiro-trimestre-de-2026-marcando-o-nono-trimestre-consecutivo-de-queda/",
+     "idioma": "pt",
+     "trecho": "De acordo com o mais recente Relatório Global do Mercado de Seguros (GIMI), divulgado pela Marsh Risk O post Preços globais de seguros comerciais caem 5% no terceiro…"
+    }
+   },
+   {
+    "titulo": "Investimentos de fundos dos EUA em títulos de catástrofe superam 11 bilhões",
+    "texto": "Fundos registrados nos Estados Unidos ampliaram significativamente a compra de bônus de catástrofe e títulos vinculados a seguros. Dados declarados à Comissão de Valores Mobiliários americana mostram que os ativos alocados ultrapassaram 11,7 bilhões de dólares, volume mais de quatro vezes maior que o de 2019.",
+    "regiao": "global",
+    "fontes": [
+     "Artemis"
+    ],
+    "links": [
+     "https://www.artemis.bm/news/cat-bond-and-ils-adoption-accelerates-in-us-registered-funds-11-7bn-of-assets-counted/?utm_source=rss&utm_medium=rss&utm_campaign=cat-bond-and-ils-adoption-accelerates-in-us-registered-funds-11-7bn-of-assets-counted"
+    ],
+    "citacao": {
+     "veiculo": "Artemis",
+     "quando": "29/12 11h00",
+     "link": "https://www.artemis.bm/news/cat-bond-and-ils-adoption-accelerates-in-us-registered-funds-11-7bn-of-assets-counted/?utm_source=rss&utm_medium=rss&utm_campaign=cat-bond-and-ils-adoption-accelerates-in-us-registered-funds-11-7bn-of-assets-counted",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "RBC Capital Markets cria unidade voltada a capital de seguradoras",
+    "texto": "O braço de banco de investimento do Royal Bank of Canada lançou a divisão Soluções de Capital Segurador. O objetivo do grupo financeiro é aproximar empresas e clientes institucionais dos recursos de longo prazo mantidos por companhias do setor de seguros e previdência.",
+    "regiao": "europa",
+    "fontes": [
+     "Reinsurance News"
+    ],
+    "links": [
+     "https://www.reinsurancene.ws/rbc-capital-markets-establishes-new-division-to-connect-businesses-with-insurance-backed-investment-capital/"
+    ],
+    "citacao": {
+     "veiculo": "Reinsurance News",
+     "quando": "29/12 05h00",
+     "link": "https://www.reinsurancene.ws/rbc-capital-markets-establishes-new-division-to-connect-businesses-with-insurance-backed-investment-capital/",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Grupo chinês PICC firma acordos de resseguro válidos por três anos",
+    "texto": "A PICC Property and Casualty assinou acordos com as subsidiárias PICC Reinsurance e PICC Hong Kong para operações de cessão e aceitação de riscos. O compromisso cobre negócios facultativos e contratuais e terá vigência a partir de primeiro de janeiro de 2027 até o fim de 2029.",
+    "regiao": "europa",
+    "fontes": [
+     "Reinsurance News"
+    ],
+    "links": [
+     "https://www.reinsurancene.ws/picc-pc-enters-multi-year-reinsurance-agreements-with-picc-re-picc-hk/"
+    ],
+    "citacao": {
+     "veiculo": "Reinsurance News",
+     "quando": "29/12 11h00",
+     "link": "https://www.reinsurancene.ws/picc-pc-enters-multi-year-reinsurance-agreements-with-picc-re-picc-hk/",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Cláusulas do seguro residencial exigem atenção com viagens de férias",
+    "texto": "Especialistas alertam para as condições de cobertura de seguros residenciais quando as casas ficam vazias no fim de ano. Detalhes como o período contínuo de ausência dos moradores, vestígios de arrombamento e a forma de infiltração da água de chuva podem limitar o pagamento de sinistros pelas seguradoras.",
+    "regiao": "brasil",
+    "fontes": [
+     "InfoMoney Seguros"
+    ],
+    "links": [
+     "https://www.infomoney.com.br/minhas-financas/casa-vazia-nas-ferias-o-que-o-seguro-residencial-cobre/"
+    ],
+    "citacao": {
+     "veiculo": "InfoMoney Seguros",
+     "quando": "28/12 13h00",
+     "link": "https://www.infomoney.com.br/minhas-financas/casa-vazia-nas-ferias-o-que-o-seguro-residencial-cobre/",
+     "idioma": "pt",
+     "trecho": "Tempo de ausência dos moradores, sinais de arrombamento e até a forma como a água da chuva entra no imóvel podem determinar o direito à indenização The post Casa vazia…"
+    }
+   }
+  ],
+  "roteiro": "Abrimos a editoria de Seguros e Corretoras acompanhando o cenário de apoio ao campo no Brasil. O Ministério da Agricultura confirmou a liberação de mais sessenta e cinco milhões e oitocentos mil reais para o Programa de Subvenção do Prêmio do Seguro Rural, o PSR, voltado a lavouras de grãos de verão nesta reta final de 2026. O recurso vem após uma resolução do Comitê Gestor Interministerial do Seguro Rural publicada nesta semana. Com essa movimentação de última hora, o governo federal deve fechar o ano com a execução de cerca de quarenta e seis por cento do orçamento total previsto, segundo reportagem do Globo Rural.\n\nNas negociações internacionais, o mercado de resseguro para catástrofes patrimoniais chega às renovações de primeiro de janeiro com um recuo expressivo nas cotações globais. Relatórios apresentados pela corretora Aon e pela divisão Marsh Re mostram que as taxas caíram entre quinze e vinte por cento ao redor do mundo. Essa redução acontece em virtude da grande oferta de capacidade das resseguradoras tradicionais e de investidores alternativos. Enquanto os preços recuam, a demanda por limites de proteção cresceu perto de cinco por cento, de acordo com o portal Reinsurance News.\n\nMesmo com esse alívio recente para os compradores de proteção patrimonial, o custo das apólices contra desastres naturais continua em patamar elevado se comparado ao histórico recente. Dados compilados pela Marsh Re revelam que os índices norte-americanos de proteção contra catástrofes ainda permanecem cerca de trinta e nove por cento acima do piso do último ciclo de mercado brando. As seguradoras buscam reforçar coberturas diante da severidade dos eventos climáticos recentes, segundo a publicação especializada Artemis.\n\nA abundância de recursos nas operações de transferência de risco foi impulsionada diretamente pelo capital alternativo. Levantamento recente da Marsh Re em conjunto com a agência de classificação de risco AM Best elevou a projeção para o encerramento do ano, indicando que esse volume atingirá cento e quarenta e seis bilhões de dólares. A marca consolida uma alta de dezenove por cento ao longo de 2026, superando as estimativas traçadas nos meses anteriores, de acordo com a cobertura do portal Artemis.\n\nEssa dinâmica de maior concorrência e alívio de custos também se estende para as apólices corporativas tradicionais no mundo inteiro. O Índice Global do Mercado de Seguros elaborado pela Marsh Risk registrou uma retração de cinco por cento nos prêmios comerciais no terceiro trimestre de 2026. Foi o nono trimestre seguido de queda nos preços internacionais, o que amplia o espaço para negociações favoráveis entre grandes clientes e corretores, segundo a Revista Cobertura.\n\nNo setor de investimentos sofisticados vinculados ao setor securitário, a busca por ativos de risco também atingiu recorde entre carteiras americanas. Registros oficiais da Securities and Exchange Commission, a comissão de valores mobiliários dos Estados Unidos, mostram que os fundos locais acumularam mais de onze bilhões e setecentos milhões de dólares em bônus de catástrofe e papéis correlatos. O volume sob gestão nesses instrumentos mais do que quadruplicou desde o fim de 2019, segundo análise detalhada pelo portal Artemis.\n\nDe olho nesse movimento do capital institucional, o RBC Capital Markets, braço financeiro do Royal Bank of Canada, anunciou a criação de uma área dedicada a soluções com lastro securitário. A nova divisão visa estruturar operações para conectar corporações ao capital paciente de longo prazo de companhias de seguro e fundos previdenciários. A iniciativa pretende explorar a crescente liquidez disponível no setor institucional, de acordo com informações da agência Reinsurance News.\n\nNa Ásia, grandes operadores continuam reorganizando suas carteiras de proteção entre subsidiárias para os próximos anos. A PICC Property and Casualty oficializou acordos plurianuais de resseguro com a PICC Reinsurance e a PICC Hong Kong, formalizados no dia vinte e nove de dezembro. Os contratos cobrem transações facultativas e contratuais a partir do início de 2027 até o encerramento de 2029, segundo comunicado publicado pela Reinsurance News.\n\nFechamos a edição com uma recomendação prática para o ouvinte brasileiro que está planejando viajar neste período de festas. Corretores e especialistas fazem um alerta para as regras do seguro residencial para imóveis que ficam desocupados por longos períodos. Cláusulas contratuais costumam estabelecer limites para a ausência contínua dos moradores, exigem sinais evidentes de arrombamento em caso de roubo e diferenciam infiltrações de alagamentos na hora de autorizar a indenização, segundo reportagem do InfoMoney."
+ },
+ {
+  "id": "clima",
+  "titulo": "Clima e Meio Ambiente",
+  "cor": "#12361F",
+  "cor2": "#3E8E4F",
+  "itens": [
+   {
+    "titulo": "Temporais atingem o Rio Grande do Sul enquanto Sudeste enfrenta onda de calor",
+    "texto": "O Instituto Nacional de Meteorologia colocou o Rio Grande do Sul sob alerta laranja devido a temporais com acumulados de até cem milímetros por dia, ventos fortes e granizo. Ao mesmo tempo, o Sudeste do país encara uma forte onda de calor, com previsão de recorde de temperatura na capital paulista. O contraste térmico afeta a rotina das cidades e as atividades no campo.",
+    "regiao": "brasil",
+    "fontes": [
+     "Globo Rural"
+    ],
+    "links": [
+     "https://globorural.globo.com/previsao-do-tempo/noticia/2026/12/quarta-feira-tera-temporais-no-rs-e-forte-onda-de-calor-no-sudeste.ghtml"
+    ],
+    "citacao": {
+     "veiculo": "Globo Rural",
+     "quando": "29/12 19h29",
+     "link": "https://globorural.globo.com/previsao-do-tempo/noticia/2026/12/quarta-feira-tera-temporais-no-rs-e-forte-onda-de-calor-no-sudeste.ghtml",
+     "idioma": "pt",
+     "trecho": "A previsão do tempo para esta quarta-feira (30/12) indica temporais no Rio Grande do Sul, com chance de alagamentos, e possível recorde de calor na cidade de São Paulo."
+    }
+   },
+   {
+    "titulo": "Seca e calor colocam em risco estimativas da safra de soja no Brasil Central",
+    "texto": "A combinação de calor intenso e escassez de precipitações durante o mês de dezembro acendeu o alerta para a safra brasileira de soja vinte e seis, vinte e sete. Segundo análise do banco Itaú BBA, lavouras de Mato Grosso e da região do Matopiba já apresentam estresse hídrico relevante. O cenário pode forçar cortes nas projeções oficiais de colheita.",
+    "regiao": "brasil",
+    "fontes": [
+     "Globo Rural"
+    ],
+    "links": [
+     "https://globorural.globo.com/agricultura/soja/noticia/2026/12/seca-eleva-risco-de-cortes-na-safra-de-soja-alerta-itau-bba.ghtml"
+    ],
+    "citacao": {
+     "veiculo": "Globo Rural",
+     "quando": "29/12 14h35",
+     "link": "https://globorural.globo.com/agricultura/soja/noticia/2026/12/seca-eleva-risco-de-cortes-na-safra-de-soja-alerta-itau-bba.ghtml",
+     "idioma": "pt",
+     "trecho": "A safra brasileira de soja 2026/27 está sob risco de revisões negativas nas estimativas de produção em razão do calor intenso e da irregularidade das chuvas em dezembro…"
+    }
+   },
+   {
+    "titulo": "Enchentes com até 400 milímetros causam perda total em lavouras do Rio Grande do Sul",
+    "texto": "Chuvas torrenciais que acumularam quatrocentos milímetros cobriram lavouras inteiras no interior gaúcho. Produtores rurais relataram perda integral das áreas recém-semeadas com soja, gerando desolação e prejuízos imediatos. O excesso de água no solo agora compromete o calendário de replantio e eleva o endividamento no setor.",
+    "regiao": "brasil",
+    "fontes": [
+     "Canal Rural"
+    ],
+    "links": [
+     "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/perdi-100-da-soja-produtor-do-rs-relata-drama-apos-enchentes-que-alagaram-lavouras/"
+    ],
+    "citacao": {
+     "veiculo": "Canal Rural",
+     "quando": "29/12 17h49",
+     "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/perdi-100-da-soja-produtor-do-rs-relata-drama-apos-enchentes-que-alagaram-lavouras/",
+     "idioma": "pt",
+     "trecho": "Chuvas acumuladas de até 400 mm provocaram alagamentos em áreas rurais do Rio Grande do Sul; produtores enfrentam prejuízos e incertezas sobre a safra 26/27 O post…"
+    }
+   },
+   {
+    "titulo": "Impactos climáticos do El Niño elevam preço do feijão em até 41%",
+    "texto": "O encarecimento da alimentação básica reflete a instabilidade meteorológica nas lavouras do Sul brasileiro. De acordo com levantamentos do índice de inflação, o feijão preto subiu quarenta e um por cento no ano e o carioca teve alta de trinta e seis por cento. A chuva contínua prejudicou o desenvolvimento e a colheita da primeira safra do grão.",
+    "regiao": "brasil",
+    "fontes": [
+     "Globo Rural"
+    ],
+    "links": [
+     "https://globorural.globo.com/agricultura/feijao/noticia/2026/12/feijao-ja-subiu-40percent-por-causa-do-el-nino.ghtml"
+    ],
+    "citacao": {
+     "veiculo": "Globo Rural",
+     "quando": "29/12 11h00",
+     "link": "https://globorural.globo.com/agricultura/feijao/noticia/2026/12/feijao-ja-subiu-40percent-por-causa-do-el-nino.ghtml",
+     "idioma": "pt",
+     "trecho": "O consumidor acostumado a comer feijão todos os dias já reparou que o preço da leguminosa está pesando mais no bolso nos últimos meses."
+    }
+   },
+   {
+    "titulo": "Clima adverso derruba colheita de trigo em 37% e impulsiona cotações",
+    "texto": "A produção brasileira de trigo sofreu uma queda acentuada em 2026, atingindo menos de cinco milhões de toneladas contra quase oito milhões no ciclo anterior. Dados da Companhia Nacional de Abastecimento apontam que temporais recorrentes no Sul reduziram a produtividade. Diante da oferta menor, o cereal encerra o ano com alta média de trinta e cinco por cento no mercado interno.",
+    "regiao": "brasil",
+    "fontes": [
+     "Globo Rural"
+    ],
+    "links": [
+     "https://globorural.globo.com/agricultura/trigo/noticia/2026/12/por-que-o-preco-do-trigo-subiu-36percent-em-2026.ghtml"
+    ],
+    "citacao": {
+     "veiculo": "Globo Rural",
+     "quando": "29/12 14h23",
+     "link": "https://globorural.globo.com/agricultura/trigo/noticia/2026/12/por-que-o-preco-do-trigo-subiu-36percent-em-2026.ghtml",
+     "idioma": "pt",
+     "trecho": "A produção brasileira de trigo recuou expressivamente em 2026, prejudicada pela redução da área cultivada e pelas condições climáticas adversas, especialmente o excesso…"
+    }
+   },
+   {
+    "titulo": "Tempestades violentas matam quatro e deixam 650 mil sem luz nos Estados Unidos",
+    "texto": "Um sistema severo de inverno no nordeste dos Estados Unidos provocou pelo menos quatro mortes, inundações generalizadas e cortes de energia elétrica em mais de seiscentas e cinquenta mil residências e empresas. O temporal interrompeu viagens de fim de ano com rajadas de vento e fortes precipitações. Ao mesmo tempo, a Costa Oeste norte-americana se prepara para outra frente de tempestades intensas.",
+    "regiao": "eua",
+    "fontes": [
+     "BBC World",
+     "Insurance Journal"
+    ],
+    "links": [
+     "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+     "https://www.insurancejournal.com/news/east/2026/12/29/897298.htm"
+    ],
+    "citacao": {
+     "veiculo": "BBC World",
+     "quando": "29/12 23h28",
+     "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Incêndios florestais mantêm crise no mercado de seguros da Califórnia",
+    "texto": "Os recorrentes desastres causados por queimadas e secas no oeste norte-americano consolidaram o colapso na oferta de apólices residenciais particulares ao longo de 2026. A dificuldade de contratação e os custos exorbitantes empurraram milhares de moradores para o plano estadual de última instância. Ações judiciais e saídas de grandes seguradoras marcaram o debate ambiental e econômico na região.",
+    "regiao": "eua",
+    "fontes": [
+     "Insurance Journal"
+    ],
+    "links": [
+     "https://www.insurancejournal.com/news/west/2026/12/30/897230.htm"
+    ],
+    "citacao": {
+     "veiculo": "Insurance Journal",
+     "quando": "30/12 03h00",
+     "link": "https://www.insurancejournal.com/news/west/2026/12/30/897230.htm",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Desastres climáticos extremos marcam o balanço global de 2026",
+    "texto": "O ano de 2026 foi caracterizado por eventos extremos de grande impacto humano e ecológico em vários continentes. Entre os episódios mais graves esteve o colapso de uma geleira e paredão rochoso no Himalaia, que provocou inundações históricas no Nepal, além de ondas severas de calor na Europa. Especialistas apontam a aceleração do aquecimento global como fator determinante para a intensidade dessas tragédias.",
+    "regiao": "global",
+    "fontes": [
+     "Korea Herald"
+    ],
+    "links": [
+     "https://www.koreaherald.com/article/10984207"
+    ],
+    "citacao": {
+     "veiculo": "Korea Herald",
+     "quando": "30/12 02h04",
+     "link": "https://www.koreaherald.com/article/10984207",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Ucrânia acelera expansão de energia renovável para reforçar sistema elétrico",
+    "texto": "Mesmo sob o impacto da guerra, a Ucrânia deve conectar neste ano mais capacidade de geração solar e eólica do que em qualquer período recente. Os novos empreendimentos têm capacidade para abastecer cerca de dois milhões de lares, segundo dados do setor. A estratégia busca reconstruir a infraestrutura energética com fontes descentralizadas e sustentáveis.",
+    "regiao": "europa",
+    "fontes": [
+     "The Guardian World"
+    ],
+    "links": [
+     "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power"
+    ],
+    "citacao": {
+     "veiculo": "The Guardian World",
+     "quando": "29/12 03h00",
+     "link": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
+     "idioma": "en",
+     "trecho": ""
+    }
+   }
+  ],
+  "roteiro": "Abrimos agora o nosso bloco de clima e meio ambiente, acompanhando um país dividido por extremos meteorológicos bem neste encerramento de ano. O Rio Grande do Sul está sob alerta laranja emitido pelo Instituto Nacional de Meteorologia, o Inmet. Há previsão de temporais severos com até cem milímetros de chuva em um único dia, rajadas de vento e risco de granizo. Enquanto isso, o Sudeste enfrenta uma forte onda de calor, com os termômetros na cidade de São Paulo ameaçando quebrar recordes históricos de temperatura, segundo o Globo Rural.\n\nEssa gangorra no tempo já traz prejuízos concretos para a agricultura brasileira. No Brasil Central, a combinação de calor escaldante e falta de chuvas em dezembro acendeu o sinal vermelho para a safra de soja do ciclo vinte e seis, vinte e sete. As maiores preocupações estão nos estados de Mato Grosso e na região do Matopiba, que reúne Maranhão, Tocantins, Piauí e Bahia. As plantas enfrentam déficit de água bem no momento em que mais precisam de umidade, e o banco Itaú BBA alerta que cortes nas projeções de colheita devem ser inevitáveis.\n\nSe no Centro-Oeste falta chuva, no Sul o excesso de água virou pesadelo para quem vive da terra. Acumulados impressionantes de até quatrocentos milímetros causaram inundações em várias cidades gaúchas. Relatos de agricultores apontam perdas completas em lavouras inteiras de soja que haviam acabado de ser plantadas. Com o solo completamente encharcado e as sementes apodrecidas debaixo d’água, a incerteza sobre como financiar um novo plantio domina a rotina dos produtores rurais, de acordo com o Canal Rural.\n\nE esses descompassos no campo chegam depressa à mesa de quem vai às compras. O consumidor já sentiu no bolso o salto no preço do feijão ao longo dos últimos meses. O feijão preto subiu quarenta e um por cento e a variedade carioca aumentou trinta e seis por cento, segundo medições do IPCA-15. A explicação técnica para essa disparada vem do fenômeno El Niño, responsável pelas tempestades contínuas que prejudicaram a primeira colheita da leguminosa no Sul do país, de acordo com a reportagem do Globo Rural.\n\nOutro alimento essencial que sofreu o impacto direto das alterações climáticas foi o trigo. A produção nacional despencou trinta e sete por cento na safra deste ano, caindo para menos de cinco milhões de toneladas. No ciclo anterior, o Brasil havia colhido quase oito milhões de toneladas do grão. A área plantada encolheu e as chuvas torrenciais no Sul estragaram a qualidade das espigas. Com oferta escassa, as cotações subiram trinta e cinco por cento no mercado nacional, segundo dados da Companhia Nacional de Abastecimento, a Conab.\n\nNas Américas, os extremos também causam tragédias e transtornos no cotidiano. No nordeste dos Estados Unidos, uma violenta tempestade de inverno com fortes nevascas, enchentes e ventos destrutivos deixou quatro mortos e cortou a energia de mais de seiscentas e cinquenta mil residências e empresas. O tráfego de fim de ano virou um caos nas estradas da região da Nova Inglaterra. E na Costa Oeste americana, a população já está sob aviso para a chegada iminente de novos temporais severos, informam a BBC e o Insurance Journal.\n\nAinda nos Estados Unidos, a crise climática continua desestruturando a vida financeira dos moradores da Califórnia. O ano encerra com o mercado imobiliário em alerta devido aos incêndios florestais devastadores. As grandes seguradoras cancelaram apólices ou elevaram os preços a patamares impagáveis, forçando famílias a recorrerem ao plano emergencial criado pelo estado. O tema virou centro de disputas judiciais e mostra como o aumento das queimadas transforma o acesso à moradia segura em um desafio diário, segundo a revista Insurance Journal.\n\nOlhando para o panorama internacional, o ano que termina deixa marcas profundas causadas pelo aquecimento da Terra. No Nepal, o rompimento de uma parede gigantesca de rocha e geleira no Himalaia provocou uma das inundações mais mortais da história do país asiático, bloqueando vales inteiros. A Europa também enfrentou semanas consecutivas de ondas de calor sufocante e secas severas. Especialistas ouvidos pelo jornal Korea Herald destacam que essas catástrofes extremas de 2026 reforçam a necessidade de medidas globais urgentes para conter os danos climáticos.\n\nPor fim, uma notícia de superação que alia segurança e transição energética vem da Ucrânia. Mesmo enfrentando quase cinco anos de guerra em grande escala e ataques à sua infraestrutura, o país deve alcançar a maior expansão de energia limpa desde o início dos conflitos. A nova capacidade instalada em usinas solares e parques eólicos será suficiente para abastecer quase dois milhões de lares, segundo dados do setor publicados pelo The Guardian. A aposta na descentralização renovável garante luz para as cidades e reduz as emissões de gases poluentes."
+ },
+ {
+  "id": "tecnologia",
+  "titulo": "Tecnologia",
+  "cor": "#14254A",
+  "cor2": "#2F5DA8",
+  "itens": [
+   {
+    "titulo": "Novo prazo para recursos de internet em escolas públicas",
+    "texto": "Os estados e o Distrito Federal ganharam um novo prazo para aplicar recursos federais na expansão da internet em escolas públicas. A data limite agora é trinta e um de dezembro de dois mil e vinte e oito. A medida está na Lei quinze mil seiscentos e onze de dois mil e vinte e seis, segundo a Agência Senado.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Senado"
+    ],
+    "links": [
+     "https://www12.senado.leg.br/noticias/materias/2026/12/29/estados-tem-novo-prazo-para-uso-de-recursos-destinados-a-internet-em-escolas-publicas"
+    ],
+    "citacao": {
+     "veiculo": "Agência Senado",
+     "quando": "29/12 14h23",
+     "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/estados-tem-novo-prazo-para-uso-de-recursos-destinados-a-internet-em-escolas-publicas",
+     "idioma": "pt",
+     "trecho": "Os estados e o Distrito Federal têm novo prazo para aplicar os recursos da União destinados à ampliação do acesso à internet nas escolas públicas: até 31 de dezembro de…"
+    }
+   },
+   {
+    "titulo": "Críticas de Taiwan a declarações de Trump sobre chips",
+    "texto": "Autoridades de Taiwan afirmam que declarações recentes do presidente americano prejudicam os esforços na cadeia de suprimentos de chips. A polêmica envolve postagens sobre a fabricação de semicondutores. A informação foi divulgada pela Euronews.",
+    "regiao": "europa",
+    "fontes": [
+     "Euronews"
+    ],
+    "links": [
+     "https://www.euronews.com/2026/12/30/taiwan-says-trumps-repeated-suggestions-the-island-is-part-of-china-hurt-chip-supply-chain"
+    ],
+    "citacao": {
+     "veiculo": "Euronews",
+     "quando": "30/12 02h24",
+     "link": "https://www.euronews.com/2026/12/30/taiwan-says-trumps-repeated-suggestions-the-island-is-part-of-china-hurt-chip-supply-chain",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Expectativas para a regulação de tecnologia no Congresso dos Estados Unidos",
+    "texto": "Parlamentares democratas planejam colocar em prática novas regras para grandes empresas de tecnologia e inteligência artificial. O foco inclui a responsabilização do setor e o impacto energético de centros de dados. Os detalhes foram publicados pelo The Verge.",
+    "regiao": "eua",
+    "fontes": [
+     "The Verge"
+    ],
+    "links": [
+     "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
+    ],
+    "citacao": {
+     "veiculo": "The Verge",
+     "quando": "29/12 10h00",
+     "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Previsões de cibersegurança para o próximo ano",
+    "titulo_curto": "Previsões de cibersegurança",
+    "texto": "Especialistas apontam desafios na área de cibersegurança após um ano marcado por falhas e ataques digitais globais. Atualizações de software e falhas em inteligência artificial estiveram entre os principais problemas recentes. O tema foi analisado pelo MIT Technology Review.",
+    "regiao": "eua",
+    "fontes": [
+     "MIT Technology Review"
+    ],
+    "links": [
+     "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/"
+    ],
+    "citacao": {
+     "veiculo": "MIT Technology Review",
+     "quando": "29/12 07h00",
+     "link": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Vazamento do código-fonte do Windows 3.1",
+    "texto": "O código-fonte do sistema operacional Windows três ponto um, lançado em mil novecentos e noventa e dois, apareceu na internet dentro de um arquivo de instalação. O material continha referências históricas da época. A notícia é do Tecnoblog.",
+    "regiao": "brasil",
+    "fontes": [
+     "Tecnoblog"
+    ],
+    "links": [
+     "https://tecnoblog.net/noticias/codigo-fonte-do-windows-3-1-vaza-na-web-com-piadas-sobre-trump-e-bill-gates/"
+    ],
+    "citacao": {
+     "veiculo": "Tecnoblog",
+     "quando": "29/12 06h48",
+     "link": "https://tecnoblog.net/noticias/codigo-fonte-do-windows-3-1-vaza-na-web-com-piadas-sobre-trump-e-bill-gates/",
+     "idioma": "pt",
+     "trecho": "Versão do sistema operacional de 1992 é publicada no Internet Archive dentro de um CD de instalação da IBM."
+    }
+   },
+   {
+    "titulo": "Investimentos da Nvidia em inteligência artificial e robótica",
+    "texto": "A empresa de semicondutores Nvidia aplicou recursos em mais de cem empresas emergentes de inteligência artificial nos últimos anos. Os investimentos buscam consolidar a atuação da gigante tecnológica no setor. A informação é do TechCrunch AI.",
+    "regiao": "eua",
+    "fontes": [
+     "TechCrunch AI"
+    ],
+    "links": [
+     "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
+    ],
+    "citacao": {
+     "veiculo": "TechCrunch AI",
+     "quando": "29/12 13h05",
+     "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Mudanças na hierarquia tecnológica na Coreia do Sul com inteligência artificial",
+    "texto": "Provedores de serviços de tecnologia da informação na Coreia do Sul superaram o valor de mercado de tradicionais gigantes da internet. O avanço da inteligência artificial impulsionou novos modelos de negócios no país asiático. O dado foi divulgado pelo Korea Herald.",
+    "regiao": "asia",
+    "fontes": [
+     "Korea Herald"
+    ],
+    "links": [
+     "https://www.koreaherald.com/article/10984228"
+    ],
+    "citacao": {
+     "veiculo": "Korea Herald",
+     "quando": "30/12 02h17",
+     "link": "https://www.koreaherald.com/article/10984228",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Motorola lança provocações em anúncio de celular dobrável",
+    "texto": "A fabricante Motorola divulgou materiais promocionais do novo aparelho dobrável Moto Razr Flex vinte e sete, destacando o design compacto em comparação com concorrentes. O dispositivo já recebeu homologação da Agência Nacional de Telecomunicações, segundo o Tecnoblog.",
+    "regiao": "brasil",
+    "fontes": [
+     "Tecnoblog"
+    ],
+    "links": [
+     "https://tecnoblog.net/noticias/motorola-provoca-apple-em-teaser-de-novo-celular-dobravel/"
+    ],
+    "citacao": {
+     "veiculo": "Tecnoblog",
+     "quando": "29/12 11h53",
+     "link": "https://tecnoblog.net/noticias/motorola-provoca-apple-em-teaser-de-novo-celular-dobravel/",
+     "idioma": "pt",
+     "trecho": "Moto Razr Flex 27 é quase 8 mm mais estreito que iPhone Duo. Já homologado pela Anatel, aparelho será lançado em janeiro."
+    }
+   },
+   {
+    "titulo": "Discussões sobre mineração de hélio-três na Lua",
+    "texto": "Empresas e especialistas discutem a viabilidade e os desafios tecnológicos de extrair recursos valiosos na superfície lunar. A iniciativa enfrenta debates sobre prazos e viabilidade científica a longo prazo, conforme publicado pelo Euractiv.",
+    "regiao": "europa",
+    "fontes": [
+     "Euractiv"
+    ],
+    "links": [
+     "https://www.rapporteur.com/news/mining-the-moon-a-quantum-leap-too-far/"
+    ],
+    "citacao": {
+     "veiculo": "Euractiv",
+     "quando": "29/12 02h00",
+     "link": "https://www.rapporteur.com/news/mining-the-moon-a-quantum-leap-too-far/",
+     "idioma": "en",
+     "trecho": ""
+    }
+   }
+  ],
+  "roteiro": "Seguimos agora com as principais notícias do universo da tecnologia, inovação e mercado digital neste final de ano. Vamos começar falando sobre a educação pública no Brasil e um importante fôlego financeiro para a área de conectividade nas escolas de todo o país. Os estados e o Distrito Federal ganharam um novo prazo para aplicar os recursos federais destinados à expansão da internet nas instituições de ensino. A data limite agora é trinta e um de dezembro de dois mil e vinte e oito, permitindo que as redes de ensino tenham mais tempo para contratar serviços de conexão e adquirir equipamentos tecnológicos para alunos e professores. A prorrogação foi oficializada por meio de lei federal sancionada recentemente pelo governo, garantindo suporte prolongado à infraestrutura digital educacional, segundo a Agência Senado.\n\nMudando o foco para o cenário internacional e a indústria de semicondutores, autoridades em Taiwan expressaram preocupação com declarações recentes vindas dos Estados Unidos. Representantes do governo taiwanês afirmam que postagens e comentários sobre a soberania da ilha e a fabricação de chips acabam prejudicando os esforços globais na cadeia de suprimentos de tecnologia. A disputa envolve discussões sensíveis sobre a dependência internacional de componentes eletrônicos e o papel estratégico do território asiático na produção de microchips, segundo a Euronews.\n\nAinda nos Estados Unidos, o cenário político se prepara para debates intensos sobre o futuro da regulamentação tecnológica no início do ano. Parlamentares democratas planejam colocar em prática novas regras voltadas para as grandes empresas de tecnologia e sistemas de inteligência artificial. O foco das propostas legislativas inclui maior responsabilização corporativa e a discussão sobre o impacto energético gerado por novos centros de dados, conforme detalhado pelo The Verge.\n\nE os desafios digitais continuam em pauta quando olhamos para a segurança da informação e os riscos enfrentados por governos e corporações. Especialistas em tecnologia apontam previsões preocupantes para o setor de cibersegurança após um período marcado por falhas sistêmicas, ataques virtuais e interrupções em serviços globais. A corrida para implementar correções rápidas em códigos gerados ou analisados por inteligência artificial tem gerado vulnerabilidades adicionais, exigindo maior atenção das empresas no próximo ano, de acordo com o MIT Technology Review.\n\nPassando para curiosidades e marcos históricos da informática, entusiastas da tecnologia registraram o vazamento do código-fonte original do sistema operacional Windows três ponto um. Lançado originalmente em mil novecentos e noventa e dois, o sistema apareceu na internet dentro de arquivos de instalação preservados em mídias antigas, trazendo registros e referências bem humoradas da época dos primórdios da computação pessoal, segundo informações do Tecnoblog.\n\nNo mercado de investimentos voltados para a inovação, a fabricante de semicondutores Nvidia intensificou sua presença nos últimos anos com aportes financeiros expressivos em mais de cem empresas emergentes focadas em inteligência artificial e robótica. A estratégia consolida a influência da gigante tecnológica sobre novos ecossistemas de desenvolvimento de hardware e software avançado, conforme apontado pelo TechCrunch AI.\n\nEnquanto isso, na Ásia, o avanço da inteligência artificial está provocando uma verdadeira reestruturação na hierarquia corporativa da Coreia do Sul. Provedores de serviços de tecnologia da informação superaram o valor de mercado de tradicionais gigantes da internet no país. A corrida pela adoção de ferramentas inteligentes abriu novas oportunidades de negócios para o setor corporativo, alterando o peso econômico das empresas locais, segundo o Korea Herald.\n\nNo mercado de dispositivos móveis, a fabricante Motorola gerou expectativa ao divulgar materiais promocionais do novo aparelho dobrável Moto Razr Flex vinte e sete. O material destaca o design compacto do smartphone em comparação com concorrentes diretos, reforçando que o modelo já passou pelos processos de homologação regulatória no mercado brasileiro, de acordo com o Tecnoblog.\n\nPara encerrar esta seção, pesquisadores e empresas europeias debatem os limites e a viabilidade da mineração espacial, com foco na extração de hélio-três na superfície lunar. O projeto envolve tecnologias avançadas de resfriamento quântico, embora analistas apontem que a exploração comercial desses recursos ainda pode levar décadas para se tornar realidade, segundo o Euractiv."
+ },
+ {
+  "id": "ia",
+  "titulo": "Inteligência Artificial",
+  "cor": "#2A1B4A",
+  "cor2": "#6A4FB3",
+  "itens": [
+   {
+    "titulo": "Comissão da Câmara aprova projeto que criminaliza conteúdo sexual gerado por IA",
+    "texto": "A Comissão da Câmara dos Deputados aprovou um projeto de lei que torna crime a criação de conteúdo sexual utilizando inteligência artificial sem autorização. O texto ainda precisa passar pela análise do Plenário da Casa. A medida busca combater abusos e a proliferação de materiais íntimos falsos gerados por tecnologia.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Câmara"
+    ],
+    "links": [
+     "https://www.camara.leg.br/noticias/1332967-comissao-aprova-projeto-que-criminaliza-conteudo-sexual-criado-por-ia-sem-autorizacao"
+    ],
+    "citacao": {
+     "veiculo": "Agência Câmara",
+     "quando": "29/12 09h51",
+     "link": "https://www.camara.leg.br/noticias/1332967-comissao-aprova-projeto-que-criminaliza-conteudo-sexual-criado-por-ia-sem-autorizacao",
+     "idioma": "pt",
+     "trecho": "Texto ainda será analisado pelo Plenário da Câmara"
+    }
+   },
+   {
+    "titulo": "Robô de inteligência artificial negocia cacau com produtores na Bahia",
+    "texto": "Produtores de cacau do sul da Bahia estão utilizando ferramentas de inteligência artificial para negociar suas colheitas diretamente pelo aplicativo de mensagens WhatsApp. A tecnologia foi desenvolvida pela agtech cerradoX para conectar os agricultores às grandes processadoras da amêndoa de forma automatizada. A inovação agiliza as transações comerciais no setor agrícola regional, segundo o Globo Rural.",
+    "regiao": "brasil",
+    "fontes": [
+     "Globo Rural"
+    ],
+    "links": [
+     "https://globorural.globo.com/agricultura/cacau/noticia/2026/12/uma-ia-que-negocia-cacau-atrai-produtores-no-sul-da-bahia.ghtml"
+    ],
+    "citacao": {
+     "veiculo": "Globo Rural",
+     "quando": "29/12 05h02",
+     "link": "https://globorural.globo.com/agricultura/cacau/noticia/2026/12/uma-ia-que-negocia-cacau-atrai-produtores-no-sul-da-bahia.ghtml",
+     "idioma": "pt",
+     "trecho": "O uso da inteligência artificial, que parece não ter limites, chegou à comercialização de cacau."
+    }
+   },
+   {
+    "titulo": "Fone com gravação e transcrição por inteligência artificial é homologado no Brasil",
+    "texto": "O fone de ouvido Nothing Ear Note foi oficialmente homologado no país e traz recursos avançados de gravação e transcrição de conversas com suporte de inteligência artificial. O dispositivo permite registrar reuniões mesmo quando o usuário está sem o telefone celular por perto. A novidade amplia o acesso a ferramentas portáteis de produtividade no mercado nacional, de acordo com o Tecnoblog.",
+    "regiao": "brasil",
+    "fontes": [
+     "Tecnoblog"
+    ],
+    "links": [
+     "https://tecnoblog.net/noticias/fone-que-grava-e-transcreve-conversas-com-ia-e-homologado-no-brasil/"
+    ],
+    "citacao": {
+     "veiculo": "Tecnoblog",
+     "quando": "29/12 11h10",
+     "link": "https://tecnoblog.net/noticias/fone-que-grava-e-transcreve-conversas-com-ia-e-homologado-no-brasil/",
+     "idioma": "pt",
+     "trecho": "Nothing Ear (Note) consegue gravar reuniões mesmo sem o celular por perto. Fone que grava e transcreve conversas com IA é homologado no Brasil"
+    }
+   },
+   {
+    "titulo": "Chefe de inteligência artificial da Meta prevê substituição humana",
+    "texto": "O chefe de inteligência artificial da empresa Meta, Alexandr Wang, afirmou durante um encontro com empresários no Vale do Silício que a tecnologia será superior aos humanos na criação de negócios e geração de dinheiro. Ele declarou que a inteligência artificial acabará por suplantar as pessoas no ambiente corporativo. A declaração gerou debates sobre o futuro do trabalho e o impacto da automação, segundo o jornal El País América.",
+    "regiao": "latam",
+    "fontes": [
+     "El País América"
+    ],
+    "links": [
+     "https://elpais.com/us/2026-12-30/el-jefe-de-ia-de-meta-califica-de-retrasados-a-los-humanos-y-vaticina-que-la-tecnologia-terminara-por-suplantarlos.html"
+    ],
+    "citacao": {
+     "veiculo": "El País América",
+     "quando": "29/12 22h38",
+     "link": "https://elpais.com/us/2026-12-30/el-jefe-de-ia-de-meta-califica-de-retrasados-a-los-humanos-y-vaticina-que-la-tecnologia-terminara-por-suplantarlos.html",
+     "idioma": "es",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Escritor australiano premiado é acusado de uso massivo de inteligência artificial",
+    "texto": "O autor australiano Kailum Graves foi acusado de utilizar inteligência artificial generativa na criação de poesias e textos que garantiram a ele diversos prêmios literários em seu ano de estreia. O escritor negou as acusações, mas algumas das instituições organizadoras dos concursos manifestaram preocupação séria com a origem das obras. O caso levanta discussões éticas sobre autenticidade na literatura contemporânea, conforme publicou o jornal The Guardian.",
+    "regiao": "europa",
+    "fontes": [
+     "The Guardian World"
+    ],
+    "links": [
+     "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai"
+    ],
+    "citacao": {
+     "veiculo": "The Guardian World",
+     "quando": "29/12 19h09",
+     "link": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Google relata furto de código avançado de inteligência artificial em ataque cibernético",
+    "texto": "A empresa Google informou que códigos avançados de inteligência artificial foram roubados durante um ataque cibernético ocorrido no período de Natal. O incidente soma-se a uma onda recente de invasões virtuais associadas ao avanço de novos sistemas tecnológicos complexos. A ocorrência reforça preocupações globais com a segurança de dados estratégicos, segundo a rede BBC World.",
+    "regiao": "europa",
+    "fontes": [
+     "BBC World"
+    ],
+    "links": [
+     "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+    ],
+    "citacao": {
+     "veiculo": "BBC World",
+     "quando": "30/12 00h43",
+     "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Coreia do Sul avança com agentes de inteligência artificial no setor financeiro",
+    "texto": "As autoridades financeiras da Coreia do Sul anunciaram o lançamento de programas piloto para o uso de agentes de inteligência artificial no setor bancário a partir do primeiro trimestre de dois mil e vinte e sete. A tecnologia auxiliará em tarefas rotineiras, como transferências de dinheiro e atendimento ao cliente. A iniciativa integra os esforços de modernização econômica do país asiático, de acordo com o jornal Korea Herald.",
+    "regiao": "asia",
+    "fontes": [
+     "Korea Herald"
+    ],
+    "links": [
+     "https://www.koreaherald.com/article/10984244"
+    ],
+    "citacao": {
+     "veiculo": "Korea Herald",
+     "quando": "30/12 02h32",
+     "link": "https://www.koreaherald.com/article/10984244",
+     "idioma": "en",
+     "trecho": ""
+    }
+   }
+  ],
+  "roteiro": "Vamos agora falar sobre as principais novidades e os impactos da inteligência artificial no Brasil e no mundo. A tecnologia avança rapidamente e gera debates sobre regulação, mercado de trabalho e segurança.\n\nNo cenário nacional, a Comissão da Câmara dos Deputados aprovou um projeto de lei que torna crime a criação de conteúdo sexual utilizando inteligência artificial sem autorização. O texto ainda precisa passar pela análise do Plenário da Casa. A medida busca combater abusos e a proliferação de materiais íntimos falsos gerados por tecnologia, segundo a Agência Câmara.\n\nAinda no país, produtores de cacau do sul da Bahia estão utilizando ferramentas de inteligência artificial para negociar suas colheitas diretamente pelo aplicativo de mensagens WhatsApp. A tecnologia foi desenvolvida pela empresa cerradoX para conectar os agricultores às grandes processadoras da amêndoa de forma automatizada. A inovação agiliza as transações comerciais no setor agrícola regional, de acordo com o Globo Rural.\n\nE no mercado de tecnologia portátil, o fone de ouvido Nothing Ear Note foi oficialmente homologado no Brasil e traz recursos avançados de gravação e transcrição de conversas com suporte de inteligência artificial. O dispositivo permite registrar reuniões mesmo quando o usuário está sem o telefone celular por perto. A novidade amplia o acesso a ferramentas portáteis de produtividade no mercado nacional, segundo o Tecnoblog.\n\nPassando para a América Latina, o chefe de inteligência artificial da empresa Meta, Alexandr Wang, afirmou durante um encontro com empresários no Vale do Silício que a tecnologia será superior aos humanos na criação de negócios e geração de dinheiro. Ele declarou que a inteligência artificial acabará por suplantar as pessoas no ambiente corporativo. A declaração gerou debates sobre o futuro do trabalho e o impacto da automação, de acordo com o jornal El País América.\n\nNa Europa, o autor australiano Kailum Graves foi acusado de utilizar inteligência artificial generativa na criação de poesias e textos que garantiram a ele diversos prêmios literários em seu ano de estreia. O escritor negou as acusações, mas algumas das instituições organizadoras dos concursos manifestaram preocupação séria com a origem das obras. O caso levanta discussões éticas sobre autenticidade na literatura contemporânea, conforme publicou o jornal The Guardian.\n\nAinda no continente europeu, a empresa Google informou que códigos avançados de inteligência artificial foram roubados durante um ataque cibernético ocorrido no período de Natal. O incidente soma-se a uma onda recente de invasões virtuais associadas ao avanço de novos sistemas tecnológicos complexos. A ocorrência reforça preocupações globais com a segurança de dados estratégicos, segundo a rede BBC World.\n\nFechando o giro na Ásia, as autoridades financeiras da Coreia do Sul anunciaram o lançamento de programas piloto para o uso de agentes de inteligência artificial no setor bancário a partir do primeiro trimestre de dois mil e vinte e sete. A tecnologia auxiliará em tarefas rotineiras, como transferências de dinheiro e atendimento ao cliente. A iniciativa integra os esforços de modernização econômica do país asiático, de acordo com o jornal Korea Herald."
+ },
+ {
+  "id": "saude",
+  "titulo": "Saúde",
+  "cor": "#0B3B3F",
+  "cor2": "#1C8C8C",
+  "itens": [
+   {
+    "titulo": "Assistência integral pelo SUS a vítimas de queimaduras",
+    "texto": "Vítimas de queimaduras passam a ter direito a tratamento integral pelo Sistema Único de Saúde, conforme nova lei publicada no Diário Oficial da União. A norma garante acesso a recursos para reabilitação física, estética, psicológica, educacional e profissional, abrangendo todas as etapas da recuperação segundo a Agência Senado.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Senado"
+    ],
+    "links": [
+     "https://www12.senado.leg.br/noticias/materias/2026/12/29/lei-garante-assistencia-integral-pelo-sus-a-vitimas-de-queimaduras"
+    ],
+    "citacao": {
+     "veiculo": "Agência Senado",
+     "quando": "29/12 14h30",
+     "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/lei-garante-assistencia-integral-pelo-sus-a-vitimas-de-queimaduras",
+     "idioma": "pt",
+     "trecho": "Vítimas de queimaduras terão direito a tratamento integral pelo Sistema Único de Saúde (SUS), incluindo o cuidado com sequelas de qualquer natureza."
+    }
+   },
+   {
+    "titulo": "Crise de verbas afeta saúde no leste do Mediterrâneo",
+    "fonte": [
+     "ONU News (PT)"
+    ],
+    "texto": "A Organização Mundial da Saúde alertou para uma grave crise de verbas que impede o atendimento de saúde no leste do Mediterrâneo. A região enfrenta o fechamento de serviços e falhas em equipamentos críticos, enquanto o Líbano possui recursos garantidos apenas até o final de março, de acordo com a ONU News.",
+    "regiao": "global",
+    "links": [
+     "https://news.un.org/feed/view/pt/story/2026/12/1855256"
+    ],
+    "fontes": [],
+    "citacao": {
+     "veiculo": "ONU News (PT)",
+     "quando": "29/12 09h00",
+     "link": "https://news.un.org/feed/view/pt/story/2026/12/1855256",
+     "idioma": "pt",
+     "trecho": "Região enfrenta fechamento de serviços de saúde, redução de operações por equipes médicas e tem população sem acesso a cuidados de saúde essenciais; falha de…"
+    }
+   },
+   {
+    "titulo": "Distribuição de cordão de girassóis pelo SUS",
+    "texto": "O Sistema Único de Saúde deverá distribuir obrigatoriamente cordões de fita com desenhos de girassóis para identificar pessoas com deficiências ocultas. A determinação consta na Lei quinze mil seiscentos e dois, de dois mil e vinte e seis, que incluiu a exigência no Estatuto da Pessoa com Deficiência, segundo a Agência Senado.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Senado"
+    ],
+    "links": [
+     "https://www12.senado.leg.br/noticias/materias/2026/12/29/sus-devera-distribuir-cordao-de-girassois-para-identificar-pessoas-com-deficiencias-ocultas"
+    ],
+    "citacao": {
+     "veiculo": "Agência Senado",
+     "quando": "29/12 15h16",
+     "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/sus-devera-distribuir-cordao-de-girassois-para-identificar-pessoas-com-deficiencias-ocultas",
+     "idioma": "pt",
+     "trecho": "O Sistema Único de Saúde (SUS) deverá distribuir obrigatoriamente cordões de fita com desenhos de girassóis para identificar pessoas com deficiências ocultas."
+    }
+   },
+   {
+    "titulo": "Centralização de compras de medicamentos na Bulgária",
+    "texto": "A Bulgária planeja centralizar a compra de medicamentos hospitalares após um escândalo envolvendo remédios para câncer. O estado passará a negociar os preços diretamente para os hospitais, embora persistam dúvidas sobre como assegurar que os produtos cheguem efetivamente aos pacientes, de acordo com o portal Euractiv.",
+    "regiao": "europa",
+    "fontes": [
+     "Euractiv"
+    ],
+    "links": [
+     "https://www.rapporteur.com/news/bulgaria-to-centralise-hospital-drug-buying-after-cancer-medicines-scandal/"
+    ],
+    "citacao": {
+     "veiculo": "Euractiv",
+     "quando": "29/12 05h30",
+     "link": "https://www.rapporteur.com/news/bulgaria-to-centralise-hospital-drug-buying-after-cancer-medicines-scandal/",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Semana Nacional de Enfrentamento das Parasitoses Intestinais",
+    "texto": "Uma nova legislação instituiu a Semana Nacional de Enfrentamento das Parasitoses Intestinais, que será celebrada anualmente na semana que compreender o dia vinte e cinco de junho. A norma estabelece a realização de campanhas direcionadas à prevenção, ao diagnóstico e ao tratamento, segundo a Agência Senado.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Senado"
+    ],
+    "links": [
+     "https://www12.senado.leg.br/noticias/materias/2026/12/29/lei-institui-a-semana-nacional-de-enfrentamento-das-parasitoses-intestinais"
+    ],
+    "citacao": {
+     "veiculo": "Agência Senado",
+     "quando": "29/12 13h32",
+     "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/lei-institui-a-semana-nacional-de-enfrentamento-das-parasitoses-intestinais",
+     "idioma": "pt",
+     "trecho": "A Semana Nacional de Enfrentamento das Parasitoses Intestinais será celebrada, anualmente, na semana que compreender o dia 25 de junho."
+    }
+   },
+   {
+    "titulo": "Veto à inclusão da equoterapia no SUS",
+    "texto": "O governo federal vetou a inclusão da equoterapia entre as práticas terapêuticas previstas pelo Sistema Único de Saúde. O veto presidencial ainda será analisado pelo Congresso Nacional, lembrando que a prática já é oferecida como modalidade de reabilitação em alguns locais, conforme informou a Agência Câmara.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Câmara"
+    ],
+    "links": [
+     "https://www.camara.leg.br/noticias/1332779-vetada-inclusao-da-equoterapia-entre-praticas-terapeuticas-do-sus-pratica-ja-e-oferecida-como-reabilitacao"
+    ],
+    "citacao": {
+     "veiculo": "Agência Câmara",
+     "quando": "29/12 18h47",
+     "link": "https://www.camara.leg.br/noticias/1332779-vetada-inclusao-da-equoterapia-entre-praticas-terapeuticas-do-sus-pratica-ja-e-oferecida-como-reabilitacao",
+     "idioma": "pt",
+     "trecho": "Veto presidencial a projeto de lei ainda será analisado pelo Congresso"
+    }
+   },
+   {
+    "titulo": "Aprovação de pagamento a profissionais de saúde em parcerias",
+    "texto": "A Comissão de Constituição e Justiça da Câmara dos Deputados aprovou o projeto que garante o pagamento a profissionais de saúde em parcerias com Organizações Sociais. A proposta, que ainda passará por análise no Senado Federal, busca dar segurança jurídica trabalhista à categoria, segundo a Agência Câmara.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Câmara"
+    ],
+    "links": [
+     "https://www.camara.leg.br/noticias/1332980-comissao-de-constituicao-e-justica-aprova-garantia-de-pagamento-a-profissionais-de-saude-em-parcerias-com-organizacoes-sociais"
+    ],
+    "citacao": {
+     "veiculo": "Agência Câmara",
+     "quando": "29/12 16h14",
+     "link": "https://www.camara.leg.br/noticias/1332980-comissao-de-constituicao-e-justica-aprova-garantia-de-pagamento-a-profissionais-de-saude-em-parcerias-com-organizacoes-sociais",
+     "idioma": "pt",
+     "trecho": "Projeto de lei ainda será analisado pelo Senado Federal"
+    }
+   },
+   {
+    "titulo": "Hospitais privados em Singapura restringem acesso online",
+    "texto": "Os principais hospitais privados de Singapura restringiram temporariamente o acesso online e recursos interativos após detectarem uma violação cibernética. A operadora IHH Healthcare informou que houve acesso não autorizado a algumas páginas na internet contendo informações sensíveis, de acordo com a imprensa internacional e o Insurance Journal.",
+    "regiao": "asia",
+    "fontes": [
+     "Insurance Journal"
+    ],
+    "links": [
+     "https://www.insurancejournal.com/news/international/2026/12/29/897323.htm"
+    ],
+    "citacao": {
+     "veiculo": "Insurance Journal",
+     "quando": "29/12 13h33",
+     "link": "https://www.insurancejournal.com/news/international/2026/12/29/897323.htm",
+     "idioma": "en",
+     "trecho": ""
+    }
+   }
+  ],
+  "roteiro": "Seguimos agora com os principais destaques da editoria de saúde para esta quarta-feira, trazendo atualizações importantes sobre atendimento, novas leis e cenários internacionais.\n\nVítimas de queimaduras passam a ter direito a tratamento integral pelo Sistema Único de Saúde, conforme nova lei publicada no Diário Oficial da União. A norma garante acesso a recursos para reabilitação física, estética, psicológica, educacional e profissional, abrangendo todas as etapas da recuperação, segundo a Agência Senado. Essa medida é fundamental para assegurar que pacientes que sofreram acidentes graves recebam suporte contínuo em todas as fases do tratamento.\n\nA Organização Mundial da Saúde alertou para uma grave crise de verbas que impede o atendimento de saúde no leste do Mediterrâneo. A região enfrenta o fechamento de serviços e falhas em equipamentos críticos, enquanto o Líbano possui recursos garantidos apenas até o final de março, de acordo com a ONU News. A falta de financiamento internacional coloca vidas em risco iminente e exige ampliação urgente do apoio humanitário.\n\nO Sistema Único de Saúde deverá distribuir obrigatoriamente cordões de fita com desenhos de girassóis para identificar pessoas com deficiências ocultas. A determinação consta na Lei quinze mil seiscentos e dois, de dois mil e vinte e seis, que incluiu a exigência no Estatuto da Pessoa com Deficiência, segundo a Agência Senado. O uso desse símbolo internacional facilita a identificação de condições que não são visíveis de imediato, garantindo atendimento prioritário.\n\nA Bulgária planeja centralizar a compra de medicamentos hospitalares após um escândalo envolvendo remédios para câncer. O estado passará a negociar os preços diretamente para os hospitais, embora persistam dúvidas sobre como assegurar que os produtos cheguem efetivamente aos pacientes, de acordo com o portal Euractiv. A mudança busca moralizar o setor e evitar desvios ou superfaturamento na aquisição de insumos oncológicos.\n\nUma nova legislação instituiu a Semana Nacional de Enfrentamento das Parasitoses Intestinais, que será celebrada anualmente na semana que compreender o dia vinte e cinco de junho. A norma estabelece a realização de campanhas direcionadas à prevenção, ao diagnóstico e ao tratamento, segundo a Agência Senado. A iniciativa visa conscientizar a população sobre cuidados básicos de higiene e reduzir a incidência dessas doenças em comunidades vulneráveis.\n\nO governo federal vetou a inclusão da equoterapia entre as práticas terapêuticas previstas pelo Sistema Único de Saúde. O veto presidencial ainda será analisado pelo Congresso Nacional, lembrando que a prática já é oferecida como modalidade de reabilitação em alguns locais, conforme informou a Agência Câmara. O debate legislativo deve reavaliar os impactos orçamentários e os benefícios clínicos da terapia com cavalos.\n\nA Comissão de Constituição e Justiça da Câmara dos Deputados aprovou o projeto que garante o pagamento a profissionais de saúde em parcerias com Organizações Sociais. A proposta, que ainda passará por análise no Senado Federal, busca dar segurança jurídica trabalhista à categoria, segundo a Agência Câmara. A medida pretende evitar atrasos salariais recorrentes em unidades administradas por terceiros.\n\nOs principais hospitais privados de Singapura restringiram temporariamente o acesso online e recursos interativos após detectarem uma violação cibernética. A operadora IHH Healthcare informou que houve acesso não autorizado a algumas páginas na internet contendo informações sensíveis, de acordo com a imprensa internacional e o Insurance Journal. O incidente reforça os riscos digitais enfrentados pelo setor de saúde em âmbito global."
+ },
+ {
+  "id": "cultura",
+  "titulo": "Cultura",
+  "cor": "#4A2410",
+  "cor2": "#C2612B",
+  "itens": [
+   {
+    "titulo": "Movimento Roraimeira é declarado manifestação da cultura nacional",
+    "texto": "O presidente Luiz Inácio Lula da Silva sancionou a Lei 15.604 de 2026, que reconhece oficialmente o Movimento Cultural Roraimeira como manifestação cultural do país. Criado nos anos 1980, o movimento busca exaltar a produção artística e a identidade própria de Roraima. A proposta teve origem na Câmara dos Deputados e foi aprovada pelo Congresso no início de dezembro.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Senado"
+    ],
+    "links": [
+     "https://www12.senado.leg.br/noticias/materias/2026/12/29/movimento-roraimeira-e-reconhecido-como-manifestacao-da-cultura-nacional"
+    ],
+    "citacao": {
+     "veiculo": "Agência Senado",
+     "quando": "29/12 15h37",
+     "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/movimento-roraimeira-e-reconhecido-como-manifestacao-da-cultura-nacional",
+     "idioma": "pt",
+     "trecho": "O presidente da República, Luiz Inácio Lula da Silva, sancionou nesta segunda-feira (28) a Lei 15.604, de 2026, que reconhece o Movimento Cultural Roraimeira, como…"
+    }
+   },
+   {
+    "titulo": "Comissão da Câmara aprova certificação para o artesanato brasileiro",
+    "texto": "A Comissão de Constituição e Justiça e de Cidadania aprovou um projeto de lei que cria um programa nacional de certificação para o artesanato. O texto busca valorizar a produção manual típica e garantir a procedência das obras produzidas no país. Caso não haja recurso para análise no plenário, a matéria poderá seguir diretamente para a sanção da Presidência da República.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Câmara"
+    ],
+    "links": [
+     "https://www.camara.leg.br/noticias/1332975-comissao-de-constituicao-e-justica-aprova-programa-de-certificacao-do-artesanato-brasileiro"
+    ],
+    "citacao": {
+     "veiculo": "Agência Câmara",
+     "quando": "29/12 13h41",
+     "link": "https://www.camara.leg.br/noticias/1332975-comissao-de-constituicao-e-justica-aprova-programa-de-certificacao-do-artesanato-brasileiro",
+     "idioma": "pt",
+     "trecho": "Caso não haja recurso para votação no plenário, o projeto pode seguir para sanção presidencial"
+    }
+   },
+   {
+    "titulo": "Especial da TV Câmara resgata tradições e ritos da posse presidencial",
+    "texto": "Uma produção especial da emissora pública detalhou os bastidores e as tradições históricas que compõem o cerimonial de posse de chefes de Estado no Brasil. O conteúdo aborda desde o cortejo na Esplanada até o juramento formal perante o Congresso Nacional. Entre os símbolos destacados estão a atuação da comissão de recepção e o livro oficial de assinaturas, em uso contínuo desde 1891.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Câmara"
+    ],
+    "links": [
+     "https://www.camara.leg.br/noticias/1333267-posse-presidencial-as-tradicoes-da-cerimonia-assista"
+    ],
+    "citacao": {
+     "veiculo": "Agência Câmara",
+     "quando": "29/12 18h16",
+     "link": "https://www.camara.leg.br/noticias/1333267-posse-presidencial-as-tradicoes-da-cerimonia-assista",
+     "idioma": "pt",
+     "trecho": "Do cortejo oficial pela Esplanada dos Ministérios ao juramento constitucional no Plenário Ulysses Guimarães, cada etapa da posse presidencial segue um protocolo rigoroso…"
+    }
+   },
+   {
+    "titulo": "Jogadoras da Copa do Mundo de 1995 recebem direito a prêmio de R$ 500 mil",
+    "texto": "Uma nova legislação sancionada pelo governo federal concede uma premiação individual de quinhentos mil reais para atletas da seleção brasileira feminina que disputaram o torneio de 1995. A medida contempla tanto as jogadoras titulares quanto as reservas daquela edição histórica. O repasse caberá ao Ministério do Esporte em pagamento único, condicionado à existência de verba orçamentária.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Senado"
+    ],
+    "links": [
+     "https://www12.senado.leg.br/noticias/materias/2026/12/29/jogadoras-da-selecao-feminina-de-1995-terao-direito-a-premio-de-r-500-mil"
+    ],
+    "citacao": {
+     "veiculo": "Agência Senado",
+     "quando": "29/12 15h08",
+     "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/jogadoras-da-selecao-feminina-de-1995-terao-direito-a-premio-de-r-500-mil",
+     "idioma": "pt",
+     "trecho": "As jogadoras titulares e reservas da seleção brasileira feminina de futebol que participaram da Copa do Mundo de 1995 poderão receber um prêmio de R$ 500 mil cada."
+    }
+   },
+   {
+    "titulo": "Nova lei inclui educação financeira no currículo obrigatório das escolas",
+    "texto": "O Diário Oficial da União publicou a sanção da Lei 15.607 de 2026, tornando compulsório o ensino de planejamento financeiro nos ensinos fundamental e médio. A diretriz altera a legislação básica educacional para fortalecer a conscientização de consumo entre crianças e adolescentes. O tema já era sugerido pelas bases curriculares, mas ganha agora força de exigência legal.",
+    "regiao": "brasil",
+    "fontes": [
+     "Agência Senado"
+    ],
+    "links": [
+     "https://www12.senado.leg.br/noticias/materias/2026/12/29/educacao-financeira-passa-a-ser-tema-obrigatorio-nas-escolas"
+    ],
+    "citacao": {
+     "veiculo": "Agência Senado",
+     "quando": "29/12 14h18",
+     "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/educacao-financeira-passa-a-ser-tema-obrigatorio-nas-escolas",
+     "idioma": "pt",
+     "trecho": "Alunos dos ensinos fundamental e médio passarão a ter educação financeira como parte dos currículos escolares."
+    }
+   },
+   {
+    "titulo": "Obras documentais revisitam histórico de tensões entre Cuba e Washington",
+    "texto": "Uma seleção de produções audiovisuais de não ficção foi compilada para analisar as quase sete décadas de hostilidades diplomáticas entre Estados Unidos e Cuba. A lista inclui séries, filmes e reportagens detalhadas sobre os momentos de maior fricção política regional. O levantamento busca contextualizar o passado para explicar a atualidade das relações entre os dois países.",
+    "regiao": "latam",
+    "fontes": [
+     "El País América"
+    ],
+    "links": [
+     "https://elpais.com/television/2026-12-29/cinco-documentales-para-entender-el-conflicto-entre-cuba-y-estados-unidos.html"
+    ],
+    "citacao": {
+     "veiculo": "El País América",
+     "quando": "29/12 11h35",
+     "link": "https://elpais.com/television/2026-12-29/cinco-documentales-para-entender-el-conflicto-entre-cuba-y-estados-unidos.html",
+     "idioma": "es",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Governo francês aponta injeção de 36 milhões de euros por série de televisão",
+    "texto": "Autoridades da França destacaram os benefícios econômicos trazidos pela gravação da obra de ficção Emily em Paris na capital do país. De acordo com o governo local, as temporadas dois e três injetaram quase trinta e seis milhões de euros em gastos de produção direta. Além dos ganhos financeiros expressivos, a série foi lembrada pelo alcance de projeção internacional da imagem francesa.",
+    "regiao": "europa",
+    "fontes": [
+     "Euronews"
+    ],
+    "links": [
+     "https://www.euronews.com/2026/12/29/french-government-thanks-emily-in-paris-for-36-million-in-production-spending"
+    ],
+    "citacao": {
+     "veiculo": "Euronews",
+     "quando": "29/12 13h06",
+     "link": "https://www.euronews.com/2026/12/29/french-government-thanks-emily-in-paris-for-36-million-in-production-spending",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Terceiro filme da saga Duna confirma estreia nos cinemas da China",
+    "texto": "Os cinemas chineses confirmaram a exibição da sequência de ficção científica Duna Parte Três a partir desta quinta-feira, após momentos de incerteza no país asiático. Sessões antecipadas haviam sido suspensas depois de comentários da figurinista citando o líder tibetano Dalai Lama como referência criativa. As plataformas de venda de ingressos voltaram a liberar as entradas normalmente.",
+    "regiao": "The Guardian World",
+    "fontes": [
+     "The Guardian World"
+    ],
+    "links": [
+     "https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks"
+    ],
+    "citacao": {
+     "veiculo": "The Guardian World",
+     "quando": "30/12 02h40",
+     "link": "https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks",
+     "idioma": "en",
+     "trecho": ""
+    }
+   }
+  ],
+  "roteiro": "Entramos agora no circuito cultural do nosso boletim, trazendo os fatos que movimentam a arte, as tradições populares e o audiovisual no Brasil e no exterior.\n\nComeçamos pela valorização das nossas raízes regionais no Norte do país. O presidente Luiz Inácio Lula da Silva sancionou a Lei número quinze mil seiscentos e quatro de dois mil e vinte e seis, que reconhece oficialmente o Movimento Cultural Roraimeira como manifestação da cultura nacional. A iniciativa nasceu nos anos mil novecentos e oitenta com a missão de exaltar as tradições, a identidade e a produção artística de Roraima. O projeto de lei foi proposto pela deputada federal Duda Ramos, passou por aprovação na Comissão de Educação no início deste mês e agora chega ao ordenamento jurídico para resguardar a memória desse polo expressivo da Amazônia, segundo a Agência Senado.\n\nOutro passo relevante para as tradições brasileiras ocorreu no Congresso Nacional em favor do trabalho manual. A Comissão de Constituição e Justiça da Câmara dos Deputados aprovou uma proposta que estabelece um programa nacional de certificação para o artesanato brasileiro. A meta central é garantir a procedência autêntica, fomentar a economia criativa e resguardar a propriedade intelectual dos criadores regionais. Com a aprovação terminativa no colegiado, o texto poderá seguir de modo direto para a sanção do Palácio do Planalto, desde que não ocorra a apresentação de recurso para votação no plenário, de acordo com a Agência Câmara.\n\nNas memórias políticas que fazem parte da história do Brasil, os ritos solenes ganharam um resgate em vídeo. Uma produção da TV Câmara detalhou as tradições e o protocolo rigoroso que cercam a cerimônia de posse dos presidentes da República em Brasília. O material explica as etapas que vão desde o desfile solene ao longo da Esplanada dos Ministérios até o juramento oficial prestado no plenário Ulysses Guimarães. A reportagem mostra elementos históricos preservados pelos servidores, com destaque para a comissão de recepção e o livro formal de posse utilizado continuamente pelos mandatários desde o ano de mil oitocentos e noventa e um, informa a Agência Câmara.\n\nNa história do esporte nacional, a memória das pioneiras dos gramados recebeu um reconhecimento financeiro expressivo do poder público. Foi sancionada a Lei quinze mil seiscentos e seis de dois mil e vinte e seis, garantindo o direito a um prêmio individual de quinhentos mil reais para as jogadoras da seleção brasileira feminina que defenderam o país na Copa do Mundo de mil novecentos e noventa e cinco. O benefício abrange tanto as titulares quanto as atletas reservas daquele mundial histórico. O pagamento caberá ao Ministério do Esporte em parcela única, mediante comprovação de dotação orçamentária disponível, segundo a Agência Senado.\n\nNa formação das futuras gerações e na construção de novos hábitos sociais, a grade de ensino do país terá novidades práticas. Foi publicada no Diário Oficial da União a sanção da Lei quinze mil seiscentos e sete, que torna o ensino de educação financeira obrigatório nos ensinos fundamental e médio de todas as escolas do território nacional. A abordagem sobre finanças pessoais e consumo sustentável já constava como orientação na Base Nacional Comum Curricular. No entanto, o texto sancionado agora insere formalmente essa exigência dentro da Lei de Diretrizes e Bases da Educação Nacional, de acordo com a Agência Senado.\n\nAvançando para o cenário internacional e a produção documental, a memória das Américas ganhou destaque com uma coletânea sobre a história recente do Caribe. Uma reportagem especial selecionou cinco obras de não ficção, entre séries, longas-metragens e grandes investigações, que ajudam a entender as origens e os desdobramentos de quase sete décadas de hostilidades abertas e conflitos diplomáticos entre Estados Unidos e Cuba. A curadoria ressalta a importância dessas narrativas audiovisuais para que o público compreenda o impacto humano, político e econômico desse longo bloqueio regional, segundo o jornal El País América.\n\nNa Europa, a conexão direta entre turismo, telas e faturamento local foi confirmada em dados divulgados pelas autoridades. O governo da França prestou um agradecimento público à equipe da popular série Emily em Paris, destacando que a obra vai muito além da exibição de cenários turísticos da capital francesa. De acordo com o balanço oficial, apenas as gravações da segunda e da terceira temporadas movimentaram cerca de trinta e seis milhões de euros em despesas diretas de produção no país. O poder público também enalteceu a capacidade do seriado em gerar grande visibilidade internacional e reforçar a imagem parisiense no mercado global de viagens, relata a emissora Euronews.\n\nFechamos este bloco com o mercado cinematográfico na Ásia e as tensões diplomáticas em torno das salas de cinema. O longa-metragem Duna Parte Três teve sua liberação comercial confirmada na China a partir desta quinta-feira, revertendo temores de cancelamento definitivo. Exibições prévias tinham sido suspensas após declarações da figurinista da obra, que citou o líder espiritual tibetano Dalai Lama como fonte de inspiração estética para um manto utilizado pelo ator Timothée Chalamet. Diante da retomada das autorizações oficiais pelos órgãos reguladores locais, as principais plataformas digitais de venda de ingressos do país voltaram a comercializar as entradas normalmente para o público, de acordo com o jornal The Guardian."
+ },
+ {
+  "id": "checagem",
+  "titulo": "Checagem de fatos",
+  "cor": "#2B2F38",
+  "cor2": "#5E6778",
+  "itens": [
+   {
+    "titulo": "Anvisa não liberou polilaminina",
+    "texto": "Circula nas redes sociais uma publicação falsa afirmando que a polilaminina teve o uso aprovado pela Agência Nacional de Vigilância Sanitária e seria distribuída pelo Sistema Único de Saúde. A postagem usa indevidamente a foto da pesquisadora Tatiana Lobo Coelho de Sampaio. Trata-se de boato identificado pelo portal G1 Fato ou Fake.",
+    "regiao": "brasil",
+    "fontes": [
+     "G1 Fato ou Fake"
+    ],
+    "links": [
+     "https://g1.globo.com/fato-ou-fake/noticia/2026/12/29/e-fake-que-anvisa-tenha-liberado-polilaminina-para-uso-geral-no-sus.ghtml"
+    ],
+    "citacao": {
+     "veiculo": "G1 Fato ou Fake",
+     "quando": "29/12 20h23",
+     "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/29/e-fake-que-anvisa-tenha-liberado-polilaminina-para-uso-geral-no-sus.ghtml",
+     "idioma": "pt",
+     "trecho": "Publicação com notícia falsa usa foto da pesquisadora brasileira Tatiana Lobo Coelho de Sampaio g1 Circula nas redes sociais um post afirmando que a polilaminina…"
+    }
+   },
+   {
+    "titulo": "Vídeos falsos sobre ataque a Cuba",
+    "texto": "Falsas publicações nas redes sociais associam vídeos de explosões e ruas destruídas a um suposto ataque dos Estados Unidos a Cuba. Segundo verificações da imprensa internacional e do portal DW, as imagens são antigas e mostram, na verdade, uma queda de avião na Filadélfia ocorrida em 2025 e cenas do mesmo bairro norte-americano.",
+    "regiao": "europa",
+    "fontes": [
+     "DW (EN)",
+     "Maldita.es"
+    ],
+    "links": [
+     "https://www.dw.com/en/fact-check-old-videos-falsely-linked-to-us-attack-on-cuba/a-80311775?maca=en-rss-en-all-1573-xml-mrss"
+    ],
+    "citacao": {
+     "veiculo": "DW (EN)",
+     "quando": "29/12 08h51",
+     "link": "https://www.dw.com/en/fact-check-old-videos-falsely-linked-to-us-attack-on-cuba/a-80311775?maca=en-rss-en-all-1573-xml-mrss",
+     "idioma": "en",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Áudio falso de Marco Rubio com IA",
+    "texto": "Um vídeo em que o político norte-americano Marco Rubio supostamente diz que os Estados Unidos ofereceram exílio na Turquia ao presidente de Cuba foi gerado por inteligência artificial. A checagem realizada pelo projeto espanhol Maldita.es aponta que a conta responsável pelo conteúdo falso em plataforma digital já havia publicado desinformações anteriores.",
+    "regiao": "europa",
+    "fontes": [
+     "Maldita.es"
+    ],
+    "links": [
+     "https://maldita.es/desinfo/20261229/trump-ofrece-el-exilio-en-turquia-a-diaz-canel-y-a-los-castro-o-los-detendra-como-a-maduro/"
+    ],
+    "citacao": {
+     "veiculo": "Maldita.es",
+     "quando": "29/12 08h01",
+     "link": "https://maldita.es/desinfo/20261229/trump-ofrece-el-exilio-en-turquia-a-diaz-canel-y-a-los-castro-o-los-detendra-como-a-maduro/",
+     "idioma": "es",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Ministro espanhol viaja em voo comercial",
+    "texto": "Publicações nas redes sociais alegaram incorretamente que o ministro espanhol Félix Bolaños teria viajado em um avião particular para Tánger durante as férias. No entanto, de acordo com o Maldita.es, o próprio ministro publicou o bilhete e plataformas de monitoramento de voos confirmam que ele utilizou uma linha comercial regular da Iberia.",
+    "regiao": "europa",
+    "fontes": [
+     "Maldita.es"
+    ],
+    "links": [
+     "https://maldita.es/desinfo/20261228/el-ministro-felix-bolanos-se-ha-ido-en-avion-privado-de-vacaciones-a-tanger/"
+    ],
+    "citacao": {
+     "veiculo": "Maldita.es",
+     "quando": "28/12 11h09",
+     "link": "https://maldita.es/desinfo/20261228/el-ministro-felix-bolanos-se-ha-ido-en-avion-privado-de-vacaciones-a-tanger/",
+     "idioma": "es",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Golpe das multas falsas de trânsito",
+    "texto": "Cibercriminosos estão utilizando falsas notificações de multas para se passar pela Direção-Geral de Trânsito na Espanha. Conforme alerta o Maldita.es, os golpistas enviam mensagens de texto ou e-mails cobrando supostas sanções pendentes para roubar dados pessoais e bancários dos cidadãos desatentos.",
+    "regiao": "europa",
+    "fontes": [
+     "Maldita.es"
+    ],
+    "links": [
+     "https://maldita.es/prebunking/20261229/dgt-multas-falsas-ciberataque/"
+    ],
+    "citacao": {
+     "veiculo": "Maldita.es",
+     "quando": "29/12 08h22",
+     "link": "https://maldita.es/prebunking/20261229/dgt-multas-falsas-ciberataque/",
+     "idioma": "es",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Pontos brancos no jamón não são parasitas",
+    "texto": "Durante as festas de fim de ano, boatos recorrentes sugerem que os pequenos pontos brancos encontrados no tradicional presunto espanhol seriam parasitas ou excesso de sal. O Maldita.es esclarece que se trata de cristais de tirosina, um aminoácido natural resultante da degradação das proteínas do alimento.",
+    "regiao": "europa",
+    "fontes": [
+     "Maldita.es"
+    ],
+    "links": [
+     "https://maldita.es/malditaciencia/20261228/ni-parasitos-ni-sal-los-puntos-blancos-del-jamon-son-cristales-de-tirosina/"
+    ],
+    "citacao": {
+     "veiculo": "Maldita.es",
+     "quando": "28/12 08h50",
+     "link": "https://maldita.es/malditaciencia/20261228/ni-parasitos-ni-sal-los-puntos-blancos-del-jamon-son-cristales-de-tirosina/",
+     "idioma": "es",
+     "trecho": ""
+    }
+   },
+   {
+    "titulo": "Riscos de asfixia com sementes de uva",
+    "texto": "Especialistas em ciência e verificação de fatos analisaram se as sementes das uvas consumidas nas festividades de fim de ano representam risco de asfixia para a população. De acordo com o Maldita.es, não há evidências científicas de que as pepitas sejam perigosas em geral, embora as uvas inteiras exijam cuidado redobrado com crianças e idosos.",
+    "regiao": "europa",
+    "fontes": [
+     "Maldita.es"
+    ],
+    "links": [
+     "https://maldita.es/malditaciencia/20261228/pepitas-uvas-provocar-asfixia-no-hay-evidencias/"
+    ],
+    "citacao": {
+     "veiculo": "Maldita.es",
+     "quando": "28/12 08h26",
+     "link": "https://maldita.es/malditaciencia/20261228/pepitas-uvas-provocar-asfixia-no-hay-evidencias/",
+     "idioma": "es",
+     "trecho": ""
+    }
+   }
+  ],
+  "roteiro": "Seguimos agora com a nossa cobertura voltada para a checagem de fatos e o combate à desinformação que circula nas redes sociais. Vamos destacar os principais boatos desmentidos por equipes de jornalismo nos últimos dias, mostrando o que é verdade e o que foi inventado.\n\nComeçando pelo Brasil, circulou nas redes sociais uma publicação falsa afirmando que a polilaminina teve o uso aprovado pela Agência Nacional de Vigilância Sanitária. O texto mentiroso dizia ainda que o produto seria distribuído gratuitamente pelo Sistema Único de Saúde. Para dar credibilidade ao golpe, a postagem usou indevidamente a foto da pesquisadora Tatiana Lobo Coelho de Sampaio. O alerta foi emitido pelo portal G1 Fato ou Fake, que reforça a importância de verificar fontes oficiais antes de compartilhar informações sobre saúde.\n\nNo cenário internacional, falsas publicações nas redes sociais associaram vídeos de explosões e ruas destruídas a um suposto ataque dos Estados Unidos a Cuba. Segundo verificações da imprensa internacional e do portal DW, as imagens são antigas e mostram, na verdade, uma queda de avião na Filadélfia ocorrida em 2025. Outros trechos exibiam cenas do mesmo bairro norte-americano, desmentindo completamente a narrativa de conflito recente nas ruas cubanas, de acordo com a agência.\n\nA inteligência artificial também tem sido usada para criar conteúdos enganosos sobre a mesma região. Um vídeo em que o político norte-americano Marco Rubio supostamente dizia que os Estados Unidos ofereceram exílio na Turquia ao presidente de Cuba foi totalmente gerado por computador. A checagem realizada pelo projeto espanhol Maldita.es aponta que a conta responsável pelo conteúdo falso em plataforma digital já havia publicado outras desinformações anteriormente.\n\nAinda na Europa, publicações nas redes sociais alegaram incorretamente que o ministro espanhol Félix Bolaños teria viajado em um avião particular para Tánger durante as férias. No entanto, de acordo com o Maldita.es, o próprio político publicou o bilhete original do trajeto. Plataformas de monitoramento de voos confirmam que ele utilizou uma linha comercial regular da companhia aérea Iberia para o deslocamento.\n\nOs criminosos virtuais também aproveitaram o período para aplicar golpes financeiros usando órgãos públicos. Cibercriminosos enviaram falsas notificações de multas para se passar pela Direção-Geral de Trânsito na Espanha. Conforme alerta o Maldita.es, os golpistas utilizam mensagens de texto ou e-mails cobrando supostas sanções pendentes, ameaçando com recargos para roubar dados pessoais e bancários dos cidadãos desatentos.\n\nFechando nossa seção de checagens com temas curiosos de fim de ano, boatos recorrentes sugeriram que os pequenos pontos brancos encontrados no tradicional presunto espanhol seriam parasitas ou excesso de sal. O Maldita.es esclarece que se trata de cristais de tirosina, um aminoácido natural resultante da degradação das proteínas do alimento durante o processo de cura.\n\nPor fim, especialistas em ciência analisaram se as sementes das uvas consumidas nas festividades representam risco de asfixia para a população. De acordo com o Maldita.es, não há evidências científicas de que as pepitas sejam perigosas em geral, embora as uvas inteiras exijam cuidado redobrado com crianças e idosos para evitar engasgos."
+ },
+ {
+  "id": "encerramento",
+  "titulo": "Resumo e agenda",
+  "cor": "#0B1F3A",
+  "cor2": "#3A4A63",
+  "itens": [
+   {
+    "titulo": "Encerramento e destaques do dia",
+    "texto": "Recapitulação dos principais acontecimentos de quarta-feira, 30 de dezembro de 2026, com foco nas tensões entre Estados Unidos e Cuba, retaliação comercial brasileira contra a União Europeia, sanção da lei do primeiro emprego, novidades na saúde pública e impactos climáticos no país.",
+    "regiao": "global",
+    "fontes": [
+     "Agência Brasil",
+     "Agência Senado",
+     "ONU News"
+    ],
+    "links": []
+   }
+  ],
+  "roteiro": "Chegamos ao fim desta edição do Brasil e Mundo Hoje, e agora você confere os cinco assuntos que marcaram esta quarta-feira.\n\nO principal destaque internacional foi o agravamento das tensões diplomáticas e militares entre Washington e Havana. O presidente Luiz Inácio Lula da Silva prestou solidariedade ao líder cubano Miguel Díaz-Canel e condenou os bombardeios norte-americanos na Organização das Nações Unidas. Enquanto a Casa Branca defendeu a ação de precisão contra drones na ilha, o Conselho de Segurança alertou para o risco de uma escalada regional perigosa.\n\nNas relações comerciais, o governo brasileiro acionou formalmente a Lei de Reciprocidade Econômica contra a União Europeia. A decisão responde à manutenção de restrições sanitárias ao mel e à carne de aves do país, consideradas injustificadas pelas autoridades nacionais.\n\nNo cenário doméstico, o Congresso Nacional promulgou a lei que cria o contrato de primeiro emprego para jovens de dezoito a vinte e nove anos sem experiência com carteira assinada. O programa oferece incentivos fiscais para as empresas, com redução de alíquotas do Fundo de Garantia do Tempo de Serviço e da contribuição previdenciária patronal.\n\nTambém no Brasil, duas novas legislações fortaleceram as áreas social e educacional. O Sistema Único de Saúde passa a garantir atendimento e reabilitação integral a pessoas com queimaduras graves, além de distribuir o cordão de girassóis para deficiências ocultas. Em sala de aula, o ensino de educação financeira tornou-se obrigatório no currículo dos ensinos fundamental e médio em todo o território nacional.\n\nPor fim, os extremos climáticos continuaram castigando as lavouras e as cidades. O Rio Grande do Sul enfrentou inundações severas e perdas totais em áreas de soja recém-plantadas, ao mesmo tempo em que uma onda de calor atípica atinge a Região Sudeste e a seca ameaça a safra no Centro-Oeste.\n\nNas próximas horas, fique atento aos desdobramentos diplomáticos da crise caribenha na sede das Nações Unidas em Nova York e às articulações políticas na Espanha para a formação de um novo governo conservador. No setor de entretenimento, acompanhe a repercussão da estreia de Duna Parte Três nos cinemas chineses nesta quinta-feira.\n\nNós nos despedimos por aqui. O boletim Brasil e Mundo Hoje volta amanhã com as notícias essenciais do dia, pontualmente a partir das seis horas da manhã. Tenha uma excelente noite e até a próxima edição."
+ }
+]
